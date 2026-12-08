@@ -206,9 +206,20 @@ The analysis notebook also writes `cleaned_unicorn_dataset.csv` to the processed
 - [Image index](images/README.md)
 - [Data provenance and research notes](documentation/DATA_PROVENANCE.md)
 
-## Tools used
+## Technologies used
 
-Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
+| Technology | How it was used in this project |
+|---|---|
+| **Python** | Main programming language used for the data-cleaning, statistical-analysis and EDA workflows. |
+| **Pandas** | Used to inspect and clean all 1,074 company records, standardise fields, handle missing values, transform columns and export the 15-column cleaned dataset. |
+| **NumPy** | Used for numerical summaries, mean and median, standard deviation, percentiles, IQR, outlier-boundary checks, logarithmic transformations and analytical categories. |
+| **Matplotlib** | Used to create line, bar and pie charts for founding-year trends, industry comparisons and geographic analysis. |
+| **Seaborn** | Used for heatmap-style comparisons, including funding category versus valuation category and time-to-unicorn versus valuation category. |
+| **Jupyter Notebook** | Used to organise the work into 2 notebooks: one for Pandas data cleaning and one for NumPy statistical analysis and EDA. |
+
+**Project output:** 1,074 source records, a cleaned dataset with 15 columns, 18 analysis charts and 23 supporting proof screenshots.
+
+*The GitHub Languages bar classifies the notebook files as Jupyter Notebook. The table above describes the actual programming language and libraries used inside those notebooks; it is not a percentage breakdown.*
 
 ## License and dataset terms
 
