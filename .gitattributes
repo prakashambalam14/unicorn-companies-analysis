@@ -1,0 +1,3 @@
+# Treat Python code stored in Jupyter notebooks as Python in GitHub's
+# automatic language statistics.
+*.ipynb linguist-language=Python
