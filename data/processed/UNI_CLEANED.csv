@@ -1,0 +1,1075 @@
+Company,Valuation In Billions,New Date Joined,Industry,City,Country,Continent,Years_To_Unicorn,Verified Year Founded,Funding Amount,Investor_1,Investor_2,Investor_3,Investor_4,Investor Count
+Bytedance,180,2017-04-07,Artificial Intelligence,Beijing,China,Asia,5,2012,8.0,Sequoia Capital China, SIG Asia Investments, Sina Weibo, Softbank Group,4.0
+SpaceX,100,2012-12-01,Aerospace & Defense,Hawthorne,United States,North America,10,2002,7.0,Founders Fund, Draper Fisher Jurvetson, Rothenberg Ventures,Unknown,3.0
+SHEIN,100,2018-07-03,E-Commerce & Direct-To-Consumer,Shenzhen,China,Asia,10,2008,2.0,Tiger Global Management, Sequoia Capital China, Shunwei Capital Partners,Unknown,3.0
+Stripe,95,2014-01-23,Fintech,San Francisco,United States,North America,4,2010,2.0,Khosla Ventures, LowercaseCapital, capitalG,Unknown,3.0
+Klarna,46,2011-12-12,Fintech,Stockholm,Sweden,Europe,6,2005,4.0,Institutional Venture Partners, Sequoia Capital, General Atlantic,Unknown,3.0
+Canva,40,2018-01-08,Internet Software & Services,Surry Hills,Australia,Oceania,6,2012,0.572,Sequoia Capital China, Blackbird Ventures, Matrix Partners,Unknown,3.0
+Checkout.com,40,2019-05-02,Fintech,London,United Kingdom,Europe,7,2012,2.0,Tiger Global Management, Insight Partners, DST Global,Unknown,3.0
+Instacart,39,2014-12-30,"Supply Chain, Logistics, & Delivery",San Francisco,United States,North America,2,2012,3.0,Khosla Ventures, Kleiner Perkins Caufield & Byers, Collaborative Fund,Unknown,3.0
+JUUL Labs,38,2017-12-20,Consumer & Retail,San Francisco,United States,North America,2,2015,14.0,Tiger Global Management,Unknown,Unknown,Unknown,1.0
+Databricks,38,2019-02-05,Data Management & Analytics,San Francisco,United States,North America,6,2013,3.0,Andreessen Horowitz, New Enterprise Associates, Battery Ventures,Unknown,3.0
+Revolut,33,2018-04-26,Fintech,London,United Kingdom,Europe,3,2015,2.0,index Ventures, DST Global, Ribbit Capital,Unknown,3.0
+Epic Games,32,2018-10-26,Gaming,Cary,United States,North America,27,1991,7.0,Tencent Holdings, KKR, Smash Ventures,Unknown,3.0
+FTX,32,2021-07-20,Fintech,Nassau,Bahamas,North America,3,2018,2.0,Sequoia Capital, Thoma Bravo, Softbank,Unknown,3.0
+Fanatics,27,2012-06-06,E-Commerce & Direct-To-Consumer,Jacksonville,United States,North America,17,1995,4.0,SoftBank Group, Andreessen Horowitz, Temasek Holdings,Unknown,3.0
+Chime,25,2019-03-05,Fintech,San Francisco,United States,North America,6,2013,2.0,Forerunner Ventures, Crosslink Capital, Homebrew,Unknown,3.0
+BYJUs,22,2017-07-25,Edtech,Bengaluru,India,Asia,9,2008,4.0,Tencent Holdings, Lightspeed India Partners, Sequoia Capital India,Unknown,3.0
+J&T Express,20,2021-04-07,"Supply Chain, Logistics, & Delivery",Jakarta,Indonesia,Asia,6,2015,5.0,Hillhouse Capital Management, Boyu Capital, Sequoia Capital China,Unknown,3.0
+Xiaohongshu,20,2016-03-31,E-Commerce & Direct-To-Consumer,Shanghai,China,Asia,3,2013,0.918,GGV Capital, ZhenFund, Tencent,Unknown,3.0
+Miro,18,2022-01-05,Internet Software & Services,San Francisco,United States,North America,11,2011,0.476,Accel, AltaIR Capital, Technology Crossover Ventures,Unknown,3.0
+Yuanfudao,17,2017-05-31,Edtech,Beijing,China,Asia,5,2012,4.0,Tencent Holdings, Warbug Pincus, IDG Capital,Unknown,3.0
+Rapyd,15,2019-12-03,Fintech,London,United Kingdom,Europe,3,2016,0.77,Target Global, General Catalyst, Durable Capital Partners,Unknown,3.0
+Discord,15,2018-04-20,Internet Software & Services,San Francisco,United States,North America,6,2012,0.979,Benchmark, Greylock Partners, Tencent Holdings,Unknown,3.0
+Genki Forest,15,2020-03-01,Consumer & Retail,Beijing,China,Asia,4,2016,0.721,Sequoia Capital China, Longfor Capitalm, Gaorong Capital,Unknown,3.0
+goPuff,15,2020-10-08,E-Commerce & Direct-To-Consumer,Philadelphia,United States,North America,7,2013,3.0,Accel, Softbank Group, Anthos Capital,Unknown,3.0
+Blockchain.com,14,2021-02-17,Fintech,London,United Kingdom,Europe,10,2011,0.49,Lightspeed Venture Partners, Google Ventures, Lakestar,Unknown,3.0
+Plaid,13,2018-12-11,Fintech,San Francisco,United States,North America,6,2012,0.734,New Enterprise Associates, Spar Capital, Index Ventures,Unknown,3.0
+Devoted Health,13,2018-10-16,Health,Waltham,United States,North America,1,2017,2.0,Andreessen Horowitz, F-Prime Capital, Venrock,Unknown,3.0
+OpenSea,13,2021-07-20,E-Commerce & Direct-To-Consumer,New York,United States,North America,4,2017,0.427,Andreessen Horowitz, Thirty Five Ventures, Sound Ventures,Unknown,3.0
+Grammarly,13,2019-10-10,Internet Software & Services,San Francisco,United States,North America,10,2009,0.4,General Catalyst, Institutional Venture Partners, Breyer Capital,Unknown,3.0
+Argo AI,12,2019-07-12,Artificial Intelligence,Pittsburgh,United States,North America,3,2016,4.0,Volkswagen Group, Ford Autonomous Vehicles,Unknown,Unknown,2.0
+Northvolt,12,2019-06-12,Energy & Clean Tech,Stockholm,Sweden,Europe,3,2016,4.0,Vattenfall, Volkswagen Group, Goldman Sachs,Unknown,3.0
+Faire,12,2019-10-30,Artificial Intelligence,San Francisco,United States,North America,2,2017,1.0,Khosla Ventures, Forerunner Ventures, Sequoia Capital,Unknown,3.0
+Airtable,12,2018-11-15,Internet Software & Services,San Francisco,United States,North America,6,2012,1.0,Caffeinated Capital, CRV, Founder Collective,Unknown,3.0
+Brex,12,2018-10-05,Fintech,San Francisco,United States,North America,1,2017,1.0,DST Global, Ribbit Capital, Greenoaks Capital Management,Unknown,3.0
+Getir,12,2021-03-26,E-Commerce & Direct-To-Consumer,Istanbul,Turkey,Europe,6,2015,2.0,Tiger Global Management, Sequoia Capital, Revo Capital,Unknown,3.0
+Biosplice Therapeutics,12,2018-08-06,Health,San Diego,United States,North America,10,2008,0.799,Vickers Venture Partners, IKEA GreenTech,Unknown,Unknown,2.0
+Bitmain,12,2018-07-06,Hardware,Beijing,China,Asia,5,2013,0.765,Coatue Management, Sequoia Capital China, IDG Capital,Unknown,3.0
+GoodLeap,12,2021-10-13,Internet Software & Services,Roseville,United States,North America,18,2003,0.8,New Enterprise Associates, BDT Capital Partners, Davidson Kempner Capital Management,Unknown,3.0
+Xingsheng Selected,12,2020-07-22,E-Commerce & Direct-To-Consumer,Changsha,China,Asia,2,2018,5.0,KKR, Tencent Holdings, Sequoia Capital China,Unknown,3.0
+ZongMu Technology,11,2021-06-03,Auto & Transportation,Shanghai,China,Asia,8,2013,0.376,LTW Capital, Legend Capital, Qualcomm Ventures,Unknown,3.0
+Bolt Transport,11,2018-05-29,Auto & Transportation,Tallinn,Estonia,Europe,5,2013,1.0,Didi Chuxing, Diamler, TMT Investments,Unknown,3.0
+Swiggy,11,2018-06-21,"Supply Chain, Logistics, & Delivery",Bengaluru,India,Asia,4,2014,5.0,Accel India, SAIF Partners, Norwest Venture Partners,Unknown,3.0
+Weilong Foods,11,2021-05-08,Consumer & Retail,Luohe,China,Asia,22,1999,0.558,Tencent Holdings, Hillhouse Capital Management, Yunfeng Capital,Unknown,3.0
+Global Switch,11,2016-12-22,Hardware,London,United Kingdom,Europe,18,1998,5.0,Aviation Industry Corporation of China, Essence Financial, Jiangsu Sha Steel Group,Unknown,3.0
+Bolt Fintech,11,2021-10-08,Fintech,San Francisco,United States,North America,7,2014,1.0,Activant Capital, Tribe Capital, General Atlantic,Unknown,3.0
+Celonis,11,2018-06-26,Data Management & Analytics,Munich,Germany,Europe,7,2011,1.0,Accel, 83North,Unknown,Unknown,2.0
+Zuoyebang,10,2018-07-18,Edtech,Beijing,China,Asia,4,2014,3.0,Sequoia Capital China, Xiang He Capital, GGV Capital,Unknown,3.0
+Ripple,10,2019-12-20,Fintech,San Francisco,United States,North America,7,2012,0.294,IDG Capital, Venture51, Lightspeed Venture Partners,Unknown,3.0
+OYO Rooms,10,2018-09-25,Travel,Gurugram,India,Asia,6,2012,3.0,SoftBank Group, Sequoia Capital India,Lightspeed India Partners,Unknown,3.0
+OutSystems,10,2018-06-05,Internet Software & Services,Boston,United States,North America,17,2001,0.572,KKR, ES Ventures, North Bridge Growth Equity,Unknown,3.0
+ServiceTitan,10,2018-11-14,Internet Software & Services,Glendale,United States,North America,6,2012,1.0,Bessemer Venture Partners, ICONIQ Capital, Battery Ventures,Unknown,3.0
+Alchemy,10,2021-10-28,Fintech,San Francisco,United States,North America,4,2017,0.564,DFJ Growth Fund, Coatue Management, Addition,Unknown,3.0
+Chehaoduo,10,2016-03-12,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,1,2015,4.0,Sequoia Capital China, GX Capital,Unknown,Unknown,2.0
+Digital Currency Group,10,2021-11-01,Fintech,New York,United States,North America,6,2015,1.0,Ribbit Capital, capitalG, Softbank Group,Unknown,3.0
+Figma,10,2020-04-30,Internet Software & Services,San Francisco,United States,North America,8,2012,0.333,Index Ventures, Greylock Partners, Kleiner Perkins Caufield & Byers,Unknown,3.0
+Gusto,10,2015-12-18,Fintech,San Francisco,United States,North America,4,2011,0.691,General Catalyst Partners, Google Ventures, Kleiner Perkins Caufield & Byers,Unknown,3.0
+Lalamove,10,2019-02-21,"Supply Chain, Logistics, & Delivery",Cheung Sha Wan,Hong Kong,Asia,6,2013,2.0,MindWorks Ventures, Shunwei Capital Partners, Xiang He Capital,Unknown,3.0
+Notion Labs,10,2020-04-01,Internet Software & Services,San Francisco,United States,North America,7,2013,0.343,Index Ventures, Draft Ventures, Felicis Ventures,Unknown,3.0
+reddit,10,2017-07-31,Internet Software & Services,San Francisco,United States,North America,12,2005,1.0,Y Combinator, Sequoia Capital, Coatue Management,Unknown,3.0
+Talkdesk,10,2018-10-03,Internet Software & Services,San Francisco,United States,North America,7,2011,0.497,DJF, Salesforce Ventures, Storm Ventures,Unknown,3.0
+Thrasio,10,2020-07-15,E-Commerce & Direct-To-Consumer,Walpole,United States,North America,2,2018,2.0,Upper90, RiverPark Ventures, Advent International,Unknown,3.0
+Dunamu,9,2021-07-22,Fintech,Seoul,South Korea,Asia,9,2012,0.071,Qualcomm Ventures, Woori Investment, Hanwha Investment & Securities,Unknown,3.0
+Yanolja,9,2019-06-10,Travel,Seoul,South Korea,Asia,14,2005,2.0,SBI Investment Korea, Partners Investment, GIC,Unknown,3.0
+Pony.ai,9,2018-07-11,Artificial Intelligence,Fremont,United States,North America,2,2016,1.0,Sequoia Capital China, IDG Capital, DCM Ventures,Unknown,3.0
+Nuro,9,2019-02-11,Auto & Transportation,Mountain View,United States,North America,3,2016,2.0,SoftBank Group, Greylock Partners, Gaorong Capital,Unknown,3.0
+Snyk,9,2020-01-21,Cybersecurity,Boston,United States,North America,5,2015,1.0,BOLDstart Ventures, Google Ventures, Accel,Unknown,3.0
+Kavak,9,2020-10-01,E-Commerce & Direct-To-Consumer,Lerma de Villada,Mexico,North America,4,2016,2.0,DST Global, SoftBank Group, Mountain Nazca,Unknown,3.0
+N26,9,2019-01-10,Fintech,Berlin,Germany,Europe,6,2013,2.0,Redalpine Venture Partners, Earlybird Venture Capital, Valar Ventures,Unknown,3.0
+Klaviyo,9,2020-11-17,Internet Software & Services,Boston,United States,North America,8,2012,0.679,Summit Partners, Accel, Astral Capital,Unknown,3.0
+Niantic,9,2017-11-24,Mobile & Telecommunications,San Francisco,United States,North America,2,2015,0.77,Nintendo, Google, Pokemon Company International, Spark Capital,4.0
+Tanium,9,2015-03-31,Cybersecurity,Kirkland,United States,North America,8,2007,0.775,Andreessen Horowitz, Nor-Cal Invest, TPG Growth,Unknown,3.0
+Dream11,8,2019-04-09,Internet Software & Services,Mumbai,India,Asia,11,2008,2.0,Kaalari Capital, Tencent Holdings, Steadview Capital,Unknown,3.0
+DJI Innovations,8,2015-01-23,Hardware,Shenzhen,China,Asia,9,2006,0.105,Accel Partners, Sequoia Capital,Unknown,Unknown,2.0
+Netskope,8,2018-11-13,Cybersecurity,Santa Clara,United States,North America,6,2012,1.0,Lightspeed Venture Partners, Social Capital, Accel,Unknown,3.0
+Razorpay,8,2020-10-11,Fintech,Bengaluru,India,Asia,7,2013,0.742,Sequoia Capital India, Tiger Global Management, Matrix Partners India,Unknown,3.0
+Dapper Labs,8,2021-03-30,Fintech,Vancouver,Canada,North America,3,2018,0.607,Union Square Ventures, Venrock, Andreessen Horowitz,Unknown,3.0
+Lacework,8,2021-01-07,Cybersecurity,San Jose,United States,North America,6,2015,2.0,Sutter Hill Ventures, Liberty Global Ventures, Coatue Management,Unknown,3.0
+Tipalti,8,2020-10-06,Fintech,San Mateo,United States,North America,10,2010,0.549,01 Advisors, Zeev Ventures, Group 11,Unknown,3.0
+Hopin,8,2020-11-10,Internet Software & Services,London,United Kingdom,Europe,1,2019,1.0,Accel, Northzone Ventures, Institutional Venture Partners,Unknown,3.0
+Caris Life Sciences,8,2021-05-12,Health,Irving,United States,North America,13,2008,1.0,Sixth Street Partners, OrbiMed Advisors, Highland Capital Management,Unknown,3.0
+Ramp,8,2021-03-29,Fintech,New York,United States,North America,2,2019,0.66,D1 Capital Partners, Stripe, Coatue Management,Unknown,3.0
+Tempus,8,2018-03-21,Health,Chicago,United States,North America,3,2015,0.82,New Enterprise Associates, T. Rowe Associates, Lightbank,Unknown,3.0
+Fireblocks,8,2021-07-27,Fintech,New York,United States,North America,3,2018,1.0,Tenaya Capital, Coatue Management, Stripes Group,Unknown,3.0
+Flexport,8,2018-04-30,"Supply Chain, Logistics, & Delivery",San Francisco,United States,North America,5,2013,2.0,Bloomberg Beta, Founders Fund, First Round Capital,Unknown,3.0
+National Stock Exchange of India,7,2020-07-01,Fintech,Mumbai,India,Asia,28,1992,0.297,TA Associates, SoftBank Group, GS Growth,Unknown,3.0
+Meicai,7,2016-06-22,Mobile & Telecommunications,Beijing,China,Asia,2,2014,1.0,Tiger Global Management, Blue Lake Capital, ZhenFund,Unknown,3.0
+Impossible Foods,7,2019-05-13,Consumer & Retail,Redwood City,United States,North America,8,2011,2.0,Khosla Ventures, Horizons Ventures, Temasek Holdings,Unknown,3.0
+CRED,7,2021-04-06,Fintech,Bengaluru,India,Asia,3,2018,0.922,Tiger Global Management, DST Global, Sequoia Capital India,Unknown,3.0
+Attentive,7,2020-09-23,Mobile & Telecommunications,Hoboken,United States,North America,4,2016,0.863,NextView Ventures, Eniac Ventures, Sequoia Capital,Unknown,3.0
+Ola Cabs,7,2014-10-27,Auto & Transportation,Bengaluru,India,Asia,4,2010,4.0,Accel Partners, SoftBank Group, Sequoia Capital,Unknown,3.0
+Rippling,7,2020-08-04,Internet Software & Services,San Francisco,United States,North America,4,2016,0.447,Initialized Capital, Y Combinator, Kleiner Perkins Caufield & Byers,Unknown,3.0
+Carta,7,2019-05-06,Fintech,San Francisco,United States,North America,7,2012,1.0,Menlo Ventures, Spark Capital, Union Square Ventures,Unknown,3.0
+Toss,7,2018-12-09,Fintech,Seoul,South Korea,Asia,5,2013,0.844,Bessemer Venture Partners, Qualcomm Ventures, Kleiner Perkins Caufield & Byers,Unknown,3.0
+Ziroom,7,2018-01-17,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,7,2011,2.0,Sequoia Capital China, Warburg Pincus, General Catalyst,Unknown,3.0
+Scale AI,7,2019-08-05,Artificial Intelligence,San Francisco,United States,North America,3,2016,0.603,Accel, Y Combinator, Index Ventures,Unknown,3.0
+Gong,7,2020-08-12,Artificial Intelligence,Palo Alto,United States,North America,5,2015,0.583,Norwest Venture Partners, Next World Capital, Wing Venture Capital,Unknown,3.0
+TripActions,7,2018-11-08,Travel,Palo Alto,United States,North America,3,2015,0.912,Andreessen Horowitz, Lightspeed Venture Partners, Zeev Ventures,Unknown,3.0
+1Password,7,2021-07-08,Cybersecurity,Toronto,Canada,North America,16,2005,0.92,Slack Fund, Accel, Skip Capital,Unknown,3.0
+Automation Anywhere,7,2018-07-02,Artificial Intelligence,San Jose,United States,North America,15,2003,0.849,General Atlantic, Goldman Sachs, New Enterprise Associates,Unknown,3.0
+Gemini,7,2021-11-19,Fintech,New York,United States,North America,6,2015,0.424,Morgan Creek Digital, Marcy Venture Partners, 10T Fund,Unknown,3.0
+ConsenSys,7,2021-11-17,Fintech,New York,United States,North America,7,2014,0.66,Third Point, Electric Capital, Coinbase Ventures,Unknown,3.0
+Ro,7,2020-07-27,Health,New York,United States,North America,3,2017,1.0,Initialized Capital, General Catalyst, SignalFire,Unknown,3.0
+Black Unicorn Factory,6,2021-05-20,Venture Capital & Startup Services,Los Angeles,United States,North America,1,2020,0.645,Barter Ventures,Unknown,Unknown,Unknown,1.0
+Easyhome,6,2018-02-12,Consumer & Retail,Beijing,China,Asia,19,1999,2.0,Alibaba Group, Boyu Capital, Borui Capital,Unknown,3.0
+WeDoctor,6,2015-09-22,Health,Hangzhou,China,Asia,5,2010,1.0,Tencent, Morningside Group,Unknown,Unknown,2.0
+SVOLT,6,2020-06-08,Auto & Transportation,Changzhou,China,Asia,2,2018,3.0,IDG Capital, Bank Of China Group Investment,, SDIC CMC Investment Management,4.0
+Airwallex,6,2019-03-25,Fintech,Melbourne,Australia,Oceania,4,2015,0.802,DST Global, Sequoia Capital China, Tencent Holdings,Unknown,3.0
+Deel,6,2021-04-21,Fintech,San Francisco,United States,North America,3,2018,0.629,Andreessen Horowitz, Spark Capital, Y Combinator,Unknown,3.0
+Mambu,6,2021-01-06,Fintech,Amsterdam,Netherlands,Europe,10,2011,0.448,Runa Capital, Acton Capital Partners, Point Nine Capital,Unknown,3.0
+Mollie,6,2020-09-08,Fintech,Amsterdam,Netherlands,Europe,16,2004,0.928,Technology Crossover Ventures,Unknown,Unknown,Unknown,1.0
+Doctolib,6,2019-03-19,Health,Paris,France,Europe,6,2013,0.815,BPI France, Kerala Ventures, Accel,Unknown,3.0
+FiveTran,6,2020-06-30,Data Management & Analytics,Oakland,United States,North America,8,2012,0.728,Matrix Partners, Andreessen Horowitz, General Catalyst,Unknown,3.0
+Postman,6,2020-06-11,Internet Software & Services,San Francisco,United States,North America,6,2014,0.433,Nexus Venture Partners, CRV, Insight Partners,Unknown,3.0
+Back Market,6,2021-05-18,E-Commerce & Direct-To-Consumer,Paris,France,Europe,7,2014,1.0,Aglae Ventures, Eurazeo, Daphni,Unknown,3.0
+Cityblock Health,6,2020-12-10,Health,Brooklyn,United States,North America,3,2017,0.891,Thrive Capital, Maverick Ventures, Redpoint Ventures,Unknown,3.0
+DataRobot,6,2019-07-29,Artificial Intelligence,Boston,United States,North America,7,2012,1.0,New Enterprise Associates, Accomplice, IA Ventures,Unknown,3.0
+Personio,6,2021-01-19,Internet Software & Services,Munich,Germany,Europe,6,2015,0.524,Global Founders Capital, Nortzone Ventures, Picus Capital,Unknown,3.0
+RELEX Solutions,6,2022-02-17,"Supply Chain, Logistics, & Delivery",Helsinki,Finland,Europe,17,2005,0.803,Blackstone, Technology Crossover Ventures, Summit Partners,Unknown,3.0
+Vice Media,6,2011-04-02,Internet Software & Services,Brooklyn,United States,North America,17,1994,1.0,Technology Crossover Ventures, A&E Television Networks,Unknown,Unknown,2.0
+Workato,6,2021-01-12,Internet Software & Services,Mountain View,United States,North America,8,2013,0.415,Battery Ventures, Storm Ventures, Redpoint Ventures,Unknown,3.0
+Upgrade,6,2020-06-17,Fintech,San Francisco,United States,North America,4,2016,0.587,Union Square Ventures, Ribbit Capital, VY Capital,Unknown,3.0
+Lianjia,6,2016-04-07,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,15,2001,1.0,Tencent, Baidu, Huasheng Capital,Unknown,3.0
+Hinge Health,6,2021-01-06,Health,San Francisco,United States,North America,6,2015,0.826,Atomico, Insight Partners, Coatue Management,Unknown,3.0
+Lyra Health,6,2020-08-25,Health,Burlingame,United States,North America,5,2015,0.91,Greylock Partners, Venrock, Providence Ventures,Unknown,3.0
+Benchling,6,2021-04-14,Internet Software & Services,San Francisco,United States,North America,9,2012,0.412,Thrive Capital, Benchmark, MenloVentures,Unknown,3.0
+Better.com,6,2020-11-10,Fintech,New York,United States,North America,6,2014,0.405,Pine Brook, American Express Ventures, Kleiner Perkins Caufield & Byers,Unknown,3.0
+iCapital Network,6,2021-07-27,Fintech,New York,United States,North America,8,2013,0.729,BlackRock, Blackstone, UBS,Unknown,3.0
+Wiz,6,2021-03-17,Cybersecurity,Tel Aviv,Israel,Asia,1,2020,0.6,Insight Partners, Sequoia Capital, Index Ventures,Unknown,3.0
+DailyHunt,5,2020-12-22,Internet Software & Services,Bengaluru,India,Asia,13,2007,0.869,Falcon Edge Capital, Omidyar Network, Sequoia Capital India,Unknown,3.0
+Howden Group Holdings,5,2020-09-29,Insurance,London,United Kingdom,Europe,26,1994,0.187,General Atlantic, 3i Group, Huagai Capital,Unknown,3.0
+Meesho,5,2021-04-05,Internet Software & Services,Bengaluru,India,Asia,6,2015,1.0,Venture Highway, Sequoia Capital India, Prosus Ventures,Unknown,3.0
+Meizu Technology,5,2014-07-23,Hardware,Zhuhai,China,Asia,11,2003,0.943,Telling Telecommunication Holding Co., Alibaba Group,Unknown,Unknown,2.0
+CloudWalk Technology,5,2018-10-08,Artificial Intelligence,Guangzhou,China,Asia,3,2015,0.514,Oriza Holdings, Guangdong Technology Financial Group,Unknown,Unknown,2.0
+Royole Corporation,5,2015-08-18,Hardware,Shenzhen,China,Asia,3,2012,0.492,Warmsun Holding, IDG Capital Partners,Unknown,Unknown,2.0
+Monzo,5,2018-10-31,Fintech,London,United Kingdom,Europe,3,2015,1.0,Passion Capital, Thrive Capital, Orange Digital Ventures,Unknown,3.0
+Socure,5,2021-03-16,Cybersecurity,New York,United States,North America,9,2012,0.644,Two Sigma Ventures, Flint Capital, Commerce Ventures,Unknown,3.0
+VIPKid,5,2016-08-04,Edtech,Beijing,China,Asia,3,2013,1.0,Sequoia Capital China, Tencent Holdings, Sinovation Ventures,Unknown,3.0
+Vinted,5,2019-11-27,E-Commerce & Direct-To-Consumer,Vilnius,Lithuania,Europe,11,2008,0.562,Accel, Insight Partners, Burda Principal Investments,Unknown,3.0
+Lendable,5,2021-03-31,Fintech,London,United Kingdom,Europe,7,2014,0.286,Ontario Teachers' Pension Plan, Goldman Sachs,Unknown,Unknown,2.0
+UBTECH Robotics,5,2016-07-25,Hardware,Shenzhen,China,Asia,4,2012,0.943,CDH Investments, Goldstone Investments, Qiming Venture Partners,Unknown,3.0
+Anduril,5,2019-09-11,Artificial Intelligence,Irvine,United States,North America,2,2017,0.691,Andreessen Horowitz, Founders Fund, Revolution Ventures,Unknown,3.0
+Checkr,5,2019-09-19,Internet Software & Services,San Francisco,United States,North America,5,2014,0.559,Y Combinator, Accel, T. Rowe Price,Unknown,3.0
+Color,5,2021-01-04,Health,Burlingame,United States,North America,8,2013,0.497,General Catalyst, Viking Global Investors, T. Rowe Price,Unknown,3.0
+Dataiku,5,2019-12-04,Internet Software & Services,New York,United States,North America,6,2013,0.647,Alven Capital, FirstMark Capital, capitalG,Unknown,3.0
+BetterUp,5,2021-02-25,Internet Software & Services,San Francisco,United States,North America,8,2013,0.567,Threshold Ventures, Lightspeed Venture Partners, Crosslink Capital,Unknown,3.0
+Pleo,5,2021-07-06,Fintech,Copenhagen,Denmark,Europe,6,2015,0.428,Creandum, Founders, Kinnevik,Unknown,3.0
+Trade Republic,5,2021-05-20,Fintech,Berlin,Germany,Europe,6,2015,0.996,Founders Fund, Accel, Creandum,Unknown,3.0
+Chipone,5,2021-12-16,Hardware,Beijing,China,Asia,13,2008,1.0,China Grand Prosperity Investment, Silk Road Huacheng, Oriza Equity Investment,Unknown,3.0
+Collibra,5,2019-01-29,Data Management & Analytics,Brussels,Belgium,Europe,11,2008,0.596,Index Ventures, Battery Ventures, ICONIQ Capital,Unknown,3.0
+Rappi,5,2018-08-31,"Supply Chain, Logistics, & Delivery",Bogota,Colombia,South America,3,2015,2.0,DST Global, Andreessen Horowitz, Sequoia Capital, Redpoint e.ventures,4.0
+6Sense,5,2021-03-30,Artificial Intelligence,San Francisco,United States,North America,8,2013,0.426,Venrock, Battery Ventures, Insight Partners,Unknown,3.0
+Cerebral,5,2021-06-10,Health,San Francisco,United States,North America,1,2020,0.462,Oak HC/FT Partners, Artis Ventures, WestCap Group,Unknown,3.0
+Creditas,5,2020-12-18,Fintech,Sao Paulo,Brazil,South America,8,2012,0.824,Kaszek Ventures, Amadeus Capital Partners, Quona Capital,Unknown,3.0
+OneTrust,5,2019-07-11,Internet Software & Services,Atlanta,United States,North America,3,2016,0.926,Insight Partners,Unknown,Unknown,Unknown,1.0
+QuintoAndar,5,2019-09-09,E-Commerce & Direct-To-Consumer,Campinas,Brazil,South America,7,2012,0.755,Kaszek Ventures, General Atlantic, SoftBank Group,Unknown,3.0
+C6 Bank,5,2020-12-02,Fintech,Sao Paulo,Brazil,South America,2,2018,2.0,Credit Suisse,Unknown,Unknown,Unknown,1.0
+Cockroach Labs,5,2021-01-12,Data Management & Analytics,New York,United States,North America,6,2015,0.633,Google Ventures, Benchmark, FirstMark Capital,Unknown,3.0
+Hopper,5,2021-03-24,Travel,Montreal,Canada,North America,14,2007,0.599,Capital One Growth Ventures, Citi Ventures, OMERS Ventures,Unknown,3.0
+Icertis,5,2019-07-17,Artificial Intelligence,Bellevue,United States,North America,10,2009,0.371,Eight Roads Ventures, Greycroft, Ignition Partners,Unknown,3.0
+Moon Active,5,2020-01-26,Mobile & Telecommunications,Tel Aviv,Israel,Asia,9,2011,0.425,Insight Partners, Andalusian Capital Partners,Unknown,Unknown,2.0
+OfBusiness,5,2021-07-31,E-Commerce & Direct-To-Consumer,Gurgaon,India,Asia,6,2015,0.734,Matrix Partners India, Falcon Edge Capital, SoftBank Group,Unknown,3.0
+Ola Electric Mobility,5,2019-07-02,Auto & Transportation,Bengaluru,India,Asia,2,2017,0.761,SoftBank Group, Tiger Global Management, Matrix Partners India,Unknown,3.0
+Pine Labs,5,2020-01-24,Fintech,Noida,India,Asia,22,1998,0.903,Sequoia Capital India, Temasek, PayPal Ventures,Unknown,3.0
+Qonto,5,2022-01-11,Fintech,Paris,France,Europe,6,2016,0.704,Alven Capital, Valar Ventures, Tencent Holdings,Unknown,3.0
+SambaNova Systems,5,2021-04-13,Data Management & Analytics,Palo Alto,United States,North America,4,2017,1.0,Walden International, Google Ventures, Intel Capital,Unknown,3.0
+United Imaging Healthcare,5,2017-09-15,Health,Shanghai,China,Asia,6,2011,0.503,China Life Insurance, China Development Bank Capital, CITIC Securities International,Unknown,3.0
+WM Motor,5,2019-03-08,Auto & Transportation,Shanghai,China,Asia,4,2015,4.0,Baidu Capital, Linear Venture, Tencent,Unknown,3.0
+ZEPZ,5,2021-08-23,Fintech,London,United Kingdom,Europe,11,2010,0.655,Accel, Technology Crossover Ventures, LeapFrog Investments,Unknown,3.0
+Abogen,4,2021-11-29,Health,Suzhou,China,Asia,2,2019,1.0,Hillhouse Capital Management, SoftBank Group, Qiming Venture Partners,Unknown,3.0
+Greensill,4,2018-07-16,Fintech,London,United Kingdom,Europe,7,2011,2.0,SoftBank Group, General Atlantic,Unknown,Unknown,2.0
+HyalRoute,4,2020-05-26,Mobile & Telecommunications,Singapore,Singapore,Asia,5,2015,0.263,Kuang-Chi,Unknown,Unknown,Unknown,1.0
+Radiology Partners,4,2018-02-26,Health,El Segundo,United States,North America,6,2012,1.0,New Enterprise Associates, Starr Investment Holdings,Unknown,Unknown,2.0
+Yello Mobile,4,2014-11-11,Mobile & Telecommunications,Seoul,South Korea,Asia,2,2012,0.216,Formation 8,Unknown,Unknown,Unknown,1.0
+Turing,4,2021-12-20,Internet Software & Services,Palo Alto,United States,North America,3,2018,0.128,Foundation Capital, Frontier Ventures, AltaIR Capital,Unknown,3.0
+Lenskart,4,2019-12-20,E-Commerce & Direct-To-Consumer,Faridabad,India,Asia,9,2010,0.776,Chiratae Ventures, PremjiInvest, Softbank,Unknown,3.0
+Kraken,4,2019-06-25,Fintech,San Francisco,United States,North America,8,2011,0.119,Bnk To The Future, Trammell Ventures, SBI Investment,Unknown,3.0
+Horizon Robotics,4,2019-02-27,Artificial Intelligence,Beijing,China,Asia,4,2015,2.0,Hillhouse Capital Management, Linear Venture, Morningside Venture Capital,Unknown,3.0
+MoonPay,4,2021-11-22,Fintech,Miami,United States,North America,2,2019,0.555,New Enterprise Associates, Coatue Management, Tiger Global Management,Unknown,3.0
+Celsius Network,4,2021-10-12,Fintech,Hoboken,United States,North America,4,2017,0.864,WestCap Group, Caisse de depot et placement du Quebec,Unknown,Unknown,2.0
+ChargeBee Technologies,4,2021-04-20,Fintech,Walnut,United States,North America,10,2011,0.468,Insight Partners, Tiger Global Management, Accel,Unknown,3.0
+Coalition,4,2021-03-17,Cybersecurity,San Francisco,United States,North America,4,2017,0.505,Two Sigma Ventures, Flint Capital, Commerce Ventures,Unknown,3.0
+Commure,4,2021-09-16,Internet Software & Services,San Francisco,United States,North America,4,2017,0.542,General Catalyst, HCA Healthcare,Unknown,Unknown,2.0
+Flock Safety,4,2021-07-13,Hardware,Atlanta,United States,North America,4,2017,0.381,Matrix Partners, Initialized Capital, Tiger Global Management,Unknown,3.0
+Handshake,4,2021-05-12,Internet Software & Services,San Francisco,United States,North America,7,2014,0.434,Kleiner Perkins Caufield & Byers, Lightspeed Venture Partners, True Ventures,Unknown,3.0
+Highspot,4,2021-02-22,Internet Software & Services,Seattle,United States,North America,8,2013,0.643,Madrona Venture Group, Shasta Ventures, Salesforce Ventures,Unknown,3.0
+Indigo Ag,4,2017-09-26,Artificial Intelligence,Boston,United States,North America,3,2014,1.0,Activant Capital Group, Alaska Permanent Fund, Baillie Gifford & Co.,Unknown,3.0
+Mirakl,4,2020-09-22,E-Commerce & Direct-To-Consumer,Paris,France,Europe,9,2011,0.948,Elaia Partners, 83North, Felix Capital,Unknown,3.0
+Rec Room,4,2021-03-23,Internet Software & Services,Seattle,United States,North America,5,2016,0.294,First Round Capital, Sequoia Capital, Index Ventures,Unknown,3.0
+Tekion,4,2020-10-21,Internet Software & Services,San Ramon,United States,North America,4,2016,0.435,Airbus Ventures, Index Ventures, Advent International,Unknown,3.0
+Otto Bock HealthCare,4,2017-06-24,Health,Duderstadt,Germany,Europe,98,1919,0.0,EQT Partners,Unknown,Unknown,Unknown,1.0
+Outreach,4,2019-04-16,Internet Software & Services,Seattle,United States,North America,8,2011,0.489,Mayfield Fund, M12, Trinity Ventures,Unknown,3.0
+WeRide,4,2020-12-23,Auto & Transportation,Guangzhou,China,Asia,3,2017,1.0,Atop Capital, IDInvest Partners, Qiming Venture Partners,Unknown,3.0
+Applied Intuition,4,2020-10-22,Data Management & Analytics,Sunnyvale,United States,North America,3,2017,0.352,Andreessen Horowitz, Lux Capital, General Catalyst,Unknown,3.0
+Course Hero,4,2020-02-12,Edtech,Redwood City,United States,North America,14,2006,0.477,NewView Capital, Maveron, Ridge Ventures,Unknown,3.0
+Relativity,4,2021-03-18,Internet Software & Services,Chicago,United States,North America,20,2001,0.125,Silver Lake, ICONIQ Capital,Unknown,Unknown,2.0
+Whoop,4,2020-10-28,E-Commerce & Direct-To-Consumer,Boston,United States,North America,8,2012,0.404,NextView Ventures, Promus Ventures, Two Sigma Ventures,Unknown,3.0
+Arctic Wolf Networks,4,2020-10-22,Cybersecurity,Eden Prairie,United States,North America,8,2012,0.498,Lightspeed Venture Partners, Redpoint Ventures, Viking Global Investors,Unknown,3.0
+GOAT,4,2020-09-23,E-Commerce & Direct-To-Consumer,Culver City,United States,North America,5,2015,0.493,Upfront Ventures, Webb Investment Network, D1 Capital Partners,Unknown,3.0
+Noom,4,2021-05-24,Health,New York,United States,North America,13,2008,0.657,Qualcomm Ventures, Samsung Ventures, Silver Lake,Unknown,3.0
+Papaya Global,4,2021-03-04,Internet Software & Services,New York,United States,North America,5,2016,0.44,Bessemer Venture Partners, Insight Partners, New Era Ventures,Unknown,3.0
+Redwood Materials,4,2021-07-28,Energy & Clean Tech,Carson City,United States,North America,4,2017,0.792,Breakthrough Energy Ventures, Capricorn Investment Group, Valor Equity Partners,Unknown,3.0
+ShareChat,4,2021-04-08,Internet Software & Services,Bengaluru,India,Asia,6,2015,1.0,India Quotient, Elevation Capital, Lightspeed Venture Partners,Unknown,3.0
+Sorare,4,2021-09-21,E-Commerce & Direct-To-Consumer,Paris,France,Europe,2,2019,0.739,Benchmark, Accel, SoftBank Group,Unknown,3.0
+VAST Data,4,2020-04-16,Data Management & Analytics,New York,United States,North America,4,2016,0.263,Norwest Venture Partners, Goldman Sachs, Dell Technologies Capital,Unknown,3.0
+Articulate,4,2021-07-01,Edtech,New York,United States,North America,6,2015,2.0,Blackstone, ICONIQ Growth, General Atlantic,Unknown,3.0
+Dutchie,4,2021-03-16,E-Commerce & Direct-To-Consumer,Bend,United States,North America,4,2017,0.603,Casa Verde Capital, Gron Ventures, Thrity Five Ventures,Unknown,3.0
+FalconX,4,2021-08-10,Fintech,San Mateo,United States,North America,3,2018,0.324,Tiger Global Management, American Express Ventures, B Capital Group,Unknown,3.0
+Guild Education,4,2019-11-13,Internet Software & Services,Denver,United States,North America,4,2015,0.379,General Atlantic, Blackstone, ICONIQ Growth,Unknown,3.0
+Chainalysis,4,2020-11-23,Fintech,New York,United States,North America,6,2014,0.367,Addition, Benhcmark, Accel,Unknown,3.0
+dbt Labs,4,2021-06-30,Data Management & Analytics,Philadelphia,United States,North America,5,2016,0.414,Andreessen Horowitz, Amplify Partners, Sequoia Capital,Unknown,3.0
+Globalization Partners,4,2022-01-24,Internet Software & Services,Boston,United States,North America,10,2012,0.35,Vista Equity Partners, Wincove, TDR Capital,Unknown,3.0
+Intarcia Therapeutics,4,2014-04-01,Health,Boston,United States,North America,19,1995,1.0,New Enterprise Associates, New Leaf Venture Partners, Charter Venture Capital,Unknown,3.0
+Relativity Space,4,2020-11-23,Aerospace & Defense,Inglewood,United States,North America,4,2016,1.0,Playground Global, Bond, Tribe Capital,Unknown,3.0
+StockX,4,2019-06-26,E-Commerce & Direct-To-Consumer,Detroit,United States,North America,4,2015,0.495,Google Ventures, Battery Ventures, DST Global,Unknown,3.0
+ThoughtSpot,4,2018-05-08,Internet Software & Services,Sunnyvale,United States,North America,6,2012,0.664,Lightspeed Venture Partners, Khosla Ventures, Geodesic Capital,Unknown,3.0
+SSENSE,4,2021-06-08,E-Commerce & Direct-To-Consumer,Montreal,Canada,North America,18,2003,,Sequoia Capital,Unknown,Unknown,Unknown,1.0
+BitPanda,4,2021-03-16,Fintech,Vienna,Austria,Europe,7,2014,0.546,Speedinvest, Valar Ventures, Uniqa Ventures,Unknown,3.0
+Dataminr,4,2018-06-04,Artificial Intelligence,New York,United States,North America,9,2009,1.0,Venrock, Institutional Venture Partners, Goldman Sachs,Unknown,3.0
+Weee!,4,2021-03-16,"Supply Chain, Logistics, & Delivery",Fremont,United States,North America,6,2015,0.864,Goodwater Capital, iFly, XVC Venture Capital,Unknown,3.0
+Medlinker,4,2018-07-31,Health,Chengdu,China,Asia,4,2014,0.761,China Health Industry Investment Fund, China Renaissance, and Sequoia Capital China,Unknown,3.0
+Hozon Auto,4,2022-02-22,Auto & Transportation,Shanghai,China,Asia,8,2014,2.0,HD Capital, Qihoo 360 Technology, China Fortune Land Development,Unknown,3.0
+Aurora Solar,4,2021-05-24,Internet Software & Services,San Francisco,United States,North America,8,2013,0.523,Fifth Wall Ventures, Energize Ventures, ICONIQ Capital,Unknown,3.0
+Branch,4,2018-09-10,Mobile & Telecommunications,Redwood City,United States,North America,4,2014,0.667,New Enterprise Associates, Pear, Cowboy Ventures,Unknown,3.0
+BrowserStack,4,2021-06-16,Internet Software & Services,Dublin,Ireland,Europe,10,2011,0.25,Accel, Insight Partners, Bond Capital,Unknown,3.0
+Cerebras Systems,4,2018-11-14,Hardware,Los Altos,United States,North America,2,2016,0.72,Benchmark, Foundation Capital, Sequoia Capital,Unknown,3.0
+ClickUp,4,2020-12-15,Internet Software & Services,San Diego,United States,North America,3,2017,0.535,Georgian Partners, Craft Ventures,Unknown,Unknown,2.0
+Clubhouse,4,2021-01-24,Mobile & Telecommunications,San Francisco,United States,North America,1,2020,0.11,Andreessen Horowitz, TQ Ventures,Unknown,Unknown,2.0
+Farmers Business Network,4,2020-08-03,Agriculture & Food Tech,San Carlos,United States,North America,6,2014,0.87,Blackrock, Kleiner Perkins Caulfield & Byers, Google Ventures,Unknown,3.0
+Houzz,4,2014-09-30,E-Commerce & Direct-To-Consumer,Palo Alto,United States,North America,6,2008,0.614,New Enterprise Associates, Sequoia Capital, Comcast Ventures,Unknown,3.0
+MEGVII,4,2017-10-31,Artificial Intelligence,Beijing,China,Asia,6,2011,1.0,Ant Financial Services Group, Russia-China Investment Fund, Foxconn Technology Company,Unknown,3.0
+Melio,4,2021-01-25,Fintech,New York,United States,North America,3,2018,0.504,Accel, Aleph, American Express Ventures,Unknown,3.0
+Next Insurance,4,2019-10-07,Fintech,Palo Alto,United States,North America,3,2016,0.881,Zeev Ventures, Ribbit Capital, TLV Partners,Unknown,3.0
+Olive,4,2020-12-01,Internet Software & Services,Columbus,United States,North America,8,2012,0.856,Drive Capital, General Catalyst, Ascension Ventures,Unknown,3.0
+Patreon,4,2020-09-02,Internet Software & Services,San Francisco,United States,North America,7,2013,0.413,Index Ventures, Thrive Capital, CRV,Unknown,3.0
+PointClickCare,4,2021-01-07,Internet Software & Services,Mississauga,Canada,North America,21,2000,0.23,Dragoneer Investment Group, Hellman & Friedman, JMI Equity,Unknown,3.0
+Rubrik,4,2017-04-28,Data Management & Analytics,Palo Alto,United States,North America,3,2014,0.553,Greylock Partners, Lightspeed Venture Partners, Khosla Ventures,Unknown,3.0
+Vuori,4,2021-10-13,E-Commerce & Direct-To-Consumer,Carlsbad,United States,North America,6,2015,0.445,SoftBank Group, Norwest Venture Partners,Unknown,Unknown,2.0
+Webflow,4,2021-01-13,Internet Software & Services,San Francisco,United States,North America,9,2012,0.335,Accel, Silversmith Capital Partners, capitalG,Unknown,3.0
+Yuga Labs,4,2022-03-22,Fintech,Miami,United States,North America,1,2021,0.45,Andreessen Horowitz, Thrive Capital, Sound Ventures,Unknown,3.0
+Zapier,4,2021-01-14,Internet Software & Services,Sunnyvale,United States,North America,10,2011,0.001,Sequoia Capital, Bessemer Venture Partners, Threshold Ventures,Unknown,3.0
+Dadi Cinema,3,2016-05-11,Media & Entertainment,Shenzhen,China,Asia,10,2006,0.154,Alibaba Pictures Group,Unknown,Unknown,Unknown,1.0
+Kurly,3,2021-07-09,"Supply Chain, Logistics, & Delivery",Seoul,South Korea,Asia,7,2014,0.77,Sequoia Capital China, DST Global, DST Global,Unknown,3.0
+Moglix,3,2021-05-17,E-Commerce & Direct-To-Consumer,Singapore,Singapore,Asia,6,2015,0.471,Jungle Ventures, Accel, Venture Highway,Unknown,3.0
+OpenAI,3,2019-07-22,Artificial Intelligence,San Francisco,United States,North America,4,2015,1.0,Khosla Ventures,Unknown,Unknown,Unknown,1.0
+Upstox,3,2021-11-29,Fintech,Mumbai,India,Asia,11,2010,0.054,Tiger Global Management, Kalaari Capital,Unknown,Unknown,2.0
+Vista Global,3,2017-08-23,Travel,Dubai,United Arab Emirates,Asia,13,2004,0.418,Rhone Capital,Unknown,Unknown,Unknown,1.0
+Yixia,3,2015-11-24,Mobile & Telecommunications,Beijing,China,Asia,4,2011,0.775,Sequoia Capital China, Sina Weibo, Kleiner Perkins Caufield & Byers, Redpoint Ventures,4.0
+Automattic,3,2013-05-27,Internet Software & Services,San Francisco,United States,North America,8,2005,0.859,Insight Venture Partners, Lowercase Capital, Polaris Partners,Unknown,3.0
+OakNorth Bank,3,2017-10-12,Fintech,London,United Kingdom,Europe,2,2015,1.0,Clermont Group, Coltrane Asset Management, Toscafund Asset Management,Unknown,3.0
+Worldcoin,3,2021-06-29,Fintech,San Francisco,United States,North America,2,2019,0.125,Day One Ventures, Coinbase Ventures, Andreessen Horowitz,Unknown,3.0
+Hive Box,3,2018-01-23,"Supply Chain, Logistics, & Delivery",Shenzhen,China,Asia,3,2015,1.0,Eastern Bell Capital, SF Holding Co, STO Express,Unknown,3.0
+Trax,3,2019-07-22,Artificial Intelligence,Singapore,Singapore,Asia,9,2010,1.0,Hopu Investment Management, Boyu Capital, DC Thomson Ventures,Unknown,3.0
+MessageBird,3,2020-10-08,Mobile & Telecommunications,Amsterdam,Netherlands,Europe,9,2011,1.0,Y Combinator, Atomico, Accel,Unknown,3.0
+Cohesity,3,2018-06-11,Data Management & Analytics,San Jose,United States,North America,5,2013,0.66,SoftBank Group, Sequoia Capital, Wing Venture Capital,Unknown,3.0
+Cybereason,3,2019-08-06,Cybersecurity,Boston,United States,North America,7,2012,0.714,SoftBank Group, CRV, Spark Capital,Unknown,3.0
+A24 Films,3,2022-03-09,Media & Entertainment,New York,United States,North America,10,2012,0.225,Stripes Group, Neuberger Berman,Unknown,Unknown,2.0
+Acronis,3,2019-09-18,Cybersecurity,Schaffhausen,Switzerland,Europe,16,2003,0.408,Goldman Sachs, VebVentures, Insight Partners,Unknown,3.0
+Aura,3,2021-06-09,Cybersecurity,Burlington,United States,North America,2,2019,0.5,Warburg Pincus, General Catalyst,Unknown,Unknown,2.0
+BYTON,3,2018-04-20,Auto & Transportation,Nanjing,China,Asia,2,2016,1.0,FAW Group, Tencent Holdings, Tus Holdings,Unknown,3.0
+Cato Networks,3,2020-11-17,Cybersecurity,Tel Aviv,Israel,Asia,5,2015,0.532,Aspect Ventures, SingTel Innov8, Greylock Partners,Unknown,3.0
+Digit Insurance,3,2021-01-15,Fintech,Bengaluru,India,Asia,5,2016,0.531,Fairfax Financial Holdings, A91 Partners, TVS Capital,Unknown,3.0
+Fetch Rewards,3,2021-03-31,E-Commerce & Direct-To-Consumer,Madison,United States,North America,7,2014,0.582,Greycroft, Loeb.NYC, DST Global,Unknown,3.0
+Games24x7,3,2022-03-30,Internet Software & Services,Mumbai,India,Asia,16,2006,0.075,Tiger Global Management, The Raine Group, Malabar Investments,Unknown,3.0
+GoStudent,3,2021-06-22,Edtech,Vienna,Austria,Europe,4,2017,0.685,DN Capital, Left Lane Capital, Coatue Management,Unknown,3.0
+Immutable,3,2022-03-07,Fintech,Sydney,Australia,Oceania,4,2018,0.28,Fabric Ventures, AirTree Ventures, Temasek,Unknown,3.0
+Infra.Market,3,2021-02-25,E-Commerce & Direct-To-Consumer,Thane,India,Asia,5,2016,0.274,Accel, Tiger Global Management, Nexus Venture Partners,Unknown,3.0
+Side,3,2021-03-22,Internet Software & Services,San Francisco,United States,North America,4,2017,0.314,Coatue Managemeny, Trinity Ventures, Matrix Partners,Unknown,3.0
+SiFive,3,2022-03-16,Hardware,San Mateo,United States,North America,7,2015,0.366,Sutter Hill Ventures, Osage University Partners, Spark Capital,Unknown,3.0
+Somatus,3,2022-02-23,Health,McLean,United States,North America,6,2016,0.465,The Blue Venture Fund, Flare Capital Partners, Longitude Capital,Unknown,3.0
+Sysdig,3,2021-04-28,Cybersecurity,San Francisco,United States,North America,8,2013,0.73,Accel, Bain Capital Ventures, Insight Partners,Unknown,3.0
+Uniphore,3,2022-02-16,Artificial Intelligence,Palo Alto,United States,North America,14,2008,0.607,Chiratae Ventures, March Capital Partners, National Grid Partners,Unknown,3.0
+Varo Bank,3,2021-09-09,Fintech,San Francisco,United States,North America,6,2015,0.987,Warburg Pincus, The Rise Fund, HarbourVest Partners,Unknown,3.0
+Vercel,3,2021-06-23,Internet Software & Services,San Francisco,United States,North America,6,2015,0.313,CRV, Accel, Google Ventures,Unknown,3.0
+Oura,3,2022-04-05,Health,Oulu,Finland,Europe,9,2013,0.148,Forerunner Ventures, Lifeline Ventures, MSD Capital,Unknown,3.0
+Unacademy,3,2020-09-02,Edtech,Bengaluru,India,Asia,5,2015,0.789,Blume Ventures, Nexus Venture Partners, Sequoia Capital India,Unknown,3.0
+Axonius,3,2021-03-01,Cybersecurity,New York,United States,North America,4,2017,0.395,Vertex Ventures Israel, Bessemer Venture Partners, Emerge,Unknown,3.0
+Clari,3,2021-03-03,Internet Software & Services,Sunnyvale,United States,North America,9,2012,0.496,Sequoia Capital, Bain Capital Ventures, enaya Capital,Unknown,3.0
+ManoMano,3,2021-07-05,E-Commerce & Direct-To-Consumer,Paris,France,Europe,8,2013,0.706,General Atlantic, Piton Capital, Partech Partners,Unknown,3.0
+Pendo,3,2019-10-17,Internet Software & Services,Raleigh,United States,North America,6,2013,0.357,Contour Venture Partners, Battery Ventures, Core Capital Partners,Unknown,3.0
+Plume,3,2021-02-23,Internet Software & Services,Palo Alto,United States,North America,6,2015,0.722,Insight Partners, Jackson Square Ventures, Liberty Gloval Ventures,Unknown,3.0
+JumpCloud,3,2021-09-13,Data Management & Analytics,Louisville,United States,North America,9,2012,0.407,Foundry Group, General Atlantic, BlackRock,Unknown,3.0
+Project44,3,2021-06-01,"Supply Chain, Logistics, & Delivery",Chicago,United States,North America,7,2014,0.818,Emergence Capital Partners, 8VC, Chicago Ventures,Unknown,3.0
+Sourcegraph,3,2021-07-13,Internet Software & Services,San Francisco,United States,North America,8,2013,0.248,Redpoint Ventures, Goldcrest Capital, Insight Partners,Unknown,3.0
+OwnBackup,3,2021-01-28,Data Management & Analytics,Englewood Cliffs,United States,North America,6,2015,0.507,Insight Partners, Salesforce Ventures, Vertex Ventures,Unknown,3.0
+Starburst,3,2021-01-06,Data Management & Analytics,Boston,United States,North America,4,2017,0.414,Index Ventures, Coatue Management, Andreessen Horowitz,Unknown,3.0
+Youxia Motors,3,2018-04-02,Auto & Transportation,Shanghai,China,Asia,4,2014,1.0,China Environmental Protection Industry, China Fortune Ocean,Unknown,Unknown,2.0
+Zetwerk,3,2021-08-20,Internet Software & Services,Bengaluru,India,Asia,3,2018,0.543,Sequoia Capital India, Kae Capital, Accel,Unknown,3.0
+Cars24,3,2020-11-24,E-Commerce & Direct-To-Consumer,Gurgaon,India,Asia,5,2015,1.0,Moore Strategic Ventures, DST Global, Sequoia Capital India,Unknown,3.0
+Ethos,3,2021-05-11,Fintech,San Francisco,United States,North America,5,2016,0.407,Sequoia Capital, Google Ventures, Accel,Unknown,3.0
+Komodo Health,3,2020-05-22,Health,San Francisco,United States,North America,6,2014,0.314,Andreessen Horowitz, IA Ventures, Felicis Ventures,Unknown,3.0
+Nextiva,3,2021-09-14,Internet Software & Services,Scottsdale,United States,North America,13,2008,0.2,Goldman Sachs Asset Management,Unknown,Unknown,Unknown,1.0
+o9 Solutions,3,2020-04-28,Artificial Intelligence,Dallas,United States,North America,11,2009,0.417,KKR,Unknown,Unknown,Unknown,1.0
+Scopely,3,2019-10-29,Mobile & Telecommunications,Culver City,United States,North America,8,2011,0.999,Greycroft, Sands Capital, Revolution Growth,Unknown,3.0
+Sila Nanotechnologies,3,2019-04-16,Energy & Clean Tech,Alameda,United States,North America,8,2011,0.88,Bessemer Venture Partners, Sutter Hill Ventures, Matrix Partners,Unknown,3.0
+Via,3,2020-03-30,Auto & Transportation,New York,United States,North America,8,2012,0.777,83North, RiverPark Ventures, Pitango Venture Capital,Unknown,3.0
+Transmit Security,3,2021-06-22,Cybersecurity,Tel Aviv,Israel,Asia,7,2014,0.583,General Atlantic, Insight Partners, Vintage Investment Partners,Unknown,3.0
+BlockDaemon,3,2021-09-21,Fintech,Los Angeles,United States,North America,4,2017,0.398,BOLDstart Ventures, Lerer Hippeau, Kenetic Capital,Unknown,3.0
+Convoy,3,2018-09-21,"Supply Chain, Logistics, & Delivery",Seattle,United States,North America,3,2015,0.666,Greylock Partners, capitalG, Y Combinator,Unknown,3.0
+Dream Games,3,2021-06-30,Mobile & Telecommunications,Istanbul,Turkey,Europe,2,2019,0.468,Makers Fund, Index Ventures, Inova Ventures Participacees,Unknown,3.0
+Illumio,3,2015-04-14,Cybersecurity,Sunnyvale,United States,North America,2,2013,0.558,Data Collective, Formation 8, General Catalyst Partners,Unknown,3.0
+MasterClass,3,2021-05-13,Edtech,San Francisco,United States,North America,6,2015,0.461,Institutional Venture Partners, New Enterprise Associates, Javelin Venture Partners,Unknown,3.0
+Graphcore,3,2018-12-18,Artificial Intelligence,Bristol,United Kingdom,Europe,2,2016,0.682,Dell Technologies Capital, Pitango Venture Capital, Amadeus Capital Partners,Unknown,3.0
+ApplyBoard,3,2020-05-05,Edtech,Kitchener,Canada,North America,5,2015,0.483,Artiman Ventures, Plug and Play Ventures, Anthos Capital,Unknown,3.0
+Blockstream,3,2021-08-24,Fintech,Vancouver,Canada,North America,7,2014,0.299,AME Cloud Ventures, Future Perfect Ventures, Blockchain Capital,Unknown,3.0
+Cedar,3,2021-03-09,Fintech,New York,United States,North America,5,2016,0.326,Thrive Capital, Founders Fund, Cocnord Health Partners,Unknown,3.0
+ContentSquare,3,2021-05-25,Internet Software & Services,Paris,France,Europe,9,2012,0.812,Highland Europe, Eurazeo, Canaan Partners,Unknown,3.0
+Eruditus Executive Education,3,2021-08-12,Edtech,Mumbai,India,Asia,11,2010,0.591,Sequoia Capital India, Softbank, Bertelsmann India Investments,Unknown,3.0
+Innovaccer,3,2021-02-19,Health,San Francisco,United States,North America,7,2014,0.379,M12, WestBridge Capital, Lightspeed Venture Partners,Unknown,3.0
+Ironclad,3,2022-01-18,Internet Software & Services,Sacramento,United States,North America,8,2014,0.334,Accel, Sequoia Capital, Y Combinator,Unknown,3.0
+Skims,3,2021-04-09,E-Commerce & Direct-To-Consumer,Los Angeles,United States,North America,2,2019,0.399,Thrive Capital, Alliance Consumer Growth, Imaginary Ventures,Unknown,3.0
+Thumbtack,3,2015-09-29,E-Commerce & Direct-To-Consumer,San Francisco,United States,North America,7,2008,0.698,Tiger Global, Sequoia Capital, Google Capital,Unknown,3.0
+Zipline,3,2019-05-20,"Supply Chain, Logistics, & Delivery",South San Francisco,United States,North America,5,2014,0.483,Sequoia Capital, Baillie Gifford & Co., Google Ventures,Unknown,3.0
+BharatPe,3,2021-07-30,Fintech,New Delhi,India,Asia,3,2018,0.6,Insight Partners, Sequoia Capital India, BEENEXT,Unknown,3.0
+DriveWealth,3,2021-08-20,Fintech,Chatham,United States,North America,9,2012,0.551,Point72 Ventures, Route 66 Ventures, Accel,Unknown,3.0
+Flink Food,3,2021-09-22,E-Commerce & Direct-To-Consumer,Berlin,Germany,Europe,1,2020,1.0,Mubadala Capital, Bond, Prosus Ventures,Unknown,3.0
+PsiQuantum,3,2021-07-27,Hardware,Palo Alto,United States,North America,5,2016,0.665,Playground Global, M12, BlackRock,Unknown,3.0
+SpotOn,3,2021-05-26,Fintech,San Francisco,United States,North America,4,2017,0.628,Dragoneer Investment Group, DST Global, Franklin Templeton,Unknown,3.0
+Gorillas,3,2021-03-25,E-Commerce & Direct-To-Consumer,Berlin,Germany,Europe,1,2020,1.0,Coatue Management, Atlantic Food Labs, DST Global,Unknown,3.0
+HighRadius,3,2020-01-07,Fintech,Houston,United States,North America,14,2006,0.475,Susquehanna Growth Equity, Citi Ventures, ICONIQ Capital,Unknown,3.0
+Loft,3,2020-01-03,E-Commerce & Direct-To-Consumer,Sao Paulo,Brazil,South America,2,2018,0.788,Monashees+, Andreessen Horowitz, QED Investors,Unknown,3.0
+Nuvemshop,3,2021-08-17,E-Commerce & Direct-To-Consumer,Sao Paulo,Brazil,South America,10,2011,0.628,Kaszek Ventures, Qualcomm Ventures, Accel,Unknown,3.0
+Udaan,3,2018-09-04,"Supply Chain, Logistics, & Delivery",Bengaluru,India,Asia,2,2016,1.0,DST Global, Lightspeed Venture Partners, Microsoft ScaleUp,Unknown,3.0
+Workrise,3,2019-09-30,Internet Software & Services,Austin,United States,North America,5,2014,0.722,Founders Fund, Quantum Energy Partners, Bedrock Capital,Unknown,3.0
+ActiveCampaign,3,2021-04-21,Internet Software & Services,Chicago,United States,North America,18,2003,0.36,Silversmith Capital Partners, Susquehanna Growth Equity, Tiger Global Management,Unknown,3.0
+Age of Learning,3,2016-05-03,Edtech,Glendale,United States,North America,9,2007,0.5,Iconiq Capital,Unknown,Unknown,Unknown,1.0
+Amber Group,3,2021-06-21,Fintech,Singapore,Hong Kong,Asia,6,2015,0.328,Tiger Global Management, Tiger Brokers, DCM Ventures,Unknown,3.0
+Anchorage Digital,3,2021-12-15,Fintech,San Francisco,United States,North America,4,2017,0.487,Andreessen Horowitz, Blockchain Capital, Lux Capital,Unknown,3.0
+BlockFi,3,2021-03-11,Fintech,Jersey City,United States,North America,4,2017,1.0,ConsenSys Ventures, Valar Ventures, PUC,Unknown,3.0
+Calendly,3,2021-01-26,Internet Software & Services,Atlanta,United States,North America,8,2013,0.351,ICONIQ Capital, OpenView Venture Partners,Unknown,Unknown,2.0
+Carbon Health,3,2021-07-21,Health,San Francisco,United States,North America,6,2015,0.523,Brookfield Asset Management, Blackstone, Data Collective,Unknown,3.0
+Circle,3,2018-05-15,Fintech,Boston,United States,North America,5,2013,0.711,General Catalyst, Digital Currency Group, Accel,Unknown,3.0
+CMR Surgical,3,2019-09-17,Health,Cambridge,United Kingdom,Europe,5,2014,0.975,Cambridge Innovation Capital, LGT Capital Partners, Escala Capital,Unknown,3.0
+Contentful,3,2021-07-28,Internet Software & Services,Berlin,Germany,Europe,8,2013,0.333,Balderton Capital, General Catalyst, Tiger Global Management,Unknown,3.0
+Cross River Bank,3,2022-02-11,Fintech,Fort Lee,United States,North America,14,2008,0.775,Battery Ventures, Andreessen Horowitz, Ribbit Capital,Unknown,3.0
+Delhivery,3,2019-02-27,"Supply Chain, Logistics, & Delivery",Gurgaon,India,Asia,8,2011,1.0,Times Internet, Nexus Venture Partners, SoftBank Group,Unknown,3.0
+FlixBus,3,2019-07-18,Auto & Transportation,Munich,Germany,Europe,6,2013,1.0,Holtzbrinck Ventures, Unternehmertum Venture Capital, General Atlantic,Unknown,3.0
+Flutterwave,3,2021-03-09,Fintech,San Francisco,United States,North America,5,2016,0.474,Green Visor Capital, CRE Venture Capital, Greycroft,Unknown,3.0
+Forter,3,2020-11-19,Cybersecurity,New York,United States,North America,7,2013,0.525,Sequoia Capital Israel, Scale Venture Partners, Commerce Ventures,Unknown,3.0
+Grafana Labs,3,2021-03-25,Internet Software & Services,New York,United States,North America,7,2014,0.535,Lightspeed Venture Partners, Lead Edge Capital, Coatue Management,Unknown,3.0
+Groww,3,2021-04-07,Fintech,Bengaluru,India,Asia,4,2017,0.393,Tiger Global Management, Sequoia Capital India, Ribbit Capital,Unknown,3.0
+Inxeption,3,2022-01-13,Fintech,San Francisco,United States,North America,5,2017,0.187,Coatue Management, BMO Capital, Schonfeld Strategic Advisors,Unknown,3.0
+KK Group,3,2019-10-23,E-Commerce & Direct-To-Consumer,Dongguan,China,Asia,4,2015,0.612,Matrix Partners China, Bright Venture Capita, Shenzhen Capital Group,Unknown,3.0
+Lattice,3,2021-03-23,Internet Software & Services,San Francisco,United States,North America,6,2015,0.329,Khosla Ventures, Thrive Capital, Y Combinator,Unknown,3.0
+LaunchDarkly,3,2021-08-10,Internet Software & Services,Oakland,United States,North America,7,2014,0.33,Uncork Capital, Threshold Ventures, Bloomberg Beta,Unknown,3.0
+Lucid,3,2021-06-29,Internet Software & Services,South Jordan,United States,North America,11,2010,0.17,Spectrum Equity, ICONIQ Capital, Grayhawk Capital,Unknown,3.0
+Outschool,3,2021-04-14,Edtech,San Francisco,United States,North America,6,2015,0.24,Uniion Square Ventures, Tiger Global Management, Lightspeed Venture Capital,Unknown,3.0
+Podium,3,2020-04-07,Internet Software & Services,Lehi,United States,North America,6,2014,0.419,Accel, Summit Partners, Google Ventures,Unknown,3.0
+Remote,3,2021-07-13,Fintech,San Francisco,United States,North America,2,2019,0.496,Index Ventures, Sequoia Capital, General Catalyst,Unknown,3.0
+Seismic,3,2018-12-18,Internet Software & Services,San Diego,United States,North America,8,2010,0.427,Jackson Square Ventures, General Atlantic, Lightspeed Venture Partners,Unknown,3.0
+Sky Mavis,3,2021-10-04,Internet Software & Services,Ho Chi Minh City,Vietnam,Asia,2,2019,0.311,Fabric Ventures, 500 Global, Standard Crypto,Unknown,3.0
+SouChe Holdings,3,2017-11-01,E-Commerce & Direct-To-Consumer,Hangzhou,China,Asia,5,2012,1.0,Morningside Ventures, Warburg Pincus, CreditEase Fintech Investment Fund,Unknown,3.0
+TradingView,3,2021-10-14,Fintech,Westerville,United States,North America,10,2011,0.339,Tiger Global Management, Insight Partners, Jump Capital,Unknown,3.0
+Traveloka,3,2017-01-01,Travel,Jakarta,Indonesia,Asia,5,2012,1.0,Global Founders Capital, East Ventures, Expedia Inc.,Unknown,3.0
+wefox,3,2019-03-05,Fintech,Berlin,Germany,Europe,5,2014,0.919,Salesforce Ventures, Seedcamp, OMERS Ventures,Unknown,3.0
+Wildlife Studios,3,2019-12-05,Gaming,Sao Paulo,Brazil,South America,8,2011,0.18,Benchmark, Bessemer Venture Partners,Unknown,Unknown,2.0
+1047 Games,2,2021-09-14,Internet Software & Services,Zephyr Cove,United States,North America,4,2017,0.127,VGames, Lakestar, Galaxy Interactive,Unknown,3.0
+Baiwang,2,2019-03-25,Fintech,Beijing,China,Asia,4,2015,0.224,Guozhong Venture Capital Management, Shenzhen Capital Group, Oriental Fortune Capital,Unknown,3.0
+Boba,2,2022-04-05,Fintech,San Francisco,United States,North America,4,2018,0.045,DeFi Technologies, Hypersphere Ventures, M13,Unknown,3.0
+Bought By Many,2,2021-06-01,Fintech,London,United Kingdom,Europe,9,2012,0.477,Octopus Ventures, Munich Re Ventures, CommerzVentures,Unknown,3.0
+Cambridge Mobile Telematics,2,2018-12-19,Mobile & Telecommunications,Cambridge,United States,North America,8,2010,0.503,SoftBank Group,Unknown,Unknown,Unknown,1.0
+Carzone,2,2019-03-01,E-Commerce & Direct-To-Consumer,Jiangsu,China,Asia,24,1995,0.946,Alibaba Group,Co-Stone Venture Capital, Buhuo Venture Capital,Unknown,3.0
+CFGI,2,2021-09-15,Fintech,Boston,United States,North America,21,2000,0.019,The Carlyle Group, CVC Capital Partners,Unknown,Unknown,2.0
+Cgtz,2,2017-02-21,Fintech,Hangzhou,China,Asia,3,2014,0.536,Shunwei Capital Partners, China Media Group, Guangzhou Huiyin Aofeng Equity Investment Fund,Unknown,3.0
+Changingedu,2,2017-10-30,Edtech,Shanghai,China,Asia,3,2014,0.188,Trustbridge Partners, IDG Capital, Sequoia Capital China,Unknown,3.0
+eDaili,2,2019-02-01,E-Commerce & Direct-To-Consumer,Shanghai,China,Asia,4,2015,0.101,K2VC, Lightspeed China Partners, Sky9 Capital,Unknown,3.0
+ENOVATE,2,2019-04-15,Auto & Transportation,Shanghai,China,Asia,4,2015,1.0,Automobile Industry Guidance Fund,Unknown,Unknown,Unknown,1.0
+Fenbi Education,2,2021-02-07,Edtech,Beijing,China,Asia,6,2015,0.39,Trustbridge Partners, Hony Capital, IDG Capital,Unknown,3.0
+Hesai Tech,2,2020-08-01,Artificial Intelligence,Shanghai,China,Asia,7,2013,0.717,Lightspeed China Partners, Baidu Ventures, Qiming Venture Partners,Unknown,3.0
+Il Makiage,2,2022-01-10,E-Commerce & Direct-To-Consumer,New York,United States,North America,4,2018,0.029,L Catterton, Franklin Templeton, First Light Capital Group,Unknown,3.0
+Iluvatar CoreX,2,2021-03-01,Hardware,Shanghai,China,Asia,6,2015,0.186,Centurium Capital, Cedarlake Capital, Unicom Innovation Venture Capital,Unknown,3.0
+Jusfoun Big Data,2,2018-07-09,Data Management & Analytics,Beijing,China,Asia,8,2010,0.137,Boxin Capital, DT Capital Partners, IDG Capital,Unknown,3.0
+Pagaya,2,2020-06-17,Fintech,Tel Aviv,Israel,Asia,4,2016,0.417,Oak HC/FT Partners, GF Investments, Harvey Golub Family Office,Unknown,3.0
+PolicyBazaar,2,2019-05-06,Fintech,Gurgaon,India,Asia,11,2008,0.634,Info Edge, Softbank Capital,Unknown,Unknown,2.0
+Promasidor Holdings,2,2016-11-08,Consumer & Retail,Bryanston,South Africa,Asia,37,1979,0.556,IFC, Ajinomoto,Unknown,Unknown,2.0
+Tubatu.com,2,2015-03-09,E-Commerce & Direct-To-Consumer,Shenzhen,China,Asia,7,2008,0.216,Sequoia Capital China, Matrix Partners China, 58.com,Unknown,3.0
+Ximalaya FM,2,2017-09-22,Mobile & Telecommunications,Shanghai,China,Asia,5,2012,0.071,China Creation Ventures, Sierra Ventures, Xingwang Investment Management,Unknown,3.0
+HEYTEA,2,2019-07-01,Consumer & Retail,Shenzhen,China,Asia,7,2012,0.594,Sequoia Capital China, Tencent Investment, BA Capital,Unknown,3.0
+BGL Group,2,2017-11-24,Fintech,Peterborough,United Kingdom,Europe,25,1992,0.696,CPP Investment Board,Unknown,Unknown,Unknown,1.0
+Claroty,2,2021-06-17,Cybersecurity,New York,United States,North America,6,2015,0.64,Bessemer Venture Partners, MoreVC, Team8,Unknown,3.0
+Improbable,2,2017-05-11,Internet Software & Services,London,United Kingdom,Europe,5,2012,0.754,Andreessen Horowitz, SoftBank Group, Temasek Holdings,Unknown,3.0
+InMobi,2,2014-12-02,Mobile & Telecommunications,Bengaluru,India,Asia,7,2007,0.221,Kleiner Perkins Caufield & Byers, Softbank Corp., Sherpalo Ventures,Unknown,3.0
+MindMaze,2,2016-01-28,Health,Lausanne,Switzerland,Europe,4,2012,0.34,Hinduja Group,Unknown,Unknown,Unknown,1.0
+Ninja Van,2,2021-09-27,"Supply Chain, Logistics, & Delivery",Singapore,Singapore,Asia,7,2014,0.975,B Capital Group, Monk's Hill Ventures, Dynamic Parcel Distribution,Unknown,3.0
+Pantheon Systems,2,2021-07-13,Internet Software & Services,San Francisco,United States,North America,11,2010,0.2,Foundry Group, Scale Venture Partners, SoftBank Group,Unknown,3.0
+SellerX,2,2021-11-23,E-Commerce & Direct-To-Consumer,Berlin,Germany,Europe,1,2020,0.766,Cherry Ventures, Felix Capital, 83North,Unknown,3.0
+AppDirect,2,2015-10-07,E-Commerce & Direct-To-Consumer,San Francisco,United States,North America,6,2009,0.431,Mithril, iNovia Capital, Foundry Group,Unknown,3.0
+BrewDog,2,2017-04-10,Consumer & Retail,Aberdeen,United Kingdom,Europe,10,2007,0.233,TSG Consumer Partners, Crowdcube,Unknown,Unknown,2.0
+Enflame,2,2021-01-05,Hardware,Shanghai,China,Asia,3,2018,0.472,Tencent Holdings, Delta Capital, Redpoint Ventures China,Unknown,3.0
+Tradeshift,2,2018-05-30,Fintech,San Francisco,United States,North America,9,2009,0.861,Notion Capital, Scentan Ventures, Kite Ventures,Unknown,3.0
+HeartFlow,2,2017-12-04,Health,Redwood City,United States,North America,10,2007,0.568,BlueCross BlueShield Venture Partners, US Venture Partners,Unknown,Unknown,2.0
+Extend,2,2021-05-18,Fintech,San Francisco,United States,North America,2,2019,0.32,GreatPoint Ventures, Meritech Capital Partners, PayPal Ventures,Unknown,3.0
+Airbyte,2,2021-12-17,Internet Software & Services,San Francisco,United States,North America,1,2020,0.181,Accel, Benchmark, SV Angel,Unknown,3.0
+Andela,2,2021-09-29,Internet Software & Services,New York,United States,North America,7,2014,0.381,Spark Capital, Google Ventures, CRE Venture Capital,Unknown,3.0
+Ascend Money,2,2021-09-27,Fintech,Bangkok,Thailand,Asia,8,2013,0.15,Ant Group, Charoen Pokphand Group, Bow Wave Capital,Unknown,3.0
+Athelas,2,2022-01-31,Health,Mountain View,United States,North America,6,2016,0.15,Sequoia Capital, General Catalyst, Human Capital,Unknown,3.0
+Built,2,2021-09-30,Internet Software & Services,Nashville,United States,North America,6,2015,0.289,Nyca Partners, Index Ventures, Technology Crossover Ventures,Unknown,3.0
+candy.com,2,2021-10-21,Fintech,New York,United States,North America,0,2021,0.1,Insight Partners, Softbank Group, Connect Ventures,Unknown,3.0
+Cognite,2,2021-05-19,Data Management & Analytics,Lysaker,Norway,Europe,5,2016,0.225,Technology Crossover Ventures, Accel, Aker,Unknown,3.0
+CoinList,2,2021-10-15,Fintech,San Francisco,United States,North America,4,2017,0.119,Accomplice, Polychain Capital, GoldenTree Asset Management,Unknown,3.0
+Collective Health,2,2019-06-17,Fintech,San Francisco,United States,North America,6,2013,0.719,New Enterprise Associates, Founders Fund, Google Ventures,Unknown,3.0
+Culture Amp,2,2021-07-29,Internet Software & Services,Richmond,Australia,Oceania,12,2009,0.257,Felicis Ventures, Index Ventures, Blackbird Ventures,Unknown,3.0
+Devo,2,2021-10-26,Data Management & Analytics,Cambridge,United States,North America,10,2011,0.381,Insight Partners, Kibo Ventures, Bessemer Venture Partners,Unknown,3.0
+ElasticRun,2,2022-02-07,"Supply Chain, Logistics, & Delivery",Pune,India,Asia,6,2016,0.435,Kalaari Capital, Norwest Venture Partners, Prosus Ventures,Unknown,3.0
+Gett,2,2016-05-24,Auto & Transportation,London,United Kingdom,Europe,6,2010,0.828,Volkswagen, Access Industries, Vostok New Ventures,Unknown,3.0
+ID.me,2,2021-03-19,Cybersecurity,McLean,United States,North America,11,2010,0.142,Moonshots Capital, BoxGroup, Blu Venture Investors,Unknown,3.0
+impact.com,2,2021-07-13,Internet Software & Services,Santa Barbara,United States,North America,13,2008,0.261,Redpoint Ventures, Providence Equity Partners, Silversmith Capital Partners,Unknown,3.0
+Ledger,2,2021-06-10,Hardware,Paris,France,Europe,7,2014,0.466,Digital Currency Group, Draper Esprit, Korelya Capital,Unknown,3.0
+Lusha,2,2021-11-10,Internet Software & Services,New York,United States,North America,5,2016,0.245,PSG, ION Crossover Partners,Unknown,Unknown,2.0
+Matillion,2,2021-09-15,Data Management & Analytics,Altrincham,United Kingdom,Europe,10,2011,0.31,Scale Venture Partners, Sapphire Ventures, Battery Ventures,Unknown,3.0
+MOLOCO,2,2021-04-29,Artificial Intelligence,Redwood City,United States,North America,8,2013,0.192,Smilegate Investment, DSC Investments, KTB Ventures,Unknown,3.0
+Mu Sigma,2,2013-02-07,Data Management & Analytics,Northbrook,United States,North America,9,2004,0.211,Sequoia Capital, General Atlantic,Unknown,Unknown,2.0
+Next Silicon,2,2021-06-14,Hardware,Tel Aviv,Israel,Asia,4,2017,0.203,Amiti Ventures, Playground Global, Aleph,Unknown,3.0
+NotCo,2,2021-07-26,Artificial Intelligence,Santiago,Chile,South America,6,2015,0.37,Kaszek Ventures, SOSV, Tiger Global Management,Unknown,3.0
+Olist,2,2021-12-15,E-Commerce & Direct-To-Consumer,Curitiba,Brazil,South America,6,2015,0.32,Redpoint e.ventures, Valor Capital Group, SoftBank Latin America Fund,Unknown,3.0
+Pacaso,2,2021-03-24,Fintech,Cincinnati,United States,North America,1,2020,0.217,Global Founders Capital, Shea Ventures, Greycroft,Unknown,3.0
+Paradox,2,2021-12-27,Internet Software & Services,Scottsdale,United States,North America,5,2016,0.253,Brighton Park Capital, Blue Cloud Ventures, Workday Ventures,Unknown,3.0
+Persona,2,2021-09-15,Cybersecurity,San Francisco,United States,North America,3,2018,0.218,Coatue Management, Index Ventures, Founders Fund,Unknown,3.0
+SmartRecruiters,2,2021-07-20,Internet Software & Services,San Francisco,United States,North America,11,2010,0.225,Mayfield Fund, Insight Partners, Rembrandt Venture Partners,Unknown,3.0
+Snapdocs,2,2021-05-25,Fintech,San Francisco,United States,North America,9,2012,0.253,Sequoia Capital, Y Combinator, F-Prime Capital,Unknown,3.0
+Solugen,2,2021-09-10,Materials & Chemicals,Houston,United States,North America,5,2016,0.435,Fifty Years Fund, Refactor Capital, Temasek,Unknown,3.0
+StoreDot,2,2022-01-04,Energy & Clean Tech,Herzliya,Israel,Asia,10,2012,0.19,Samsung Ventures, SingulariTeam, BP Ventures,Unknown,3.0
+Strava,2,2020-11-16,Internet Software & Services,San Francisco,United States,North America,11,2009,0.152,Jackson Square Ventures, Madrone Capital Partners, Sequoia Capital,Unknown,3.0
+Temporal,2,2022-02-16,Internet Software & Services,Bellevue,United States,North America,3,2019,0.129,Amplify Partners, Addition, Madrona Venture Group,Unknown,3.0
+TuJia,2,2015-06-17,Travel,Beijing,China,Asia,4,2011,0.755,GGV Capital, QiMing Venture Partnersl,Unknown,Unknown,2.0
+Uplight,2,2021-03-03,Energy & Clean Tech,Boulder,United States,North America,2,2019,,Rubicon Technology Partners, Max Ventures, Inclusive Capital Partners,Unknown,3.0
+Veho,2,2021-12-21,"Supply Chain, Logistics, & Delivery",Boulder,United States,North America,5,2016,0.299,General Catalyst, Origin Ventures, Fontinalis Partners,Unknown,3.0
+Veriff,2,2022-01-26,Artificial Intelligence,Tallinn,Estonia,Europe,7,2015,0.177,Accel, Institutional Venture Partners, Tiger Global Management,Unknown,3.0
+Whatnot,2,2021-09-16,E-Commerce & Direct-To-Consumer,Marina del Rey,United States,North America,2,2019,0.225,Y Combinator, Andreessen Horowitz, Wonder Ventures,Unknown,3.0
+Zenoti,2,2020-12-15,Internet Software & Services,Bellevue,United States,North America,10,2010,0.331,Norwest Venture Partners, Accel, Tiger Global Management,Unknown,3.0
+Zeta,2,2021-05-24,Fintech,San Francisco,United States,North America,6,2015,0.34,Sodexo Ventures, SoftBank Group,Unknown,Unknown,2.0
+Loom,2,2021-05-20,Internet Software & Services,San Francisco,United States,North America,5,2016,0.204,Kleiner Perkins Caufield & Byers, Sequoia Capital, General Catalyst,Unknown,3.0
+Mobile Premier League,2,2021-09-15,Internet Software & Services,Bengaluru,India,Asia,3,2018,0.376,Sequoia Capital India, RTP Global, Go-Ventures,Unknown,3.0
+Uala,2,2021-08-13,Fintech,Buenos Aires,Argentina,South America,4,2017,0.544,Soros Fund Management, Ribbit Capital, Monashees+,Unknown,3.0
+Wenheyou,2,2021-04-17,Consumer & Retail,Hunan,China,Asia,8,2013,0.09,Sequoia Capital China, Warburg Pincus, IDG Capital,Unknown,3.0
+Star Charge,2,2021-05-19,Auto & Transportation,Changzhou,China,Asia,7,2014,0.125,Shunwei Capital Partners, China Media Group, Guangzhou Huiyin Aofeng Equity Investment Fund,Unknown,3.0
+ABL Space Systems,2,2021-03-25,Aerospace & Defense,El Segundo,United States,North America,4,2017,0.419,T. Rowe Price, Lockheed Martin Ventures, Fidelity Investment,Unknown,3.0
+Afiniti,2,2017-04-14,Artificial Intelligence,Hamilton,Bermuda,North America,11,2006,0.12,GAM Holding,Unknown,Unknown,Unknown,1.0
+ASAPP,2,2021-05-19,Artificial Intelligence,New York,United States,North America,7,2014,0.38,March Capital Partners, HOF Capital, Emergence Capital Partners,Unknown,3.0
+BitSight Technologies,2,2021-09-13,Cybersecurity,Boston,United States,North America,8,2013,0.401,Menlo Ventures, GGV Capital, Flybridge Capital Partners,Unknown,3.0
+Cao Cao Mobility,2,2018-01-17,Auto & Transportation,Hangzhou,China,Asia,3,2015,0.744,People Electrical Appliance Group China, Zhongrong International Trust,Unknown,Unknown,2.0
+Capitolis,2,2022-03-22,Fintech,New York,United States,North America,5,2017,0.282,Sequoia Capital, Index Ventures, S Capital,Unknown,3.0
+Carbon,2,2015-08-20,Hardware,Redwood City,United States,North America,2,2013,0.682,Google Ventures, Sequoia Capital, Wakefield Group,Unknown,3.0
+Clio,2,2021-04-27,Internet Software & Services,Burnaby,Canada,North America,13,2008,0.386,OMERS Private Equity, T. Rowe Price, Technology Crossover Ventures,Unknown,3.0
+Cresta,2,2022-03-17,Artificial Intelligence,San Francisco,United States,North America,5,2017,0.151,Andreessen Horowitz, Greylock Partners, Sequoia Capital,Unknown,3.0
+Exabeam,2,2021-06-01,Cybersecurity,Foster City,United States,North America,8,2013,0.39,Norwest Venture Partners, Aspect Ventures, Lightspeed Venture Partners,Unknown,3.0
+ezCater,2,2019-04-02,"Supply Chain, Logistics, & Delivery",Boston,United States,North America,12,2007,0.421,Insight Venture Partners, ICONIQ Capital, Launchpad Venture Group,Unknown,3.0
+HomeLight,2,2021-09-02,Fintech,San Francisco,United States,North America,9,2012,0.219,Zeev Ventures, Menlo Ventures,Crosslink Capital,Unknown,3.0
+HoneyBook,2,2021-05-04,Internet Software & Services,San Francisco,United States,North America,8,2013,0.498,Norwest Venture Partners, Hillsven Capital, Aleph,Unknown,3.0
+Infinidat,2,2015-04-29,Hardware,Waltham,United States,North America,4,2011,0.325,TPG Growth, Goldman Sachs,Unknown,Unknown,2.0
+Mercury,2,2021-07-28,Fintech,San Francisco,United States,North America,4,2017,0.152,Andreessen Horowitz, Coatue Management, Clocktower Technology Ventures,Unknown,3.0
+Paxos,2,2021-04-29,Fintech,New York,United States,North America,9,2012,0.538,Liberty City Ventures, RRE Ventures, Mithril Capital Management,Unknown,3.0
+SafetyCulture,2,2021-05-03,Internet Software & Services,Sydney,Australia,Oceania,17,2004,0.222,Blackbird Ventures, IndexVentures, Tiger Global Management,Unknown,3.0
+SmartHR,2,2021-06-08,Fintech,Tokyo,Japan,Asia,8,2013,0.19,BEENEXT, World Innovation Lab, Light Street Capital,Unknown,3.0
+Tonal,2,2021-03-31,E-Commerce & Direct-To-Consumer,San Francisco,United States,North America,6,2015,0.45,Mayfield Fund, Shasta Ventures, L Catterton,Unknown,3.0
+Truepill,2,2021-10-27,Health,Hayward,United States,North America,5,2016,0.255,Initialized Capital, Sound Ventures, TI Platform Management,Unknown,3.0
+Unite Us,2,2021-03-16,Health,New York,United States,North America,7,2014,0.195,Insight Partners, Sequoia Capital, Index Ventures,Unknown,3.0
+Verkada,2,2020-01-29,Cybersecurity,San Mateo,United States,North America,4,2016,0.139,next47, First Round Capital, Sequoia Capital,Unknown,3.0
+Wayflyer,2,2022-02-01,Fintech,Dublin,Ireland,Europe,3,2019,0.236,QED Investors, DST Global, Left Lane Capital,Unknown,3.0
+Zhubajie,2,2015-06-16,Internet Software & Services,Chongqing,China,Asia,9,2006,0.445,Cybernaut Growth Fund, IDG Capital,Unknown,Unknown,2.0
+Transcarent,2,2022-01-11,Health,San Francisco,United States,North America,2,2020,0.298,Alta Partners, General Catalyst, Jove Equity Partners,Unknown,3.0
+Trader Interactive,2,2021-05-12,Internet Software & Services,Norfolk,United States,North America,4,2017,0.624,Carsales,Unknown,Unknown,Unknown,1.0
+Glossier,2,2019-03-19,Consumer & Retail,New York,United States,North America,5,2014,0.266,Forerunner Ventures, Institutional Venture Partners, Thrive Capital,Unknown,3.0
+Hibob,2,2021-10-12,Internet Software & Services,Tel Aviv,Israel,Asia,6,2015,0.274,Bessemer Venture Partners, Eight Roads Ventures, Battery Ventures,Unknown,3.0
+Jobandtalent,2,2021-12-01,Internet Software & Services,Madrid,Spain,Europe,12,2009,0.902,Kibo Ventures, SoftBank Group, Atomico,Unknown,3.0
+Optimism,2,2022-03-17,Internet Software & Services,San Francisco,United States,North America,3,2019,0.179,Paradigm, Huobi Ventures, Andreessen Horowitz,Unknown,3.0
+solarisBank,2,2021-07-13,Fintech,Berlin,Germany,Europe,5,2016,0.403,Yabeo Capital, SBI Investment, Vulcan Capital,Unknown,3.0
+WEMAKEPRICE,2,2015-09-09,E-Commerce & Direct-To-Consumer,Seoul,South Korea,Asia,6,2009,0.397,IMM Investment, NXC,Unknown,Unknown,2.0
+Alan,2,2021-04-19,Fintech,Paris,France,Europe,5,2016,0.364,Index Ventures, Temasek, Portag3 Ventures,Unknown,3.0
+Biren Technology,2,2021-03-29,Hardware,Shanghai,China,Asia,2,2019,0.285,V FUND, IDG Capital, Green Pine Capital Partners,Unknown,3.0
+Voodoo,2,2020-08-17,Gaming,Paris,France,Europe,7,2013,0.517,Tencent Holdings, Goldman Sachs,Unknown,Unknown,2.0
+Carsome,2,2021-07-12,E-Commerce & Direct-To-Consumer,Selangor,Malaysia,Asia,6,2015,0.577,Gobi Partners, 500 Startups, Ondine Capital,Unknown,3.0
+CircleCI,2,2021-05-11,Internet Software & Services,San Francisco,United States,North America,10,2011,0.315,Threshold Ventures, Baseline Ventures, Harrison Metal,Unknown,3.0
+DealShare,2,2022-01-27,E-Commerce & Direct-To-Consumer,Bengaluru,India,Asia,4,2018,0.612,Alpha Wave Global, Matrix Partners India, Tiger Global Management,Unknown,3.0
+DispatchHealth,2,2021-03-03,Health,Denver,United States,North America,8,2013,0.403,Alta Partners, Questa Capital, Echo Health Venturesl,Unknown,3.0
+Dragos,2,2021-10-28,Cybersecurity,Hanover,United States,North America,5,2016,0.358,DataTribe, Energy Impact Partners, AllegisCyber Capital,Unknown,3.0
+Gousto,2,2020-11-03,"Supply Chain, Logistics, & Delivery",London,United Kingdom,Europe,8,2012,0.311,MMC Ventures, BGF Ventures, Unilever Ventures,Unknown,3.0
+H2O.ai,2,2021-11-07,Artificial Intelligence,Mountain View,United States,North America,10,2011,0.251,Nexus Venture Partners, Transamerica Ventures, Crane Venture Partners,Unknown,3.0
+Harness,2,2021-01-14,Artificial Intelligence,San Francisco,United States,North America,5,2016,0.195,Menlo Ventures, Alkeon Capital Management, Citi Ventures,Unknown,3.0
+Harrys,2,2018-02-16,Consumer & Retail,New York,United States,North America,5,2013,0.792,Thrive Capital, Tiger Global Management, Temasek,Unknown,3.0
+PAX,2,2018-10-22,Consumer & Retail,San Francisco,United States,North America,11,2007,0.542,Tao Capital Partners, Global Asset Capital, Tiger Global Management,Unknown,3.0
+Productboard,2,2022-02-02,Internet Software & Services,San Francisco,United States,North America,8,2014,0.261,Index Ventures, Kleiner Perkins Caufield & Byers, Bessemer Venture Partners,Unknown,3.0
+Reltio,2,2021-11-04,Data Management & Analytics,Redwood City,United States,North America,10,2011,0.237,Crosslink Capital, .406 Ventures, Sapphire Ventures,Unknown,3.0
+Spotter,2,2022-02-16,Fintech,Los Angeles,United States,North America,3,2019,0.231,SoftBank Group, Access Industries, Crossbeam Venture Partners,Unknown,3.0
+Vestiaire Collective,2,2021-03-01,E-Commerce & Direct-To-Consumer,Paris,France,Europe,12,2009,0.663,Eurazeo, IDInvest Partners, Balderton Capital,Unknown,3.0
+Wave,2,2021-09-07,Fintech,Dakar,Senegal,Africa,3,2018,0.2,Stripe, Founders Fund, Partech Partners,Unknown,3.0
+ZenBusiness,2,2021-11-09,Fintech,Austin,United States,North America,6,2015,0.275,Greycroft, Lerer Hippeau, Geekdom Fund,Unknown,3.0
+Bowery Farming,2,2021-05-25,Agriculture & Food Tech,New York,United States,North America,6,2015,0.497,Temasek, Google Ventures, General Catalyst,Unknown,3.0
+Greenlight,2,2020-09-24,Fintech,Atlanta,United States,North America,6,2014,0.557,Relay Ventures, TTV Capital, Canapi Ventures,Unknown,3.0
+KeepTruckin,2,2019-04-23,"Supply Chain, Logistics, & Delivery",San Francisco,United States,North America,6,2013,0.417,Google Ventures, Index Ventures, Scale Venture Partners,Unknown,3.0
+Odoo,2,2021-07-29,Internet Software & Services,Louvain la Neuve,Belgium,Europe,16,2005,0.229,Summit Partners, Noshaq, Sofinnova Partners,Unknown,3.0
+Skydance Media,2,2020-02-11,Media & Entertainment,Santa Monica,United States,North America,10,2010,0.275,RedBird Capital Partners, CJ ENM, Tencent Holdings,Unknown,3.0
+Uptake,2,2015-10-27,Artificial Intelligence,Chicago,United States,North America,1,2014,0.218,Revolution, New Enterprise Associates, Caterpillar,Unknown,3.0
+MoMo,2,2021-12-10,Fintech,Ho Chi Minh City,Vietnam,Asia,8,2013,0.434,Goodwater Capital, Warburg Pincus, GS Growth,Unknown,3.0
+Algolia,2,2021-07-28,Internet Software & Services,San Francisco,United States,North America,9,2012,0.334,Accel, Alven Capital, Storm Ventures,Unknown,3.0
+Pattern,2,2021-10-06,Internet Software & Services,Lehi,United States,North America,8,2013,0.277,Knox Lane, Ainge Advisory, Carlson Private Capital Partners,Unknown,3.0
+Spinny,2,2021-11-24,E-Commerce & Direct-To-Consumer,Gurugram,India,Asia,6,2015,0.509,General Catalyst, Eleation Capital, Avenir Growth Capital,Unknown,3.0
+Trulioo,2,2021-06-07,Cybersecurity,Vancouver,Canada,North America,10,2011,0.474,Blumberg Capital, American Express Ventures, BDC Venture Capital,Unknown,3.0
+Zume,2,2018-11-01,Consumer & Retail,Mountain View,United States,North America,3,2015,0.423,Softbank Group, AME Cloud Ventures, SignalFire,Unknown,3.0
+AIWAYS,2,2018-04-16,Auto & Transportation,Shanghai,China,Asia,1,2017,0.792,Jiangsu Sha Steel Group, Shanghai Puyin Industry, Funa Yuanchuang Technology,Unknown,3.0
+Bitso,2,2021-05-05,Fintech,Mexico City,Mexico,North America,7,2014,0.378,Pantera Capital, QED Investors, Coinbase Ventures,Unknown,3.0
+BloomReach,2,2022-02-23,Artificial Intelligence,Mountain View,United States,North America,13,2009,0.422,Bain Capital Ventures, Sixth Street Growth, Lightspeed Venture Partners,Unknown,3.0
+Current,2,2021-04-27,Fintech,New York,United States,North America,6,2015,0.402,Expa, QED Investors, Foundation Capital,Unknown,3.0
+Dialpad,2,2020-10-06,Internet Software & Services,San Francisco,United States,North America,9,2011,0.4,Andreessen Horowitz, Google Ventures, Section 32,Unknown,3.0
+G7 Networks,2,2022-02-15,"Supply Chain, Logistics, & Delivery",Beijing,China,Asia,16,2006,0.71,Eastern Bell Capital 32, SDIC CMC Investment Management, Trustbridge Partners,Unknown,3.0
+Gympass,2,2019-06-12,Internet Software & Services,New York,United States,North America,7,2012,0.525,General Atlantic, SoftBank Group, Atomico,Unknown,3.0
+MUSINSA,2,2019-11-11,E-Commerce & Direct-To-Consumer,Seoul,South Korea,Asia,18,2001,0.287,Sequoia Capital,Unknown,Unknown,Unknown,1.0
+NuCom Group,2,2018-02-22,E-Commerce & Direct-To-Consumer,Unterfoehring,Germany,Europe,2,2016,0.55,General Atlantic,Unknown,Unknown,Unknown,1.0
+Reify Health,2,2021-08-10,Health,Boston,United States,North America,9,2012,0.259,Sierra Ventures, Battery Ventures, Asset Management Ventures,Unknown,3.0
+Diamond Foundry,2,2021-03-29,Consumer & Retail,San Francisco,United States,North America,9,2012,0.351,Fashion Tech Lab, Fidelity Investments, Vast Ventures,Unknown,3.0
+FullStory,2,2021-08-04,Internet Software & Services,Atlanta,United States,North America,7,2014,0.172,Google Ventures, Kleiner Perkins Caufield & Byers, Stripes Group,Unknown,3.0
+Lightricks,2,2019-07-31,Artificial Intelligence,Jerusalem,Israel,Asia,6,2013,0.305,Viola Ventures, Insight Partners, ClalTech, Goldman Sachs,4.0
+Opentrons,2,2021-09-23,Hardware,New York,United States,North America,7,2014,0.24,SOSV, Khosla Ventures, Lerer Hippeau,Unknown,3.0
+ZocDoc,2,2015-08-20,Health,New York,United States,North America,8,2007,0.374,Founders Fund, Khosla Ventures, Goldman Sachs,Unknown,3.0
+Accelerant,2,2022-01-12,Insurance,Colchester,United Kingdom,Europe,4,2018,0.193,Deer Park Road, Altamont Capital Partners, Eldridge,Unknown,3.0
+Huaqin Telecom Technology,2,2019-10-08,Mobile & Telecommunications,Shanghai,China,Asia,14,2005,0.298,Zhangjiang Haocheng Venture Capital, Walden International, Intel Capital,Unknown,3.0
+Addepar,2,2021-06-15,Fintech,Mountain View,United States,North America,12,2009,0.676,8VC, D1 Capital Partners, Sway Ventures,Unknown,3.0
+YITU Technology,2,2018-03-08,Artificial Intelligence,Shanghai,China,Asia,6,2012,0.401,Sequoia Capital China, Banyan Capital,Unknown,Unknown,2.0
+CloudWalk,2,2021-09-08,Fintech,Sao Paulo,Brazil,South America,6,2015,0.345,Plug and Play Ventures, Valor Capital Group, DST Global,Unknown,3.0
+Retool,2,2021-12-22,Internet Software & Services,San Francisco,United States,North America,4,2017,0.096,Sequoia Capital,Unknown,Unknown,Unknown,1.0
+Volocopter,2,2022-03-04,Auto & Transportation,Bruchsal,Germany,Europe,11,2011,0.599,btov Partners, Geely, Intel Capital,Unknown,3.0
+Acorns,2,2022-03-09,Fintech,Irvine,United States,North America,10,2012,0.507,e.ventures, Bain Capital Ventures, Greycroft,Unknown,3.0
+Aledade,2,2021-01-19,Health,Bethesda,United States,North America,7,2014,0.295,Venrock, CVF Capital Partners, ARCH Venture Partners,Unknown,3.0
+CoinSwitch Kuber,2,2021-10-06,Fintech,Bangalore,India,Asia,4,2017,0.301,Tiger Global Management, Sequoia Capital India, Ribbit Capital,Unknown,3.0
+ConcertAI,2,2022-03-29,Artificial Intelligence,Boston,United States,North America,4,2018,0.3,Sixth Street Partners, Declaration Partners, Maverick Ventures Israel,Unknown,3.0
+Eightfold.ai,2,2020-10-27,Internet Software & Services,Santa Clara,United States,North America,4,2016,0.397,Foundation Capital, Institutional Venture Partners, General Catalyst,Unknown,3.0
+FirstCry,2,2020-02-07,E-Commerce & Direct-To-Consumer,Pune,India,Asia,10,2010,0.441,SoftBank Group, SAIF Partners India, Valiant Capital Partners,Unknown,3.0
+Forto,2,2021-06-21,"Supply Chain, Logistics, & Delivery",Berlin,Germany,Europe,5,2016,0.593,Cherry Ventures, Northzone Ventures, Global Founders Capital,Unknown,3.0
+GoCardless,2,2022-02-08,Fintech,London,United Kingdom,Europe,11,2011,0.529,Accel, Passion Capital, Balderton Capital,Unknown,3.0
+InVision,2,2017-11-01,Internet Software & Services,New York,United States,North America,6,2011,0.349,FirstMark Capital, Tiger Global Management, ICONIQ Capital,Unknown,3.0
+Jeeves,2,2022-03-14,Fintech,Orlando,United States,North America,3,2019,0.268,Tencent Holdings, CRV, Clocktower Technology Ventures,Unknown,3.0
+Medable,2,2021-10-26,Internet Software & Services,Palo Alto,United States,North America,8,2013,0.507,GSR Ventures, Sapphire Ventures, Streamlined Ventures,Unknown,3.0
+Moveworks,2,2021-06-30,Artificial Intelligence,Mountain View,United States,North America,5,2016,0.305,Lightspeed Venture Partners, Sapphire Ventures, Kleiner Perkins Caufield & Byers,Unknown,3.0
+MX Technologies,2,2021-01-13,Fintech,Lehi,United States,North America,11,2010,0.45,Point72 Ventures, Pelion Venture Partners, Commerce Ventures,Unknown,3.0
+PayFit,2,2022-01-06,Fintech,London,United Kingdom,Europe,6,2016,0.496,Accel, frst, Kima Ventures,Unknown,3.0
+ReCharge,2,2021-05-06,Fintech,Los Angeles,United States,North America,7,2014,0.277,ICONIQ Growth, Bain Capital Ventures, Summit Partners,Unknown,3.0
+Roofstock,2,2022-03-10,Fintech,Oakland,United States,North America,7,2015,0.365,Khosla Ventures, Bain Capital Ventures, Lightspeed Venture Partners,Unknown,3.0
+Urban Company,2,2021-04-27,E-Commerce & Direct-To-Consumer,Gurgaon,India,Asia,7,2014,0.371,VY Capital, Accel, Elevation Capital,Unknown,3.0
+Rokt,2,2021-12-16,Internet Software & Services,New York,United States,North America,9,2012,0.487,Square Peg Capital, TDM Growth Partners, Tiger Global Management,Unknown,3.0
+Starling Bank,2,2021-03-08,Fintech,London,United Kingdom,Europe,7,2014,0.791,JTC Group, Qatar Investment Authority, Fidelity Investment,Unknown,3.0
+Ankorstore,2,2022-01-10,E-Commerce & Direct-To-Consumer,Paris,France,Europe,3,2019,0.422,Global Founders Capital, Aglae Ventures, Alven Capital,Unknown,3.0
+4Paradigm,2,2018-12-19,Artificial Intelligence,Beijing,China,Asia,4,2014,1.0,Sequoia Capital China, China Construction Bank, Bank of China,Unknown,3.0
+Advance Intelligence Group,2,2021-09-23,Artificial Intelligence,Singapore,Singapore,Asia,5,2016,0.536,Vision Plus Capital, GSR Ventures, ZhenFund,Unknown,3.0
+Aiven,2,2021-10-18,Internet Software & Services,Helsinki,Finland,Europe,5,2016,0.21,Institutional Venture Partners, Atomico, Earlybird Venture Capital,Unknown,3.0
+Akulaku,2,2022-02-15,E-Commerce & Direct-To-Consumer,Jakarta,Indonesia,Asia,8,2014,0.438,DCM Ventures, IDG Capital, Siam Commercial Bank,Unknown,3.0
+Apeel Sciences,2,2020-05-26,Agriculture & Food Tech,Goleta,United States,North America,8,2012,0.64,Upfront Ventures, Tao Capital Partners, Andreessen Horowitz,Unknown,3.0
+AppsFlyer,2,2020-01-21,Mobile & Telecommunications,San Francisco,United States,North America,9,2011,0.293,Magma Venture Partners, Pitango Venture Capital, Qumra Capital,Unknown,3.0
+Avant,2,2015-09-29,Artificial Intelligence,Chicago,United States,North America,3,2012,0.658,RRE Ventures, Tiger Global, August Capital,Unknown,3.0
+Aviatrix,2,2021-09-08,Internet Software & Services,Santa Clara,United States,North America,7,2014,0.341,Ignition Partners, Formation 8, CRV,Unknown,3.0
+BlaBlaCar,2,2015-09-16,Auto & Transportation,Paris,France,Europe,9,2006,0.449,Accel Partners, Index Ventures, Insight Venture Partners,Unknown,3.0
+Black Sesame Technologies,2,2021-09-22,Artificial Intelligence,Shanghai,China,Asia,5,2016,0.115,Northern Light Venture Capital, Xiaomi, FutureX Capital,Unknown,3.0
+Bunq,2,2021-06-18,Fintech,Amsterdam,Netherlands,Europe,8,2013,0.281,Undisclosed,Unknown,Unknown,Unknown,1.0
+Calm,2,2019-02-06,Consumer & Retail,San Francisco,United States,North America,7,2012,0.218,Insight Venture Partners, TPG Growth, Sound Ventures,Unknown,3.0
+Chipper Cash,2,2021-05-31,Fintech,San Francisco,United States,North America,4,2017,0.302,Deciens Capital, Bezos Expeditions, 500 Startups,Unknown,3.0
+Clearco,2,2021-04-20,Fintech,Toronto,Canada,North America,6,2015,0.433,Highland Capital Partners, Oak HC/FT Partners, Emergence Capital Partners,Unknown,3.0
+ClickHouse,2,2021-10-28,Data Management & Analytics,Portola Valley,United States,North America,0,2021,0.3,Lightspeed Venture Partners, Almaz Capital Partners, Altimeter Capital,Unknown,3.0
+Clip,2,2021-06-10,Fintech,Mexico City,Mexico,North America,9,2012,0.381,Alta Ventures Mexico, General Atlantic, SoftBank Group,Unknown,3.0
+Cloudinary,2,2022-02-15,Internet Software & Services,Santa Clara,United States,North America,11,2011,0.1,Blackstone, Bessemer Venture Partners,Unknown,Unknown,2.0
+Deliverr,2,2021-11-22,"Supply Chain, Logistics, & Delivery",San Francisco,United States,North America,4,2017,0.456,8VC, Activant Capital, GLP Capital Partners,Unknown,3.0
+Divvy Homes,2,2021-08-13,Fintech,San Francisco,United States,North America,4,2017,0.37,Andreessen Horowitz, Caffeinated Capital, SciFi VC,Unknown,3.0
+Dremio,2,2021-01-06,Data Management & Analytics,Santa Clara,United States,North America,6,2015,0.41,Lightspeed Venture Partners, Redpoint Ventures, Norwest Venture Partners,Unknown,3.0
+Druva,2,2019-06-20,Data Management & Analytics,Sunnyvale,United States,North America,12,2007,0.475,Nexus Venture Partners, Tenaya Capital, Sequoia Capital,Unknown,3.0
+Everlaw,2,2020-03-10,Internet Software & Services,Oakland,United States,North America,10,2010,0.299,K9 Ventures, Menlo Ventures, Andreessen Horowitz,Unknown,3.0
+Exotec,2,2022-01-17,Hardware,Croix,France,Europe,7,2015,0.45,Breega Capital, Iris Capital, 360 Capital Partners,Unknown,3.0
+Formlabs,2,2018-08-01,Hardware,Somerville,United States,North America,7,2011,0.251,Pitango Venture Capital, DFJ Growth Fund, Foundry Group,Unknown,3.0
+Guoquan Shihui,2,2021-03-17,Consumer & Retail,Shanghai,China,Asia,4,2017,0.523,Tiantu Capital, CMB International Capital, Vision Knight Capital,Unknown,3.0
+Hive,2,2021-04-21,Artificial Intelligence,San Francisco,United States,North America,8,2013,0.121,Tomales Bay Capital, Bain & Company, General Catalyst,Unknown,3.0
+HuiMin,2,2016-09-05,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,3,2013,0.517,Zheshang Venture Capital, GP Capital, Western Capital Management,Unknown,3.0
+ISN,2,2020-12-17,"Supply Chain, Logistics, & Delivery",Dallas,United States,North America,19,2001,,Blackstone,Unknown,Unknown,Unknown,1.0
+Iterable,2,2021-06-15,Internet Software & Services,San Francisco,United States,North America,8,2013,0.342,CRV, Blue Cloud Ventures, Index Ventures,Unknown,3.0
+Kajabi,2,2021-05-04,Internet Software & Services,Irvine,United States,North America,11,2010,0.55,Meritech Capital Partners, Tiger Global Management, Spectrum Equity,Unknown,3.0
+Kaseya,2,2019-03-27,Cybersecurity,Miami,United States,North America,19,2000,0.545,Insight Partners, TPG Alternative & Renewable Technologies, Ireland Strategic Investment Fund,Unknown,3.0
+Keep,2,2020-05-19,Mobile & Telecommunications,Beijing,China,Asia,6,2014,0.614,Bertelsmann Asia Investments, GGV Capital, Morningside Venture Capital,Unknown,3.0
+KRY,2,2021-04-27,Health,Stockholm,Sweden,Europe,7,2014,0.569,Index Ventures, Creandum, Accel,Unknown,3.0
+Loggi,2,2019-06-05,"Supply Chain, Logistics, & Delivery",Sao Paulo,Brazil,South America,6,2013,0.507,Qualcomm Ventures, SoftBank Group, Monashees+,Unknown,3.0
+LTK,2,2021-11-22,Internet Software & Services,Dallas,United States,North America,10,2011,0.315,SoftBank Group, Maverick Capital,Unknown,Unknown,2.0
+Lunar,2,2021-07-12,Fintech,Aarhus,Denmark,Europe,6,2015,0.448,SEED Capital, Greyhound Capital, Socii Capital,Unknown,3.0
+Mafengwo,2,2019-05-23,Travel,Beijing,China,Asia,9,2010,0.503,Qiming Venture Partners, Capital Today, General Atlantic,Unknown,3.0
+Magic Leap,2,2014-10-21,Hardware,Plantation,United States,North America,4,2010,3.0,Obvious Ventures, Qualcomm Ventures, Andreessen Horowitz,Unknown,3.0
+Misfits Market,2,2021-04-21,E-Commerce & Direct-To-Consumer,Pennsauken,United States,North America,3,2018,0.527,Accel, D1 Capita Partners, Greenoaks Capital Management,Unknown,3.0
+Modern Treasury,2,2021-10-06,Fintech,San Francisco,United States,North America,3,2018,0.183,Benchmark, Altimeter Capital, Quiet Capital,Unknown,3.0
+MURAL,2,2021-07-20,Internet Software & Services,San Francisco,United States,North America,10,2011,0.192,Insight Partners, Tiger Global Management, Gradient Ventures,Unknown,3.0
+Mynt,2,2021-11-01,Fintech,Taguig City,Philippines,Asia,6,2015,0.475,Insight Partners, Warburg Pincus, Ayala Corporation,Unknown,3.0
+Neo4j,2,2021-06-17,Data Management & Analytics,San Mateo,United States,North America,14,2007,0.408,Eight Roads Ventures, One Peak Partners, Creandum,Unknown,3.0
+Netlify,2,2021-11-17,Internet Software & Services,San Francisco,United States,North America,7,2014,0.202,Andreessen Horowitz, Kleiner Perkins Caufield & Byers, EQT Ventures,Unknown,3.0
+OCSiAl,2,2019-03-04,Materials & Chemicals,Leudelange,Luxembourg,Europe,7,2012,0.285,A&NN, Rusnano,Unknown,Unknown,2.0
+Opay,2,2021-08-23,Fintech,Lagos,Nigeria,Africa,3,2018,0.57,Sequoia Capital China, Source Code Capital, Redpoint Ventures China,Unknown,3.0
+Pipe,2,2021-05-19,Fintech,Miami,United States,North America,2,2019,0.566,next47, MaC Venture Capital, FinVC,Unknown,3.0
+Preferred Networks,2,2018-05-17,Artificial Intelligence,Tokyo,Japan,Asia,4,2014,0.147,Toyota Motor Corporation, Mizuho Financial Group, FANUC,Unknown,3.0
+Quora,2,2017-04-21,Internet Software & Services,Mountain View,United States,North America,8,2009,0.226,Y Combinator, Matrix Partners, Benchmark,Unknown,3.0
+Redis Labs,2,2020-08-25,Data Management & Analytics,Mountain View,United States,North America,9,2011,0.356,Viola Ventures, Dell Technologies Capital, Bain Capital Ventures,Unknown,3.0
+SmartNews,2,2019-08-05,Mobile & Telecommunications,Tokyo,Japan,Asia,7,2012,0.41,Japan Post Capital, Globis Capital Partners, Atomico,Unknown,3.0
+Spring Health,2,2021-09-16,Health,New York,United States,North America,5,2016,0.296,Rethink Impact, Work-Bench, RRE Ventures,Unknown,3.0
+StarkWare,2,2021-11-17,Cybersecurity,Netanya,Israel,Asia,3,2018,0.161,Sequoia Capital, Paradigm, Pantera Capital,Unknown,3.0
+SWORD Health,2,2021-11-22,Health,New York,United States,North America,6,2015,0.296,Khosla Ventures, Green Innovations, Founders Fund,Unknown,3.0
+Tier,2,2021-10-25,Travel,Berlin,Germany,Europe,3,2018,0.587,Northzone Ventures, White Star Capital, Novator Partners,Unknown,3.0
+Trendy Group International,2,2012-02-13,Consumer & Retail,Kowloon,Hong Kong,Asia,13,1999,0.2,L Capital Partners,Unknown,Unknown,Unknown,1.0
+Unqork,2,2020-10-06,Fintech,New York,United States,North America,3,2017,0.365,Blackrock, capitalG, World Lab Innovation,Unknown,3.0
+VerbIT,2,2021-06-08,Artificial Intelligence,New York,United States,North America,4,2017,0.432,ClalTech, Vertex Ventures, Oryzn Capital,Unknown,3.0
+Virta Health,2,2020-12-02,Health,San Francisco,United States,North America,6,2014,0.373,Caffeinated Capital, Obvious Ventures, Venrock,Unknown,3.0
+Xinchao Media,2,2018-04-09,Internet Software & Services,Chengdu,China,Asia,11,2007,0.768,JD.com, Baidu, Vision Plus Capital,Unknown,3.0
+Xingyun Group,2,2020-09-24,E-Commerce & Direct-To-Consumer,Shenzhen,China,Asia,5,2015,0.95,Matrix Partners China, Eastern Bell Capital, Hongtai Capital Holdings,Unknown,3.0
+XtalPi,2,2021-08-11,Artificial Intelligence,Shenzhen,China,Asia,7,2014,0.786,Tencent Holdings, 5Y Capital, Sequoia Capital China,Unknown,3.0
+Zilch,2,2021-11-10,Fintech,London,United Kingdom,Europe,3,2018,0.339,Gauss Ventures, Ventura Capital, dmg ventures,Unknown,3.0
+56PINGTAI,1,2021-01-25,"Supply Chain, Logistics, & Delivery",Shanghai,China,Asia,8,2013,0.188,QF Capital, QC Capital, Unicom Innovation Venture Capital,Unknown,3.0
+Alzheon,1,2020-09-30,Health,Framingham,United States,North America,7,2013,0.094,ARCH Venture Partners, Ally Bridge Group,Unknown,Unknown,2.0
+Aprogen,1,2019-05-31,Health,Seongnam Si,South Korea,Asia,19,2000,0.062,Lindeman Asia Investment, Nichi-Iko Pharmaceutical,Unknown,Unknown,2.0
+Axtria,1,2021-05-13,Data Management & Analytics,Berkeley Heights,United States,North America,12,2009,0.206,Helion Venture Partners, Bain Capital Tech Opportunities, Sequoia Capital India,Unknown,3.0
+Cell C,1,2017-08-07,Mobile & Telecommunications,Midrand,South Africa,Africa,16,2001,0.547,Blue Label Telecoms, Net1 UEPS Technologies,Unknown,Unknown,2.0
+China Cloud,1,2018-06-11,Hardware,Wuxi,China,Asia,8,2010,0.523,V Star Capital, GF Xinde Investment Management Co., Haitong Leading Capital Management,Unknown,3.0
+CredAvenue,1,2022-03-07,Fintech,Chennai,India,Asia,2,2020,0.227,Insight Partners, B Capital Group, Lightspeed Venture Partners,Unknown,3.0
+DeepBlue Technology,1,2018-04-16,Artificial Intelligence,Shanghai,China,Asia,4,2014,0.079,DESUN Capital, Yunfeng Capital, Meridian Capital,Unknown,3.0
+dMed Biopharmaceutical,1,2021-07-12,Health,Shanghai,China,Asia,5,2016,0.214,Qiming Venture Partners, Vivo Capital, Sequoia Capital China,Unknown,3.0
+Einride,1,2021-12-31,Auto & Transportation,Stockholm,Sweden,Europe,5,2016,0.151,Temasek, BUILD Capital Partners, Northzone Ventures,Unknown,3.0
+EQRx,1,2021-01-11,Health,Cambridge,United States,North America,1,2020,0.7,Nextech Invest, Casdin Capital, Google Ventures,Unknown,3.0
+Everly Health,1,2020-12-03,E-Commerce & Direct-To-Consumer,Austin,United States,North America,5,2015,0.231,Highland Capital Partners, Next Coast Ventures, SoGal Ventures,Unknown,3.0
+Fair,1,2018-12-20,Auto & Transportation,Santa Monica,United States,North America,2,2016,2.0,CreditEase Fintech Investment Fund, BMW i Ventures, SoftBank Group,Unknown,3.0
+Flipboard,1,2015-07-22,Internet Software & Services,Palo Alto,United States,North America,5,2010,0.211,Kleiner Perkins Caufield & Byers, Comcast Ventures, Insight Partners,Unknown,3.0
+Globality,1,2019-01-22,Artificial Intelligence,Menlo Park,United States,North America,4,2015,0.31,SoftBank Group,Unknown,Unknown,Unknown,1.0
+Hosjoy,1,2018-10-18,E-Commerce & Direct-To-Consumer,Nanjing,China,Asia,9,2009,0.139,U.S.-China Green Fund, Founder H Fund, Richland Equities,Unknown,3.0
+Huisuanzhang,1,2021-05-24,Fintech,Beijing,China,Asia,6,2015,0.227,IDG Capital, Gaocheng Capital, Chuanrong Capital,Unknown,3.0
+HuJiang,1,2015-10-29,Edtech,Shanghai,China,Asia,14,2001,0.223,China Minsheng Investment, Baidu, Wanxin Media,Unknown,3.0
+Hyperchain,1,2021-04-11,Fintech,Hangzhou,China,Asia,5,2016,0.249,Yinhong Equity Investment Fund, E Fund, Ideal International,Unknown,3.0
+iTutorGroup,1,2015-11-18,Edtech,Shanghai,China,Asia,17,1998,0.315,QiMing Venture Partners, Temasek Holdings, Silverlink Capital,Unknown,3.0
+JimuBox,1,2015-04-21,Fintech,Beijing,China,Asia,2,2013,0.131,Matrix Partners China, Ventech China, Shunwei Capital Partners,Unknown,3.0
+Juma Peisong,1,2018-11-26,"Supply Chain, Logistics, & Delivery",Chengdu,China,Asia,7,2011,0.281,Ding Xiang Capital, New Hope Fund, Sino-Ocean Capital,Unknown,3.0
+Justworks,1,2020-01-28,Internet Software & Services,New York,United States,North America,8,2012,0.143,Index Ventures, Thrive Capital, Bain Capital Ventures,Unknown,3.0
+Keenon Robotics,1,2021-09-15,"Supply Chain, Logistics, & Delivery",Shanghai,China,Asia,11,2010,0.229,Yunqi Partners, SoftBank Group, iVision Ventures,Unknown,3.0
+Kuaigou Dache,1,2018-07-13,"Supply Chain, Logistics, & Delivery",Tianjin,China,Asia,4,2014,0.65,Sequoia Capital China, InnoVision Capital, Qianhai Fund of Funds,Unknown,3.0
+LifeMiles,1,2015-07-13,Travel,Bogota,Colombia,South America,4,2011,0.344,Advent International,Unknown,Unknown,Unknown,1.0
+LinkSure Network,1,2015-01-01,Mobile & Telecommunications,Shanghai,China,Asia,2,2013,0.052,Unknown,Unknown,Unknown,Unknown,
+MobiKwik,1,2021-10-13,Fintech,Gurugram,India,Asia,12,2009,0.249,Sequoia Capital India, The Times Group, GMO VenturePartners,Unknown,3.0
+Modernizing Medicine,1,2017-05-10,Health,Boca Raton,United States,North America,7,2010,0.394,Warburg Pincus, Summit Partners, Sands Capital,Unknown,3.0
+OVH,1,2016-08-15,Internet Software & Services,Roubaix,France,Europe,17,1999,1.0,KKR, TowerBrook Capital Partners,Unknown,Unknown,2.0
+Phenom People,1,2021-04-07,Internet Software & Services,Ambler,United States,North America,10,2011,0.163,Sierra Ventures, AXA Venture Partners, Sigma Prime Ventures,Unknown,3.0
+Pipa Coding,1,2021-03-25,Edtech,Beijing,China,Asia,4,2017,0.268,Source Code Capital, XVC Venture Capital, Hillhouse Capital Management,Unknown,3.0
+Qingting FM,1,2021-06-02,Internet Software & Services,Shanghai,China,Asia,10,2011,0.164,China Culture Industrial Investment Fund, We Capital, China Minsheng Investment Group,Unknown,3.0
+Rad Power Bikes,1,2021-10-28,Auto & Transportation,Seattle,United States,North America,14,2007,0.329,Durable Capital Partners, Cercano Management, T. Rowe Price,Unknown,3.0
+Shukun Technology,1,2021-08-16,Artificial Intelligence,Beijing,China,Asia,4,2017,0.211,Marathon Venture Partners, Huagai Capital, China Creation Ventures,Unknown,3.0
+Shulan Health,1,2021-03-01,Health,Hangzhou,China,Asia,6,2015,0.043,Qiming Venture Partners,Unknown,Unknown,Unknown,1.0
+SITECH DEV,1,2019-05-16,Auto & Transportation,Guiyang,China,Asia,2,2017,,China Prosperity Capital,Unknown,Unknown,Unknown,1.0
+Snapdeal,1,2014-05-21,E-Commerce & Direct-To-Consumer,New Delhi,India,Asia,6,2008,2.0,SoftBankGroup, Blackrock, Alibaba Group,Unknown,3.0
+SumUp,1,2019-07-16,Fintech,London,United Kingdom,Europe,8,2011,1.0,American Express Ventures, Goldman Sachs, Bain Capital Credit,Unknown,3.0
+TalkingData,1,2021-01-06,Mobile & Telecommunications,Beijing,China,Asia,8,2013,0.31,N5 Capital, CR Capital Mgmt, JD Digits,Unknown,3.0
+TUNGEE,1,2021-12-15,Artificial Intelligence,Guangzhou,China,Asia,5,2016,0.171,UNITY VENTURES, Qiming Venture Partners, GGV Capital,Unknown,3.0
+UISEE Technology,1,2021-01-25,"Supply Chain, Logistics, & Delivery",Beijing,China,Asia,5,2016,0.154,Shenzhen Capital Group, Robert Bosch Venture Capital, SeptWolves Ventures,Unknown,3.0
+Valgen Medtech,1,2021-05-06,Health,Hangzhou,China,Asia,6,2015,0.188,Sequoia Capital China, China Life Investment Holding Company, Qiming Venture Partners,Unknown,3.0
+Vectra Networks,1,2021-04-29,Artificial Intelligence,San Jose,United States,North America,10,2011,0.352,IA Ventures, Khosla Ventures, AME Cloud Ventures,Unknown,3.0
+Venafi,1,2020-12-10,Cybersecurity,Salt Lake City,United States,North America,20,2000,0.174,Pelion Venture Partners, Foundation Capital, Thoma Bravo,Unknown,3.0
+Wacai,1,2018-07-18,Mobile & Telecommunications,Hangzhou,China,Asia,9,2009,0.369,Qiming Venture Partners, China Broadband Capital, CDH Investments,Unknown,3.0
+WeBull,1,2021-02-18,Fintech,Changsha,China,Asia,5,2016,0.23,Bojiang Capital, Hongdao Capital, Mobai Capital,Unknown,3.0
+WTOIP,1,2018-04-08,Internet Software & Services,Guangzhou,China,Asia,5,2013,0.307,Dark Horse Technology Group, Hopu Investment Management, Kefa Capital,Unknown,3.0
+Xiaobing,1,2021-07-12,Fintech,Beijing,China,Asia,1,2020,,NetEase Capital, Northern Light Venture Capital, Microsoft,Unknown,3.0
+Xiaoe Tech,1,2021-06-15,Internet Software & Services,Shenzhen,China,Asia,6,2015,0.149,GGV Capital, Hillhouse Capital Management, IDG Capital,Unknown,3.0
+Yiguo,1,2016-11-09,"Supply Chain, Logistics, & Delivery",Shanghai,China,Asia,11,2005,0.8,Alibaba Group, KKR, Goldman Sachs,Unknown,3.0
+Yimidida,1,2019-01-14,"Supply Chain, Logistics, & Delivery",Shanghai,China,Asia,4,2015,0.554,Source Code Capital, Global Logistic Properties, K2VC,Unknown,3.0
+Yipin Shengxian,1,2019-03-11,E-Commerce & Direct-To-Consumer,Hefei,China,Asia,6,2013,0.658,Eastern Bell Capital, Capital Today, Longzhu Capital,Unknown,3.0
+Ynsect,1,2019-02-21,Agriculture & Food Tech,Evry,France,Europe,8,2011,0.393,Astanor Ventures, Upfront Ventures, IDInvest Partners,Unknown,3.0
+Hello TransTech,1,2018-06-01,Auto & Transportation,Shanghai,China,Asia,2,2016,2.0,Ant Financial Services Group, GGV Capital,Unknown,Unknown,2.0
+Miaoshou Doctor,1,2019-06-27,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,4,2015,0.947,Sequoia Capital China, Qiming Venture Partners, Tencent Holdings,Unknown,3.0
+ECARX,1,2020-10-26,Auto & Transportation,Wuhan,China,Asia,4,2016,0.394,Geely, SIG Asia Investments, China State Capital Venture Capital Fund,Unknown,3.0
+Eat Just,1,2017-11-30,Consumer & Retail,San Francisco,United States,North America,6,2011,0.44,Khosla Ventures, Horizons Ventures, Founders Fund,Unknown,3.0
+Trumid,1,2020-07-15,Fintech,New York,United States,North America,6,2014,0.66,T. Rowe Price, Dragoneer Investment Group, BlackRock,Unknown,3.0
+Qualia,1,2020-12-21,Fintech,San Francisco,United States,North America,5,2015,0.16,8VC, Menlo Ventures, Tiger Global Management,Unknown,3.0
+Beisen,1,2021-05-11,Internet Software & Services,Beijing,China,Asia,19,2002,0.388,Matrix Partners China, Sequoia Capital China, Genesis Capital,Unknown,3.0
+Earnix,1,2021-02-21,Fintech,Giv atayim,Israel,Asia,20,2001,0.098,Jerusalem Venture Partners, Israel Growth Partners, Insight Partners,Unknown,3.0
+Kujiale,1,2019-10-25,Internet Software & Services,Hangzhou,China,Asia,8,2011,0.235,GGV Capital, IDG Capital, Linear Venture,Unknown,3.0
+Orca Security,1,2021-03-23,Cybersecurity,Portland,United States,North America,2,2019,0.632,YL Ventures, Redpoint Ventures, GGV Capital,Unknown,3.0
+Apus Group,1,2015-01-16,Mobile & Telecommunications,Beijing,China,Asia,1,2014,0.116,Redpoint Ventures, QiMing Venture Partners, Chengwei Capital,Unknown,3.0
+Forte Labs,1,2021-05-12,Fintech,San Francisco,United States,North America,3,2018,0.91,Iris Capital, Accel, Elaia Partners,Unknown,3.0
+CureFit,1,2021-11-10,Health,Bengaluru,India,Asia,5,2016,0.665,Chiratae Ventures, Accel, Kalaari Capital,Unknown,3.0
+DT Dream,1,2017-06-08,Data Management & Analytics,Hangzhou,China,Asia,2,2015,0.267,Alibaba Group, China Everbright Investment Management, Yinxinggu Capital,Unknown,3.0
+fabric,1,2022-02-24,E-Commerce & Direct-To-Consumer,Bellevue,United States,North America,5,2017,0.294,Redpoint Ventures, Norwest Venture Partners, Sierra Ventures,Unknown,3.0
+JOLLY Information Technology,1,2018-05-29,E-Commerce & Direct-To-Consumer,Hangzhou,China,Asia,10,2008,0.096,Legend Capital, CDH Investments, Sequoia Capital China,Unknown,3.0
+K Health,1,2021-01-19,Health,New York,United States,North America,5,2016,0.271,Max Ventures, Mangrove Capital Partners, 14W,Unknown,3.0
+Mofang Living,1,2016-04-13,E-Commerce & Direct-To-Consumer,Shanghai,China,Asia,7,2009,0.65,Warburg Pincus, Aviation Industry Corporation of China,Unknown,Unknown,2.0
+Spendesk,1,2022-01-18,Fintech,Paris,France,Europe,7,2015,0.314,Index Ventures, Eight Roads Ventures, General Atlantic,Unknown,3.0
+TaxBit,1,2021-08-04,Fintech,Draper,United States,North America,3,2018,0.236,Insight Partners, Coinbase Ventures, PayPal Ventures,Unknown,3.0
+XiaoZhu,1,2017-11-01,Travel,Beijing,China,Asia,5,2012,0.572,Morningside Ventures, Capital Today, JOY Capital,Unknown,3.0
+Yijiupi,1,2018-09-20,Consumer & Retail,Beijing,China,Asia,4,2014,0.511,Source Code Capital, Meituan Dianping, Tencent Holdings,Unknown,3.0
+YunQuNa,1,2021-06-29,"Supply Chain, Logistics, & Delivery",Shanghai,China,Asia,6,2015,0.207,Source Code Capital, Coatue Management, DCM Ventures,Unknown,3.0
+Bordrin Motors,1,2019-06-03,Auto & Transportation,Shanghai,China,Asia,3,2016,0.362,China Grand Prosperity Investment, CSC Group,Unknown,Unknown,2.0
+Aleo,1,2022-02-07,Cybersecurity,San Francisco,United States,North America,3,2019,0.228,Slow Ventures, Andreessen Horowitz, SoftBank Group,Unknown,3.0
+Coocaa,1,2018-03-16,Hardware,Shenzhen,China,Asia,12,2006,0.218,Baidu, Tencent Holdings,Unknown,Unknown,2.0
+Gymshark,1,2020-08-14,E-Commerce & Direct-To-Consumer,Solihull,United Kingdom,Europe,8,2012,0.262,General Atlantic,Unknown,Unknown,Unknown,1.0
+M1 Finance,1,2021-07-14,Fintech,Chicago,United States,North America,6,2015,0.323,Left Lane Capital, Clocktower Technology Ventures, Jump Capital,Unknown,3.0
+Ouyeel,1,2019-06-27,Internet Software & Services,Shanghai,China,Asia,4,2015,0.432,Taigang Venture Capital,Unknown,Unknown,Unknown,1.0
+SonderMind,1,2021-07-28,Health,Denver,United States,North America,7,2014,0.183,Kickstart Fund, General Catalyst, Drive Capital,Unknown,3.0
+Astranis Space Technologies,1,2021-04-14,Mobile & Telecommunications,San Francisco,United States,North America,6,2015,0.303,Refactor Capital, Andreessen Horowitz, Fifty Years Fund,Unknown,3.0
+Away,1,2019-05-15,E-Commerce & Direct-To-Consumer,New York,United States,North America,4,2015,0.181,Global Founders Capital, Comcast Ventures, Forerunner Ventures,Unknown,3.0
+Cabify,1,2018-01-22,Auto & Transportation,Madrid,Spain,Europe,7,2011,0.407,Seaya Ventures, Otter Rock Capital, Rakuten,Unknown,3.0
+Clarify Health,1,2022-04-05,Health,San Francisco,United States,North America,7,2015,0.328,KKR, Aspenwood Ventures, Spark Capital,Unknown,3.0
+Coda,1,2021-07-08,Internet Software & Services,Mountain View,United States,North America,7,2014,0.24,Greylock Partners, General Catalyst, Khosla Ventures,Unknown,3.0
+Deezer,1,2018-08-02,Internet Software & Services,Paris,France,Europe,11,2007,0.532,Orange Digital Ventures, Access Industries,Unknown,Unknown,2.0
+Degreed,1,2021-04-13,Edtech,Pleasanton,United States,North America,9,2012,0.318,Signal Peak Ventures, Owl Ventures, Jump Capital,Unknown,3.0
+Deliverect,1,2022-01-24,Fintech,Ghent,Belgium,Europe,4,2018,0.237,Newion Partners, SmartFin Capital, OMERS Ventures,Unknown,3.0
+Envoy,1,2022-01-11,Internet Software & Services,San Francisco,United States,North America,9,2013,0.17,Andreessen Horowitz, Initialized Capital, TriplePoint Capital,Unknown,3.0
+Epidemic Sound,1,2021-03-11,Internet Software & Services,Stockholm,Sweden,Europe,12,2009,0.509,EQT Partners, Blackstone,Unknown,Unknown,2.0
+Figment,1,2021-12-20,Internet Software & Services,Toronto,Canada,North America,3,2018,0.165,Bonfire Ventures, Two Sigma Ventures, FJ Labs,Unknown,3.0
+Firebolt,1,2022-01-26,Data Management & Analytics,Tel Aviv,Israel,Asia,3,2019,0.264,TLV Partners, Zeev Ventures, Bessemer Venture Partners,Unknown,3.0
+Five Star Business Finance,1,2021-03-26,Fintech,Chennai,India,Asia,37,1984,0.456,Sequoia Capital India, Tiger Global Management, Tencent,Unknown,3.0
+GupShup,1,2021-04-08,Internet Software & Services,San Francisco,United States,North America,10,2011,0.384,Helion Venture Partners, Tiger Global management, CRV,Unknown,3.0
+Kong,1,2020-12-31,Internet Software & Services,San Francisco,United States,North America,13,2007,0.169,New Enterprise Associates, CRV, Index Ventures,Unknown,3.0
+Koudai,1,2014-10-23,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,4,2010,0.368,New Enterprise Associates, Tiger Global management, Tencent,Unknown,3.0
+Panther Labs,1,2021-12-02,Cybersecurity,San Francisco,United States,North America,3,2018,0.141,Innovation Endeavors, s28 Capital, Lightspeed Venture Partners,Unknown,3.0
+Papa,1,2021-11-04,Health,Miami,United States,North America,5,2016,0.241,Initialized Capital, Canaan Partners, Sound Ventures,Unknown,3.0
+Pristyn Care,1,2021-12-07,Health,Gurugram,India,Asia,3,2018,0.177,Sequoia Capital India, Hummingbird Ventures, Epiq Capital,Unknown,3.0
+Rebel Foods,1,2021-10-07,E-Commerce & Direct-To-Consumer,Pune,India,Asia,10,2011,0.521,Sequoia Capital India, Lightbox Ventures, Coatue Management,Unknown,3.0
+Salt Security,1,2022-02-10,Cybersecurity,Palo Alto,United States,North America,6,2016,0.271,Y Combinator, S Capital, Tenaya Capital,Unknown,3.0
+Scalable Capital,1,2021-06-08,Fintech,Munich,Germany,Europe,7,2014,0.314,BlackRock, Tengelmann Ventures, Holtzbrinck Ventures,Unknown,3.0
+SparkCognition,1,2022-01-25,Artificial Intelligence,Austin,United States,North America,9,2013,0.286,March Capital Partners, Temasek, Doha Venture Capital,Unknown,3.0
+Stash,1,2021-02-03,Fintech,New York,United States,North America,6,2015,0.426,Goodwater Capital, Entree Capital, Valar Ventures,Unknown,3.0
+Symphony,1,2017-05-16,Fintech,New York,United States,North America,3,2014,0.511,BNP Paribas, Goldman Sachs, Google,Unknown,3.0
+Tripledot,1,2022-02-14,Mobile & Telecommunications,London,United Kingdom,Europe,5,2017,0.202,Lightspeed Venture Partners, Access Industries, Eldridge,Unknown,3.0
+VideoAmp,1,2021-10-21,Internet Software & Services,Los Angeles,United States,North America,7,2014,0.382,Simon Equity Partners, Wavemaker Partners, Anthem Venture Partners,Unknown,3.0
+Yidian Zixun,1,2017-10-17,Mobile & Telecommunications,Beijing,China,Asia,4,2013,0.151,Phoenix New Media, Tianjin Haihe Industry Fund,Unknown,Unknown,2.0
+Yotpo,1,2021-03-18,Internet Software & Services,New York,United States,North America,10,2011,0.436,Bessemer Venture Partners, Vintage Investment Partners, Blumberg Capital,Unknown,3.0
+Neon,1,2022-02-14,Fintech,Sao Paulo,Brazil,South America,6,2016,0.72,Propel Venture Partners, Monashees+, BBVA,Unknown,3.0
+Veepee,1,2007-07-02,E-Commerce & Direct-To-Consumer,La Plaine Saint Denis,France,Europe,6,2001,,Summit Partners, Qatar Holding,Unknown,Unknown,2.0
+Alloy,1,2021-09-30,Fintech,New York,United States,North America,6,2015,0.156,Bessemer Venture Partners, Eniac Ventures, Canapi Ventures,Unknown,3.0
+Epirus,1,2022-02-14,Aerospace & Defense,Hawthorne,United States,North America,4,2018,0.287,8VC, Bedrock Capital, Broom Ventures,Unknown,3.0
+Klook,1,2018-08-07,Travel,Central,Hong Kong,Asia,4,2014,0.722,Sequoia Capital China, Goldman Sachs, Matrix Partners China,Unknown,3.0
+Yaoshibang,1,2021-06-15,Health,Guangzhou,China,Asia,6,2015,0.496,Green Pine Capital Partners, Ivy Capital, DCM Ventures,Unknown,3.0
+Signifyd,1,2021-04-15,Fintech,San Jose,United States,North America,10,2011,0.39,Menlo Ventures, Resolute Ventures, IA Ventures,Unknown,3.0
+Motorway,1,2021-11-29,E-Commerce & Direct-To-Consumer,London,United Kingdom,Europe,4,2017,0.276,Marchmont Ventures, BMW i Ventures, Index Ventures,Unknown,3.0
+RIDI,1,2022-01-24,E-Commerce & Direct-To-Consumer,Seoul,South Korea,Asia,14,2008,0.178,Atinum Investment, Company K Partners, GIC,Unknown,3.0
+Athletic Greens,1,2022-01-25,Health,New York,United States,North America,12,2010,0.115,SC.Holdings, Not Boring Capital, Bolt Ventures,Unknown,3.0
+GPclub,1,2018-10-22,Consumer & Retail,Seoul,South Korea,Asia,15,2003,0.067,Goldman Sachs,Unknown,Unknown,Unknown,1.0
+Grove Collaborative,1,2019-09-06,E-Commerce & Direct-To-Consumer,San Francisco,United States,North America,7,2012,0.475,MHS Capital, NextView Ventures, Mayfield Fund,Unknown,3.0
+Tongdun Technology,1,2019-04-25,Cybersecurity,Hangzhou,China,Asia,6,2013,0.252,Advantech Capital, Temasek Holdings Ltd., Tiantu Capital Co.,Unknown,3.0
+Unisound,1,2018-07-19,Artificial Intelligence,Beijing,China,Asia,6,2012,0.361,Qiming Venture Partners, China Internet Investment Fund, Qualcomm Ventures,Unknown,3.0
+Betterment,1,2021-09-29,Fintech,New York,United States,North America,11,2010,0.335,Bessemer Venture Partners, Menlo Ventures, Anthermis,Unknown,3.0
+Cava Group,1,2021-04-27,Consumer & Retail,Washington,United States,North America,11,2010,0.738,SWaN & Legend Ventures, Revolution Growth, Invus Group,Unknown,3.0
+CoinTracker,1,2022-01-27,Fintech,San Francisco,United States,North America,5,2017,0.102,Initialized Capital, General Catalyst, Kraken Ventures,Unknown,3.0
+DistroKid,1,2021-08-16,Internet Software & Services,New York,United States,North America,8,2013,,Insight Partners, Silversmith Capital Partners, Spotify,Unknown,3.0
+Domestika,1,2022-01-27,Internet Software & Services,Berkeley,United States,North America,10,2012,0.13,Zeev Ventures, GSV Ventures,Unknown,Unknown,2.0
+Flock Freight,1,2021-10-20,"Supply Chain, Logistics, & Delivery",Encinitas,United States,North America,6,2015,0.399,SignalFire, GLP Capital Partners, Google Ventures,Unknown,3.0
+InSightec,1,2020-03-06,Health,Tirat Carmel,Israel,Asia,21,1999,0.633,York Capital Management, GE Healthcare, Koch Disruptive Technologies,Unknown,3.0
+Island,1,2022-03-23,Internet Software & Services,Dallas,United States,North America,2,2020,0.215,Insight Partners, Sequoia Capital, Stripes Group,Unknown,3.0
+iTrustCapital,1,2022-01-11,Fintech,Long Beach,United States,North America,4,2018,0.128,Left Lane Capital, Walden Venture Capital,Unknown,Unknown,2.0
+Konfio,1,2021-09-29,Fintech,Mexico City,Mexico,North America,8,2013,0.378,Kaszek Ventures, QED Investors, International Finance Corporation,Unknown,3.0
+LinkTree,1,2022-03-16,Internet Software & Services,Melbourne,Australia,Oceania,6,2016,0.166,AirTree Ventures, Insight Partners, Index Ventures,Unknown,3.0
+Loadsmart,1,2022-02-01,"Supply Chain, Logistics, & Delivery",New York,United States,North America,8,2014,0.336,Chromo Invest, Maersk Growth, BlackRock,Unknown,3.0
+Lukka,1,2022-01-14,Fintech,New York,United States,North America,8,2014,0.201,Liberty City Ventures, Soros Fund Management, Summer Capital,Unknown,3.0
+Manner,1,2020-12-24,Consumer & Retail,Shanghai,China,Asia,5,2015,0.01,Coatue Management, H Capital, Capital Today,Unknown,3.0
+The Brandtech Group,1,2019-11-19,Advertising & Marketing,New York,United States,North America,4,2015,0.61,Undisclosed,Unknown,Unknown,Unknown,1.0
+TravelPerk,1,2022-01-12,Travel,Barcelona,Spain,Europe,7,2015,0.408,LocalGlobe, Kinnevik, Felix Capital,Unknown,3.0
+YugaByte,1,2021-10-28,Data Management & Analytics,Sunnyvale,United States,North America,5,2016,0.291,Lightspeed Venture Partners, Dell Technologies Capital, Wipro Ventures,Unknown,3.0
+Intercom,1,2018-03-27,Internet Software & Services,San Francisco,United States,North America,7,2011,0.241,FirstMark Capital, Tiger Global Management,Unknown,Unknown,2.0
+OVO Energy,1,2019-02-14,Energy & Clean Tech,Bristol,United Kingdom,Europe,10,2009,0.324,Mitsubishi Corporation, Mayfair Equity Partners,Unknown,Unknown,2.0
+BigID,1,2020-12-16,Cybersecurity,New York,United States,North America,5,2015,0.246,BOLDstart Ventures, SAP.iO Fund, Scale Venture Partners,Unknown,3.0
+CaptivateIQ,1,2022-01-26,Fintech,San Francisco,United States,North America,8,2014,0.165,Sequoia Capital, Y Combinator, Accel,Unknown,3.0
+Flipdish,1,2022-01-13,Internet Software & Services,Dublin,Ireland,Europe,7,2015,0.157,Tencent Holdings, Tiger Global Management, Global Founders Capital,Unknown,3.0
+Honor Technology,1,2021-10-05,Internet Software & Services,San Francisco,United States,North America,7,2014,0.325,Andreessen Horowitz, Prosus Ventures, Thrive Capital,Unknown,3.0
+Incode Technologies,1,2021-12-07,Cybersecurity,San Francisco,United States,North America,6,2015,0.257,Dila Capital, Framework Ventures, 3L,Unknown,3.0
+Kuaikan Manhua,1,2017-12-01,Internet Software & Services,Beijing,China,Asia,3,2014,0.594,Sequoia Capital China, CMC Capital Partners, Tencent Holdings,Unknown,3.0
+Marshmallow,1,2021-09-08,Fintech,London,United Kingdom,Europe,4,2017,0.116,Passion Capital, Hedosophia, Outrun Ventures,Unknown,3.0
+Mythical Games,1,2021-11-04,Internet Software & Services,Sherman Oaks,United States,North America,3,2018,0.26,Javelin Venture Partners, Struck Capital, Alumni Ventures Group,Unknown,3.0
+Route,1,2022-01-21,"Supply Chain, Logistics, & Delivery",Lehi,United States,North America,4,2018,0.482,Madrona Venture Group, Banner Ventures, FJ Labs,Unknown,3.0
+Tackle.io,1,2021-12-21,Internet Software & Services,Boise,United States,North America,5,2016,0.148,Andreessen Horowitz, Bessemer Venture Partners, Coatue Management,Unknown,3.0
+Nexii,1,2021-09-08,Real Estate & Construction,Vancouver,Canada,North America,2,2019,0.045,Trane Technologies, Honeywell,Unknown,Unknown,2.0
+GalaxySpace,1,2020-11-17,Mobile & Telecommunications,Beijing,China,Asia,4,2016,0.014,Shunwei Capital Partners, 5Y Capital, Legend Capital,Unknown,3.0
+Insider,1,2022-02-28,Internet Software & Services,Istanbul,Turkey,Europe,10,2012,0.167,Wamda Capital, Endeavor, Riverwood Capital,Unknown,3.0
+Spiber,1,2021-09-08,Materials & Chemicals,Tsuruoka,Japan,Asia,14,2007,0.52,Cool Japan Fund, JAFCO, The Carlyle Group,Unknown,3.0
+Ada Support,1,2021-05-07,Artificial Intelligence,Toronto,Canada,North America,5,2016,0.191,Version One Ventures, Bessemer Venture Partners, FirstMark Capital,Unknown,3.0
+AgentSync,1,2021-12-07,Fintech,Denver,United States,North America,3,2018,0.111,Craft Ventures, Caffeinated Capital, Operator Collective,Unknown,3.0
+Alation,1,2021-06-03,Internet Software & Services,Redwood City,United States,North America,9,2012,0.192,Costanoa Ventures, Data Collective, Salesforce Ventures,Unknown,3.0
+BigPanda,1,2022-01-12,Artificial Intelligence,Mountain View,United States,North America,10,2012,0.317,Advent International, Battery Ventures, Sequoia Capital Israel,Unknown,3.0
+CarDekho,1,2021-10-13,E-Commerce & Direct-To-Consumer,Jaipur,India,Asia,13,2008,0.448,Sequoia Capital India, Hillhouse Capital Management, Sunley House Capital Management,Unknown,3.0
+Copado,1,2021-09-13,Data Management & Analytics,Chicago,United States,North America,8,2013,0.271,Insight Partners, Salesforce Ventures, Perpetual Investors,Unknown,3.0
+DailyPay,1,2021-05-18,Fintech,New York,United States,North America,5,2016,0.189,RPM Ventures, Inspiration Ventures, Carrick Capital Partners,Unknown,3.0
+FloQast,1,2021-07-21,Fintech,Los Angeles,United States,North America,8,2013,0.23,Polaris Partners, Insight Partners, Norwest Venture Partners,Unknown,3.0
+Gem,1,2021-09-28,Internet Software & Services,San Francisco,United States,North America,4,2017,0.148,Accel, Greylock Partners, Meritech Capital Partners,Unknown,3.0
+GrubMarket,1,2021-09-14,E-Commerce & Direct-To-Consumer,San Francisco,United States,North America,8,2013,0.382,GGV Capital, BlackRock, ACE & Company,Unknown,3.0
+Helium Systems,1,2022-02-22,Internet Software & Services,San Francisco,United States,North America,9,2013,0.365,FirstMark Capital, Tiger Global Management, FTX Venture,Unknown,3.0
+Inari,1,2021-05-12,Agriculture & Food Tech,Cambridge,United States,North America,5,2016,0.337,Flagship Pioneering, Alexandria Venture Investments, Investment Corporation of Dubai,Unknown,3.0
+Jokr,1,2021-12-02,E-Commerce & Direct-To-Consumer,New York,United States,North America,0,2021,0.43,GGV Capital, Tiger Global Management, Greycroft,Unknown,3.0
+LivSpace,1,2022-02-08,E-Commerce & Direct-To-Consumer,Bengaluru,India,Asia,7,2015,0.427,Jungle Ventures, Helion Venture Partners, INGKA Investments,Unknown,3.0
+Merama,1,2021-12-09,E-Commerce & Direct-To-Consumer,Mexico City,Mexico,North America,1,2020,0.345,SoftBank Latin America Fund, Advent International, Balderton Capital,Unknown,3.0
+MindTickle,1,2021-08-03,Internet Software & Services,San Francisco,United States,North America,9,2012,0.281,Qualcomm Ventures, Accel, Canaan Partners,Unknown,3.0
+MyGlamm,1,2021-11-10,E-Commerce & Direct-To-Consumer,Mumbai,India,Asia,6,2015,0.31,L'Occitane, Trifecta Capital, Bessemer Venture Partners,Unknown,3.0
+Oda,1,2021-06-02,E-Commerce & Direct-To-Consumer,Oslo,Norway,Europe,8,2013,0.337,Kinnevik, Softbank Group, Prosus Ventures,Unknown,3.0
+Offchain Labs,1,2021-08-31,Internet Software & Services,Princeton,United States,North America,3,2018,0.124,Pantera Capital, Polychain Capital, Lightspeed Venture Partners,Unknown,3.0
+Phantom,1,2022-01-31,Fintech,San Francisco,United States,North America,1,2021,0.118,Paradigm, Andreessen Horowitz, Jump Capital,Unknown,3.0
+Pilot.com,1,2021-03-26,Fintech,San Francisco,United States,North America,5,2016,0.161,Index Ventures, Sequoia Capital, Bezos Expeditions,Unknown,3.0
+Prime Medicine,1,2021-07-13,Health,Cambridge,United States,North America,2,2019,0.315,Newpath Partners, Google Ventures, F-Prime Capital,Unknown,3.0
+Public,1,2021-02-17,Fintech,New York,United States,North America,13,2008,0.309,Accel, Greycroft, Advancit Capital,Unknown,3.0
+Qumulo,1,2020-07-16,Data Management & Analytics,Seattle,United States,North America,8,2012,0.347,Madrona Venture Group, Kleiner Perkins Caufield & Byers, Highland Capital Partners,Unknown,3.0
+Rohlik,1,2021-07-01,"Supply Chain, Logistics, & Delivery",Prague,Czech Republic,Europe,7,2014,0.38,Partech Partners, Index Ventures, Quadrille Capital,Unknown,3.0
+SeekOut,1,2022-01-12,Internet Software & Services,Bellevue,United States,North America,5,2017,0.189,Mayfield, Madrona Venture Group, Tiger Global Management,Unknown,3.0
+SmartMore,1,2021-06-24,Artificial Intelligence,Shenzhen,China,Asia,2,2019,0.3,IDG Capital, ZhenFund, Sequoia Capital China,Unknown,3.0
+Tealium,1,2021-02-03,Internet Software & Services,San Diego,United States,North America,13,2008,0.264,Georgian Partners, Silver Lake, Presidio Ventures,Unknown,3.0
+UpGrad,1,2021-08-09,Edtech,Mumbai,India,Asia,6,2015,0.194,Qualcomm Ventures, Accel, Canaan Partners,Unknown,3.0
+Workhuman,1,2020-06-23,Internet Software & Services,Dublin,Ireland,Europe,21,1999,0.009,ICG,Unknown,Unknown,Unknown,1.0
+Xpressbees,1,2022-02-09,"Supply Chain, Logistics, & Delivery",Pune,India,Asia,10,2012,0.573,Norwest Venture Partners, Investcorp, Blackstone,Unknown,3.0
+L&P Cosmetic,1,2016-01-01,Consumer & Retail,Seoul,South Korea,Asia,7,2009,0.033,CDIB Capital,Unknown,Unknown,Unknown,1.0
+Mininglamp Technology,1,2019-03-27,Artificial Intelligence,Beijing,China,Asia,5,2014,0.787,Russia-China Investment Fund, Tencent Holdings, Sequoia Capital China,Unknown,3.0
+Luoji Siwei,1,2017-07-20,Edtech,Beijing,China,Asia,5,2012,0.144,Sequoia Capital China, Qiming Venture Partners, Tencent Holdings,Unknown,3.0
+IRL,1,2021-06-15,Internet Software & Services,San Francisco,United States,North America,4,2017,0.197,Goodwater Capital, Floodgate, Founders Fund,Unknown,3.0
+Modern Health,1,2021-02-11,Health,San Francisco,United States,North America,4,2017,0.167,Kleiner Perkins Caufield & Byers, Afore Capital, Founders Fund,Unknown,3.0
+Tuhu,1,2018-09-15,Auto & Transportation,Shanghai,China,Asia,7,2011,0.875,Qiming Venture Partners, Yaxia Automobile, Far East Horizon,Unknown,3.0
+CloudBees,1,2021-12-09,Data Management & Analytics,San Jose,United States,North America,11,2010,0.236,Matrix Partners, Lightspeed Venture Partners, Verizon Ventures,Unknown,3.0
+Elemy,1,2021-10-06,Health,San Francisco,United States,North America,2,2019,0.323,General Catalyst, Bling Capital, Felicis Ventures,Unknown,3.0
+Guideline,1,2021-06-16,Fintech,San Mateo,United States,North America,6,2015,0.339,Pelion Venture Partners, Foundation Capital, Thoma Bravo,Unknown,3.0
+Happy Money,1,2022-02-08,Fintech,Tustin,United States,North America,13,2009,0.192,FirstMark Capital, Anthemis, CMFG Ventures,Unknown,3.0
+Rebellion Defense,1,2021-09-16,Artificial Intelligence,Washington DC,United States,North America,2,2019,0.15,Venrock, Innovation Endeavors, Insights Partners,Unknown,3.0
+STORD,1,2021-09-13,"Supply Chain, Logistics, & Delivery",Atlanta,United States,North America,6,2015,0.205,Dynamo VC, Susa Ventures, Founders Fund,Unknown,3.0
+At-Bay,1,2021-07-27,Fintech,Mountain View,United States,North America,5,2016,0.292,Lightspeed Venture Partners, Khosla Ventures, Munich Re Ventures,Unknown,3.0
+TELD,1,2019-12-16,Fintech,Qingdao,China,Asia,5,2014,0.396,China Reform Fund, Gaopeng Capital, Jinhui Xingye,Unknown,3.0
+Acko General Insurance,1,2021-10-28,Fintech,Bengaluru,India,Asia,5,2016,0.458,Intact Ventures, Munich Re Ventures, General Atlantic,Unknown,3.0
+apna,1,2021-09-15,Internet Software & Services,Bengaluru,India,Asia,2,2019,0.193,Sequoia Capital India, Rocketship.vc, Lightspeed India Partners,Unknown,3.0
+Beyond Identity,1,2022-02-22,Cybersecurity,New York,United States,North America,3,2019,0.205,New Enterprise Associates, Koch Disruptive Technologies, Evolution Equity Partners,Unknown,3.0
+Carousell,1,2021-09-15,E-Commerce & Direct-To-Consumer,Singapore,Singapore,Asia,9,2012,0.288,500 Global, Rakuten Ventures, Golden Gate Ventures,Unknown,3.0
+Chief,1,2022-03-31,Professional Networking & Membership,New York,United States,North America,3,2019,0.14,General Catalyst, Inspired Capital, Flybridge Capital Partners,Unknown,3.0
+CoinDCX,1,2021-08-10,Fintech,Maharashtra,India,Asia,3,2018,0.109,Polychain Capital, Coinbase Ventures, Jump Capital,Unknown,3.0
+Daily Harvest,1,2021-11-16,E-Commerce & Direct-To-Consumer,New York,United States,North America,7,2014,0.12,M13, Lightspeed Venture Partners, Lone Pine Capital,Unknown,3.0
+Enpal,1,2021-10-18,Internet Software & Services,Berlin,Germany,Europe,4,2017,0.304,HV Capital, Softbank Group, BlackRock,Unknown,3.0
+eSentire,1,2022-02-22,Cybersecurity,Waterloo,Canada,North America,21,2001,0.186,Edison Partners, Georgian Partners, VentureLink,Unknown,3.0
+Firefly Aerospace,1,2021-05-04,Aerospace & Defense,Cedar Park,United States,North America,7,2014,0.172,XBTO Ventures, Raven One Ventures, SK Ventures,Unknown,3.0
+Fundbox,1,2021-11-30,Fintech,San Francisco,United States,North America,8,2013,0.404,Khosla Ventures, General Catalyst, Blumberg Capital,Unknown,3.0
+G2,1,2021-06-22,Internet Software & Services,Chicago,United States,North America,9,2012,0.258,Pritzker Group Venture Capital, Accel, Hyde Park Venture Partners,Unknown,3.0
+Gaussian Robotics,1,2021-11-10,Hardware,Shanghai,China,Asia,8,2013,0.325,BlueRun Ventures, Grand Flight Investment, Meituan Dianping,Unknown,3.0
+GetYourGuide,1,2019-05-16,Travel,Berlin,Germany,Europe,10,2009,0.656,Spark Capital, Highland Europe, Sunstone Capital,Unknown,3.0
+GlobalBees,1,2021-12-28,E-Commerce & Direct-To-Consumer,New Delhi,India,Asia,0,2021,0.185,Chiratae Ventures, SoftBank Group, Trifecta Capital,Unknown,3.0
+Ivalua,1,2019-05-21,Fintech,Redwood City,United States,North America,19,2000,0.134,Ardian, Tiger Global Management, KKR,Unknown,3.0
+Juanpi,1,2016-04-14,E-Commerce & Direct-To-Consumer,Wuhan,China,Asia,4,2012,0.136,Tiantu Capital, SAIF Partners China, Newsion Venture Capital,Unknown,3.0
+Karat,1,2021-10-13,Internet Software & Services,Seattle,United States,North America,7,2014,0.169,8VC, Norwest Venture Partners, Tiger Global Management,Unknown,3.0
+LEAD School,1,2022-01-13,Edtech,Andheri,India,Asia,10,2012,0.166,WestBridge Capital, GSV Ventures, Elevar Equity,Unknown,3.0
+Nexthink,1,2021-02-08,Data Management & Analytics,Prilly,Switzerland,Europe,17,2004,0.346,Auriga, Galeo Ventures, Highland Europe,Unknown,3.0
+People.ai,1,2021-08-11,Internet Software & Services,San Francisco,United States,North America,5,2016,0.2,GGV Capital, Lightspeed Venture Partners, ICONIQ Capital,Unknown,3.0
+Pharmapacks,1,2020-11-12,E-Commerce & Direct-To-Consumer,Islandia,United States,North America,10,2010,0.433,The Carlyle Group,Unknown,Unknown,Unknown,1.0
+Rightway,1,2021-03-30,Health,New York,United States,North America,4,2017,0.13,Thrive Capital, Khosla Ventures, Tiger Global Management,Unknown,3.0
+Sennder,1,2021-01-14,"Supply Chain, Logistics, & Delivery",Berlin,Germany,Europe,6,2015,0.34,Accelm Scania Growth Capital, Lakestar,Unknown,Unknown,2.0
+Sisense,1,2020-01-09,Data Management & Analytics,New York,United States,North America,16,2004,0.274,Opus Capital, Genesis Partners, Battery Ventures,Unknown,3.0
+Staffbase,1,2022-03-15,Internet Software & Services,Chemnitz,Germany,Europe,8,2014,0.307,Insight Partners, e.ventures, General Atlantic,Unknown,3.0
+Sunbit,1,2021-05-20,Fintech,Los Angeles,United States,North America,5,2016,0.21,Zeev Ventures, Group11, Chicago Ventures,Unknown,3.0
+TangoMe,1,2014-03-20,Mobile & Telecommunications,Mountain View,United States,North America,5,2009,0.361,Draper Fisher Jurtson, Qualcomm Ventures, Alibaba Group,Unknown,3.0
+The Bank of London,1,2021-11-30,Fintech,London,United Kingdom,Europe,3,2018,0.09,Mangrove Capital Partners,14W, ForgeLight,Unknown,3.0
+Zego,1,2021-03-09,Fintech,London,United Kingdom,Europe,5,2016,0.202,LocalGlobe, Balderton Capital, Target Global,Unknown,3.0
+Nxin,1,2018-09-18,Internet Software & Services,Beijing,China,Asia,3,2015,0.053,Beijing Juneng Hesheng Industry Investment Fund, Beijing Shuju Xinrong Fund,Unknown,Unknown,2.0
+Mamaearth,1,2021-12-28,E-Commerce & Direct-To-Consumer,Gurgaon,India,Asia,5,2016,0.111,Fireside Ventures, Sequoia Capital India, Stellaris Venture Partners,Unknown,3.0
+Radius Payment Solutions,1,2017-11-27,Fintech,Crewe,United Kingdom,Europe,27,1990,0.2,Inflexion Private Equity,Unknown,Unknown,Unknown,1.0
+Rivigo,1,2019-07-11,"Supply Chain, Logistics, & Delivery",Gurgaon,India,Asia,5,2014,0.247,SAIF Partners India, Warburg Pincus, Trifecta Capital Advisors,Unknown,3.0
+Rubicon,1,2017-08-25,Waste & Environmental Services,Atlanta,United States,North America,9,2008,0.223,Goldman Sachs, Leonardo DiCaprio, Promecap,Unknown,3.0
+Socar,1,2020-10-16,Auto & Transportation,Jeju do,South Korea,Asia,8,2012,0.408,Bain Capital, Altos Ventures, Songhyun Investment,Unknown,3.0
+MobileCoin,1,2021-07-07,Fintech,San Francisco,United States,North America,3,2018,0.107,General Catalyst, Future Ventures, AU21,Unknown,3.0
+Density,1,2021-11-10,Hardware,San Francisco,United States,North America,7,2014,0.217,Founders Fund, Upfront Ventures, 01 Advisors,Unknown,3.0
+Instabase,1,2019-10-21,Data Management & Analytics,San Francisco,United States,North America,4,2015,0.132,New Enterprise Associates, Greylock Partners, Andreessen Horowitz,Unknown,3.0
+Jiuxian,1,2015-07-30,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,6,2009,0.25,Sequoia Capital China, Rich Land Capital, Merrysunny Wealth,Unknown,3.0
+Matrixport,1,2021-08-02,Fintech,Singapore,Singapore,Asia,2,2019,0.1,Dragonfly Captial, Qiming Venture Partners, DST Global,Unknown,3.0
+Mixpanel,1,2021-11-15,Internet Software & Services,San Francisco,United States,North America,12,2009,0.277,Bain Capital Tech Opportunities, Andreessen Horowitz, Sequoia Capital,Unknown,3.0
+Sendbird,1,2021-04-06,Mobile & Telecommunications,San Mateo,United States,North America,8,2013,0.221,FundersClub, Y Combinator, Tiger Global Management,Unknown,3.0
+OrCam Technologies,1,2018-02-20,Artificial Intelligence,Jerusalem,Israel,Asia,8,2010,0.086,Intel Capital, Aviv Venture Capital,Unknown,Unknown,2.0
+Leap Motor,1,2018-11-20,Auto & Transportation,Hangzhou,China,Asia,3,2015,1.0,Sequoia Capital China, Gopher Asset Management, Shanghai Electric Group,Unknown,3.0
+1KMXC,1,2021-08-30,Hardware,Hangzhou,China,Asia,7,2014,0.086,Goldman Sachs Asset Management, SDP Investment, Alibaba Group,Unknown,3.0
+58 Daojia,1,2015-10-12,Internet Software & Services,Beijing,China,Asia,1,2014,0.3,KKR, Alibaba Group, Ping An Insurance,Unknown,3.0
+Agile Robots,1,2021-09-09,Hardware,Munich,Germany,Europe,3,2018,0.24,Hillhouse Capital Management, Sequoia Capital China, Linear Venture,Unknown,3.0
+Aibee,1,2021-04-13,Artificial Intelligence,Beijing,China,Asia,4,2017,0.273,Sequoia Capital China, Lenovo Capital and Incubator, Group GSR Ventures,Unknown,3.0
+Aircall,1,2021-06-23,Internet Software & Services,New York,United States,North America,7,2014,0.226,Balderton Capital, Next World Capital, Draper Esprit,Unknown,3.0
+Ajaib,1,2021-10-04,Fintech,Jakarta,Indonesia,Asia,3,2018,0.245,Softbank Ventures Asia, Alpha JWC Ventures, Insignia Ventures Partners,Unknown,3.0
+Alto Pharmacy,1,2020-01-30,Health,San Francisco,United States,North America,5,2015,0.524,Jackson Square Ventures, Greenoaks Capital Management, Softbank Group,Unknown,3.0
+Amagi,1,2022-03-16,Internet Software & Services,Bengaluru,India,Asia,14,2008,0.24,Mayfield, Accel, Norwest Venture Partners,Unknown,3.0
+Amount,1,2021-05-17,Fintech,Chicago,United States,North America,2,2019,0.243,Invus Group, Hanaco Venture Capital, WestCap Group,Unknown,3.0
+Amperity,1,2021-07-13,Artificial Intelligence,Seattle,United States,North America,5,2016,0.187,Madrona Venture Group, Tiger Global Management, Madera Technology Partners,Unknown,3.0
+Anyscale,1,2021-12-07,Artificial Intelligence,Berkeley,United States,North America,2,2019,0.16,Andreessen Horowitz, Intel Capital, Foundation Capital,Unknown,3.0
+Aptos,1,2022-03-15,Internet Software & Services,Palo Alto,United States,North America,1,2021,0.2,Andreessen Horowitz, Coinbase Ventures, Tiger Global Management,Unknown,3.0
+Aqua Security,1,2021-03-10,Cybersecurity,Ramat Gan,Israel,Asia,6,2015,0.265,TLV Partners, Lightspeed Venture Partners, M12,Unknown,3.0
+Assembly,1,2021-09-21,Internet Software & Services,Culver City,United States,North America,2,2019,,Advent International, PSG, Providence Equity Partners,Unknown,3.0
+Assent,1,2022-01-06,"Supply Chain, Logistics, & Delivery",Ottawa,Canada,North America,12,2010,0.534,Vista Equity Partners, Warburg Pincus, First Ascent Ventures,Unknown,3.0
+Augury,1,2021-10-26,Artificial Intelligence,New York,United States,North America,10,2011,0.294,Lerer Hippeau, Munich Re Ventures, Eclipse Ventures,Unknown,3.0
+Axelar,1,2022-02-15,Internet Software & Services,Waterloo,Canada,North America,2,2020,0.064,Lemniscap VC, North Island Ventures, Polychain Capital,Unknown,3.0
+Axiom Space,1,2021-02-16,Aerospace & Defense,Houston,United States,North America,5,2016,0.15,C5 Capital, Hemisphere Ventures, The Venture Collective,Unknown,3.0
+Banma Network Technologies,1,2018-09-13,Auto & Transportation,Shanghai,China,Asia,3,2015,0.697,Yunfeng Capital, SDIC Innovation Investment Management, Shang Qi Capital,Unknown,3.0
+BeiBei,1,2015-01-22,E-Commerce & Direct-To-Consumer,Hangzhou,China,Asia,1,2014,0.224,Banyan Capital, New Horizon Capital, IDG Capital Partners,Unknown,3.0
+BenevolentAI,1,2015-06-02,Artificial Intelligence,London,United Kingdom,Europe,2,2013,0.292,Woodford Investment Management,Unknown,Unknown,Unknown,1.0
+Berlin Brands Group,1,2021-09-01,E-Commerce & Direct-To-Consumer,Berlin,Germany,Europe,16,2005,0.8,Ardian, Bain Capital,Unknown,Unknown,2.0
+Betterfly,1,2022-02-01,Artificial Intelligence,Santiago,Chile,South America,4,2018,0.205,QED Investors, DST Global, Endeavor,Unknown,3.0
+BitFury,1,2018-11-06,Hardware,Amsterdam,Netherlands,Europe,7,2011,0.17,Georgian Co-Investment Fund, iTech Capital, Galaxy Digital,Unknown,3.0
+BlackBuck,1,2021-07-22,"Supply Chain, Logistics, & Delivery",Bengaluru,India,Asia,6,2015,0.352,Accel, Sands Capital, International Finance Corporation,Unknown,3.0
+Bluecore,1,2021-08-05,Artificial Intelligence,New York,United States,North America,8,2013,0.238,FirstMark Capital, Georgian Partners, Norwest Venture Partners,Unknown,3.0
+BlueVoyant,1,2022-02-23,Cybersecurity,New York,United States,North America,5,2017,0.526,8VC, Liberty Strategic Capital, Eden Global Partners,Unknown,3.0
+bolttech,1,2021-07-01,Fintech,Singapore,Singapore,Asia,3,2018,0.21,Mundi Ventures, Doqling Capital Partners, Activant Capital,Unknown,3.0
+Boom Supersonic,1,2020-12-16,Aerospace & Defense,Englewood,United States,North America,6,2014,0.241,WRVI Capital, Caffeinated Capital, Y Combinator,Unknown,3.0
+Bringg,1,2021-06-16,"Supply Chain, Logistics, & Delivery",Tel Aviv,Israel,Asia,8,2013,0.185,Salesforce Ventures, next47, Pereg Ventures,Unknown,3.0
+C2FO,1,2019-08-07,Fintech,Leawood,United States,North America,11,2008,0.538,Union Square Ventures, Summerhill Venture Partners, Mithril Capital Management,Unknown,3.0
+Cadence,1,2021-12-14,Health,New York,United States,North America,1,2020,0.141,Thrive Capital, General Catalyst, Coatue Management,Unknown,3.0
+CAIS,1,2022-01-11,Fintech,New York,United States,North America,13,2009,0.406,Franklin Templeton, Motive Partners, Apollo Global Management,Unknown,3.0
+Cameo,1,2021-03-30,Internet Software & Services,Chicago,United States,North America,5,2016,0.165,Lightspeed Venture Partners, Kleiner Perkins Caufield & Byers, Origin Ventures,Unknown,3.0
+Capsule,1,2021-04-28,Health,New York,United States,North America,5,2016,0.57,Thrive Capital, Durable Capital Partners, G Squared,Unknown,3.0
+CargoX,1,2021-10-21,"Supply Chain, Logistics, & Delivery",Sao Paulo,Brazil,South America,6,2015,0.39,Valor Capital Group, Lightrock, Softbank Group,Unknown,3.0
+Carro,1,2021-06-14,E-Commerce & Direct-To-Consumer,Singapore,Singapore,Asia,6,2015,0.595,SingTel Innov8, Alpha JWC Ventures, Golden Gate Ventures,Unknown,3.0
+Carson Group,1,2021-07-14,Fintech,Lincoln,United States,North America,9,2012,,Bain Capital,Unknown,Unknown,Unknown,1.0
+CHEQ,1,2022-02-22,Cybersecurity,New York,United States,North America,8,2014,0.182,Battery Ventures, Tiger Global Management, Hanaco Ventures,Unknown,3.0
+Chronosphere,1,2021-10-07,Data Management & Analytics,New York,United States,North America,2,2019,0.254,Greylock Partners, Lux Capital, General Atlantic,Unknown,3.0
+Cider,1,2021-09-02,E-Commerce & Direct-To-Consumer,Hong Kong,Hong Kong,Asia,1,2020,0.14,Andreessen Horowitz, DST Global, IDG Capital,Unknown,3.0
+Clara,1,2021-12-06,Fintech,Mexico City,Mexico,North America,1,2020,0.109,DST Global, General Catalyst, Monashees+,Unknown,3.0
+Clearcover,1,2021-04-13,Fintech,Chicago,United States,North America,5,2016,0.305,American Family Ventures, Cox Enterprises, OMERS Ventures,Unknown,3.0
+CommerceIQ,1,2022-03-21,Artificial Intelligence,Palo Alto,United States,North America,10,2012,0.196,Trinity Ventures, Madrona Venture Group, Shasta Ventures,Unknown,3.0
+Contrast Security,1,2021-11-09,Cybersecurity,Los Altos,United States,North America,7,2014,0.269,Acero Capital, General Catalyst, M12,Unknown,3.0
+Darwinbox,1,2022-01-25,Internet Software & Services,Hyderabad,India,Asia,7,2015,0.107,Lightspeed India Partners, Sequoia Capital India, Endiya Partners,Unknown,3.0
+Dental Monitoring,1,2021-10-21,Health,Paris,France,Europe,7,2014,0.232,Vitruvian Partners, Merieux Equity Partners, Straumann,Unknown,3.0
+DianRong,1,2017-08-02,E-Commerce & Direct-To-Consumer,Shanghai,China,Asia,5,2012,0.549,Standard Chartered, FinSight Ventures, Affirma Capital,Unknown,3.0
+Drata,1,2021-11-08,Cybersecurity,San Diego,United States,North America,1,2020,0.128,Cowboy Ventures, Leaders Fund, GGV Capital,Unknown,3.0
+DriveNets,1,2021-01-27,Internet Software & Services,Ra anana,Israel,Asia,6,2015,0.325,Bessemer Venture Partners, Pitango Venture Capital, D1 Capital Partners,Unknown,3.0
+Dune Analytics,1,2022-02-02,Data Management & Analytics,Oslo,Norway,Europe,4,2018,0.079,Multicoin Capital, Coatue Management, Dragonfly Capital Partners,Unknown,3.0
+Dxy.cn,1,2018-04-10,Health,Hangzhou,China,Asia,18,2000,0.682,Tencent Holdings, DCM Ventures,Unknown,Unknown,2.0
+EBANX,1,2019-10-16,Fintech,Curitiba,Brazil,South America,7,2012,0.46,FTV Capital, Endeavor,Unknown,Unknown,2.0
+EcoFlow,1,2021-06-10,Hardware,Shenzhen,China,Asia,4,2017,0.105,Delian Capital, China International Capital Corporation, Sequoia Capital China,Unknown,3.0
+Electric,1,2022-03-29,Cybersecurity,New York,United States,North America,6,2016,0.209,Primary Venture Partners, Bessemer Venture Partners, Harmonic Growth Partners,Unknown,3.0
+Emerging Markets Property Group,1,2020-04-28,Real Estate & Construction,Dubai,United Arab Emirates,Asia,5,2015,0.279,OLX Group, KCK Group, EXOR Seeds,Unknown,3.0
+Esusu,1,2022-01-27,Fintech,New York,United States,North America,7,2015,0.145,Next Play Ventures, Zeal Capital Partners, SoftBank Group,Unknown,3.0
+Evidation,1,2021-03-22,Health,San Mateo,United States,North America,9,2012,0.259,B Capital Group,, GE Ventures, McKesson Ventures,4.0
+Expel,1,2021-11-18,Cybersecurity,Herndon,United States,North America,5,2016,0.258,Paladin Capital Group, Greycroft, Scale Venture Partners,Unknown,3.0
+Fabric,1,2021-10-26,"Supply Chain, Logistics, & Delivery",New York,United States,North America,6,2015,0.294,Innovation Endeavors, Aleph, Temasek,Unknown,3.0
+Feedzai,1,2021-03-24,Artificial Intelligence,San Mateo,United States,North America,12,2009,0.277,Global Founders Capital, Shea Ventures, Greycroft,Unknown,3.0
+Fever Labs,1,2022-01-26,Internet Software & Services,New York,United States,North America,10,2012,0.299,Accel, 14W, GS Growth,Unknown,3.0
+Fiture,1,2021-04-14,Health,Chengdu,China,Asia,2,2019,0.391,Bertelsmann Asia Investments, Sequoia Capital China, NIO Capital,Unknown,3.0
+FLASH,1,2022-03-16,Fintech,Austin,United States,North America,11,2011,0.314,L Catterton, Trellis Partners, Vista Equity Partners,Unknown,3.0
+Flash Express,1,2021-06-01,"Supply Chain, Logistics, & Delivery",Bangkok,Thailand,Asia,4,2017,0.35,SCB 10X, Krungsri Finnovate, eWTP Capital,Unknown,3.0
+FlashEx,1,2018-08-27,"Supply Chain, Logistics, & Delivery",Beijing,China,Asia,4,2014,0.359,Prometheus Capital, Matrix Partners China, JD Capital Management,Unknown,3.0
+Fractal Analytics,1,2022-01-05,Data Management & Analytics,Mumbai,India,Asia,22,2000,0.685,TPG Capital, Apax Partners, TA Associates,Unknown,3.0
+Freshbooks,1,2021-08-10,Fintech,Toronto,Canada,North America,18,2003,0.156,Accomplice, Oak Investment Partners, Georgian Partners,Unknown,3.0
+FXiaoKe,1,2015-07-02,Mobile & Telecommunications,Beijing,China,Asia,4,2011,0.283,IDG Capital, Northern Light Venture Capital, DCM Ventures,Unknown,3.0
+Gauntlet Networks,1,2022-03-07,Fintech,New York,United States,North America,4,2018,0.045,Polychain Capital, Paradigm, Ribbit Capital,Unknown,3.0
+Geek+,1,2018-11-21,Hardware,Beijing,China,Asia,3,2015,0.439,Volcanics Ventures, Vertex Ventures China, Warburg Pincus,Unknown,3.0
+Gelato,1,2021-08-16,E-Commerce & Direct-To-Consumer,Oslo,Norway,Europe,14,2007,0.269,Greylock Partners, Google Ventures, BlackRock,Unknown,3.0
+Glia,1,2022-03-21,Fintech,New York,United States,North America,10,2012,0.152,Wildcat Capital Management, Insight Partners, Tola Capital,Unknown,3.0
+GO1,1,2021-07-19,Internet Software & Services,Brisbane,Australia,Oceania,6,2015,0.284,Y Combinator, M12, SEEK,Unknown,3.0
+Groq,1,2021-04-14,Artificial Intelligence,Mountain View,United States,North America,5,2016,0.362,TDK Ventures, Social Capital, D1 Capital Partners,Unknown,3.0
+Hailo,1,2021-10-12,Artificial Intelligence,Tel Aviv,Israel,Asia,4,2017,0.221,Glory Ventures, Maniv Mobility,Unknown,Unknown,2.0
+Haomao.AI,1,2021-12-22,Artificial Intelligence,Beijing,China,Asia,2,2019,0.157,Qualcomm Ventures, Nine Intelligence Capital, Hillhouse Capital Management,Unknown,3.0
+Hasura,1,2022-02-22,Internet Software & Services,Bengaluru,India,Asia,5,2017,0.137,Nexus Venture Partners, Vertex Ventures, STRIVE,Unknown,3.0
+HAYDON,1,2021-09-24,Consumer & Retail,Shanghai,China,Asia,1,2020,0.1,Tencent Holdings, Hillhouse Capital Management,Unknown,Unknown,2.0
+Heyday,1,2021-11-16,E-Commerce & Direct-To-Consumer,Chicago,United States,North America,1,2020,0.8,Khosla Ventures,General Catalyst, Victory Park Capital,Unknown,3.0
+HMD Global,1,2018-05-21,Mobile & Telecommunications,Espoo,Finland,Europe,2,2016,0.33,Ginko Ventures,Unknown,Unknown,Unknown,1.0
+Hotmart,1,2020-03-17,E-Commerce & Direct-To-Consumer,Amsterdam,Netherlands,Europe,9,2011,0.127,Technology Crossover Ventures, Alkeon Capital Management, General Atlantic,Unknown,3.0
+Huike Group,1,2018-05-24,Edtech,Beijing,China,Asia,8,2010,0.302,Fosun RZ Capital, Oceanwide Holdings, Shenzhen Qianhe Capital Management Co.,Unknown,3.0
+Human Interest,1,2021-08-04,Fintech,San Francisco,United States,North America,6,2015,0.337,Wing Venture Capital, Slow Ventures, Uncork Capital,Unknown,3.0
+Ibotta,1,2019-08-06,Fintech,Denver,United States,North America,8,2011,0.093,Koch Disruptive Technologies, Teamworthy Ventures, GGV Capital,Unknown,3.0
+iCarbonX,1,2016-04-12,Artificial Intelligence,Shenzhen,China,Asia,1,2015,0.2,Tencent, Vcanbio,Unknown,Unknown,2.0
+iFood,1,2018-11-13,"Supply Chain, Logistics, & Delivery",Osasco,Brazil,South America,7,2011,0.592,Movile, Just Eat, Naspers,Unknown,3.0
+InFarm,1,2021-12-16,Agriculture & Food Tech,Berlin,Germany,Europe,8,2013,0.6,Atomico, Hanaco Venture Capital, TriplePoint Capital,Unknown,3.0
+Infobip,1,2020-07-30,Mobile & Telecommunications,Vodnjan,Croatia,Europe,14,2006,0.2,One Equity Partners,Unknown,Unknown,Unknown,1.0
+Injective Protocol,1,2021-04-20,Fintech,New York,United States,North America,3,2018,0.017,Pantera Capital, Cadenza Ventures, BlockTower Capital,Unknown,3.0
+Intellifusion,1,2019-03-22,Artificial Intelligence,Shenzhen,China,Asia,5,2014,0.173,BOC International, TopoScend Capital, Hongxiu VC,Unknown,3.0
+Interos,1,2021-07-22,Fintech,Arlington,United States,North America,16,2005,0.135,Kleiner Perkins Caufield & Byers, NightDragon Security, Venrock,Unknown,3.0
+Iodine Software,1,2021-12-01,Data Management & Analytics,Austin,United States,North America,11,2010,,Advent International, Bain Capital Ventures, Silversmith Capital Partners,Unknown,3.0
+JoyTunes,1,2021-06-21,Edtech,Tel Aviv,Israel,Asia,10,2011,0.092,Genesis Partners, Aleph, Insight Partners,Unknown,3.0
+Kendra Scott,1,2016-12-21,Consumer & Retail,Austin,United States,North America,14,2002,,Berkshire Partners, Norwest Venture Partners,Unknown,Unknown,2.0
+Kitopi,1,2021-07-01,"Supply Chain, Logistics, & Delivery",Dubai,United Arab Emirates,Asia,3,2018,0.504,CE-Ventures, BECO Capital, Nordstar,Unknown,3.0
+KnowBox,1,2019-05-30,Edtech,Beijing,China,Asia,5,2014,0.306,TAL Education Group, Legend Star, Alibaba Group,Unknown,3.0
+Kopi Kenangan,1,2021-12-27,Consumer & Retail,Jakarta,Indonesia,Asia,4,2017,0.333,Horizons Ventures, Sequoia Capital India, Alpha JWC Ventures,Unknown,3.0
+Lamabang,1,2015-03-06,E-Commerce & Direct-To-Consumer,Shenzhen,China,Asia,4,2011,0.13,5Y Capital, Matrix Partners China, K2VC,Unknown,3.0
+LayerZero Labs,1,2022-03-30,Internet Software & Services,New York,United States,North America,1,2021,0.143,Andreessen Horowitz, FTX Ventures, Tiger Global Management,Unknown,3.0
+Lessen,1,2021-11-30,Internet Software & Services,Scottsdale,United States,North America,2,2019,0.205,Khosla Ventures, General Catalyst, Navitas Capital,Unknown,3.0
+LetsGetChecked,1,2021-06-07,Health,Dublin,Ireland,Europe,6,2015,0.263,Optum Ventures, Qiming Venture Partners, Transformation Capital,Unknown,3.0
+Licious,1,2021-10-05,E-Commerce & Direct-To-Consumer,Bengaluru,India,Asia,6,2015,0.489,3one4 Capital Partners, Bertelsmann India Investments, Vertex Ventures SE Asia,Unknown,3.0
+LinkDoc Technology,1,2018-07-05,Health,Beijing,China,Asia,4,2014,0.253,China Investment Corporation, New Enterprise Associates,Unknown,Unknown,2.0
+Locus Robotics,1,2021-02-17,Hardware,Wilmington,United States,North America,7,2014,0.299,Scale Venture Partners, Bond, Tiger Global Management,Unknown,3.0
+Lookout,1,2013-10-10,Cybersecurity,San Francisco,United States,North America,6,2007,0.282,Accel Partners, Greylock Partners, Lowercase Capital,Unknown,3.0
+Lydia,1,2021-12-08,Fintech,Paris,France,Europe,10,2011,0.263,NewAlpha, XAnge Private Equity, Tencent Holdings,Unknown,3.0
+MadeiraMadeira,1,2021-01-07,E-Commerce & Direct-To-Consumer,Parana,Brazil,South America,12,2009,0.336,Flybridge Capital Partners, SoftBank Group, Monashees+,Unknown,3.0
+Maimai,1,2017-11-15,Mobile & Telecommunications,Beijing,China,Asia,4,2013,0.3,Morningside Venture Capital, IDG Capital, DCM Ventures,Unknown,3.0
+Mammoth Biosciences,1,2021-09-09,Health,Brisbane,United States,North America,4,2017,0.265,NFX, Plum Alley, Mayfield,Unknown,3.0
+Masterworks,1,2021-10-05,Fintech,New York,United States,North America,4,2017,0.11,Left Lane Capital, Galaxy Interactive, Tru Arrow Partners,Unknown,3.0
+Maven Clinic,1,2021-08-17,Health,New York,United States,North America,7,2014,0.202,Female Founders Fund, Oak HC/FT Partners, Sequoia Capital,Unknown,3.0
+MediaMath,1,2018-07-10,Internet Software & Services,New York,United States,North America,11,2007,0.325,Silicon Valley Bank, QED Investors, European Founders Fund,Unknown,3.0
+Meero,1,2019-06-18,Artificial Intelligence,Paris,France,Europe,3,2016,0.293,Aglae Ventures, Global Founders Capital, Alven Capital,Unknown,3.0
+Mensa Brands,1,2021-11-16,E-Commerce & Direct-To-Consumer,Bengaluru,India,Asia,0,2021,0.218,Accel, Falcon Edge Capital, Norwest Venture Partners,Unknown,3.0
+Mia.com,1,2015-09-08,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,4,2011,0.232,Sequoia Capital China, ZhenFund, K2 Ventures,Unknown,3.0
+Minio,1,2022-01-26,Data Management & Analytics,Palo Alto,United States,North America,8,2014,0.126,General Catalyst, Nexus Venture Partners, Dell Technologies Capital,Unknown,3.0
+Mobvoi,1,2017-04-06,Consumer & Retail,Beijing,China,Asia,5,2012,0.252,Sequoia Capital China, SIG Asia Investments, ZhenFund,Unknown,3.0
+Moka,1,2021-11-02,Internet Software & Services,Beijing,China,Asia,6,2015,0.144,GGV Capital, GSR Ventures, FreesFund,Unknown,3.0
+Momenta,1,2018-10-17,Artificial Intelligence,Beijing,China,Asia,2,2016,1.0,Sinovation Ventures, Tencent Holdings, Sequoia Capital China,Unknown,3.0
+Morning Consult,1,2021-06-08,Internet Software & Services,Washington DC,United States,North America,7,2014,0.091,Advance Venture Partners, Susquehanna Growth Equity, Lupa Systems,Unknown,3.0
+Movile,1,2018-07-12,Mobile & Telecommunications,Sao Paulo,Brazil,South America,20,1998,0.588,Innova Capital - FIP, 3G Capital Management, Prosus Ventures,Unknown,3.0
+Mux,1,2021-04-30,Internet Software & Services,San Francisco,United States,North America,6,2015,0.174,Accel, Cobalt Capital, Andreessen Horowitz,Unknown,3.0
+Natures Fynd,1,2021-07-19,Agriculture & Food Tech,Chicago,United States,North America,9,2012,0.463,Danone Manifesto Ventures, 1955 Capital, Breakthrough Energy Ventures,Unknown,3.0
+Newlink Group,1,2020-07-10,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,4,2016,0.655,JOY Capital, NIO Capital, Blueflame Capital,Unknown,3.0
+News Break,1,2021-01-07,Internet Software & Services,Mountain View,United States,North America,6,2015,0.151,IDG Capital, Francisco Partners, ZhenFund,Unknown,3.0
+Newsela,1,2021-02-25,Internet Software & Services,New York,United States,North America,8,2013,0.172,Owl Ventures, Technology Crossover Ventures, Tao Capital Partners,Unknown,3.0
+NIUM,1,2021-07-13,Fintech,Singapore,Singapore,Asia,7,2014,0.285,Vertex Ventures SE Asia, Global Founders Capital, Visa Ventures,Unknown,3.0
+NoBroker,1,2021-11-23,Internet Software & Services,Bengaluru,India,Asia,7,2014,0.424,General Atlantic, Elevation Capital, BEENEXT,Unknown,3.0
+Noname Security,1,2021-12-15,Cybersecurity,Palo Alto,United States,North America,1,2020,0.22,Insight Partners, Lightspeed Venture Partners, CyberStarts,Unknown,3.0
+Numbrs,1,2019-08-22,Fintech,Zurich,Switzerland,Europe,7,2012,0.105,Investment Corporation of Dubai, Centralway,Unknown,Unknown,2.0
+Omada Health,1,2022-02-23,Health,San Francisco,United States,North America,11,2011,0.449,U.S. Venture Partners, dRx Capital, Andreessen Horowitz,Unknown,3.0
+Omio,1,2018-10-23,Travel,Berlin,Germany,Europe,5,2013,0.396,Lakestar, Battery Ventures, New Enterprise Associates,Unknown,3.0
+ONE,1,2021-12-08,Internet Software & Services,Singapore,Singapore,Asia,10,2011,0.515,Temasek, Guggenheim Investments, Qatar Investment Authority,Unknown,3.0
+OpenWeb,1,2021-11-09,Internet Software & Services,New York,United States,North America,9,2012,0.223,Insight Partners, AltaIR Capital, Norma Investments,Unknown,3.0
+Orbbec Technology,1,2018-05-21,Hardware,Shenzhen,China,Asia,5,2013,0.2,R-Z Capital, Green Pine Capital Partners, SAIF Partners China,Unknown,3.0
+Orca Bio,1,2020-06-17,Health,Menlo Park,United States,North America,4,2016,0.192,Lightspeed Venture Partners, Data Collective, 8VC,Unknown,3.0
+Orchard,1,2021-09-09,Fintech,New York,United States,North America,4,2017,0.252,Accomplice, Juxtapose, FirstMark Capital,Unknown,3.0
+Owkin,1,2021-11-18,Artificial Intelligence,New York,United States,North America,5,2016,0.254,Google Ventures, Cathay Innovation, NJF Capital,Unknown,3.0
+PandaDoc,1,2021-09-22,Internet Software & Services,San Francisco,United States,North America,5,2016,0.051,Rembrandt Venture Partners, M12, Altos Ventures,Unknown,3.0
+Pat McGrath Labs,1,2018-07-16,Consumer & Retail,New York,United States,North America,3,2015,0.06,One Luxury Group, Eurazeo,Unknown,Unknown,2.0
+PatSnap,1,2021-03-16,Internet Software & Services,Singapore,Singapore,Asia,14,2007,0.352,Sequoia Capital China, Shunwei Capital Partners, Qualgro,Unknown,3.0
+Payhawk,1,2022-03-01,Fintech,London,United Kingdom,Europe,4,2018,0.239,Earlybird Venture Capital, Eleven Ventures, QED Investors,Unknown,3.0
+Pentera,1,2022-01-11,Cybersecurity,Petah Tikva,Israel,Asia,7,2015,0.19,AWZ Ventures, Blackstone, Insight Partners,Unknown,3.0
+Pet Circle,1,2021-12-06,E-Commerce & Direct-To-Consumer,Alexandria,Australia,Oceania,10,2011,0.125,Prysm Capital, Baillie Gifford & Co., TDM Growth Partners,Unknown,3.0
+PicsArt,1,2021-08-26,Mobile & Telecommunications,San Francisco,United States,North America,10,2011,0.195,Sequoia Capital, DCM Ventures, Insight Partners,Unknown,3.0
+PLACE,1,2021-11-17,Internet Software & Services,Bellingham,United States,North America,1,2020,0.1,Goldman Sachs Asset Management, 3L,Unknown,Unknown,2.0
+Placer.ai,1,2022-01-12,Artificial Intelligence,Los Altos,United States,North America,6,2016,0.166,Fifth Wall Ventures, JBV Capital, Array Ventures,Unknown,3.0
+Playco,1,2020-09-21,Gaming,Tokyo,Japan,Asia,0,2020,0.14,Sozo Ventures, Caffeinated Capital, Sequoia Capital,Unknown,3.0
+Poizon,1,2019-04-29,Mobile & Telecommunications,Shanghai,China,Asia,4,2015,,DST Global, Sequoia Capital China, Gaorong Capital,Unknown,3.0
+PPRO,1,2021-01-19,Fintech,London,United Kingdom,Europe,15,2006,0.37,Wellington Management, Eurazeo, Citi Ventures,Unknown,3.0
+Printful,1,2021-05-24,E-Commerce & Direct-To-Consumer,Charlotte,United States,North America,5,2016,0.13,Bregal Sagemount,Unknown,Unknown,Unknown,1.0
+Quantum Metric,1,2021-01-07,Data Management & Analytics,Colorado Springs,United States,North America,6,2015,0.226,Insight Partners, Bain Capital Ventures,Unknown,Unknown,2.0
+Quizlet,1,2020-05-13,Edtech,San Francisco,United States,North America,15,2005,0.062,Union Square Ventures, Altos Ventures, Costanoa Ventures,Unknown,3.0
+RapidAPI,1,2022-03-23,Internet Software & Services,San Francisco,United States,North America,7,2015,0.273,Green Bay Ventures, M12, Andreessen Horowitz,Unknown,3.0
+Razor,1,2021-11-08,Consumer & Retail,Berlin,Germany,Europe,1,2020,0.167,Global Founders Capital, 468 Capital, Redalpine Venture Partners,Unknown,3.0
+Red Ventures,1,2015-01-07,Advertising & Marketing,Fort Mill,United States,North America,15,2000,0.25,Silver Lake Partners, General Atlantic,Unknown,Unknown,2.0
+REEF Technology,1,2018-12-10,"Supply Chain, Logistics, & Delivery",Miami,United States,North America,3,2015,2.0,Target Global, UBS Asset Management, Mubadala Capital,Unknown,3.0
+ReliaQuest,1,2021-12-01,Cybersecurity,Tampa,United States,North America,14,2007,0.33,KKR, FTV Capital, Ten Eleven Ventures,Unknown,3.0
+Revolution Precrafted,1,2017-10-23,Real Estate & Construction,Manila,Philippines,Asia,2,2015,0.015,K2 Global, 500 Startups,Unknown,Unknown,2.0
+Rothys,1,2021-12-21,Consumer & Retail,San Francisco,United States,North America,5,2016,0.484,Alpargatas, GS Growth, Lightspeed Venture Partners,Unknown,3.0
+SaltPay,1,2021-04-09,Fintech,London,United Kingdom,Europe,2,2019,1.0,Tiger Global Management, Hedosophia,Unknown,Unknown,2.0
+Savage X Fenty,1,2021-02-10,E-Commerce & Direct-To-Consumer,El Segundo,United States,North America,3,2018,0.31,Speedinvest, Valar Ventures, Uniqa Ventures,Unknown,3.0
+Scalapay,1,2022-02-23,Fintech,Milan,Italy,Europe,3,2019,0.416,Fasanara Capital, Tiger Global Management, Baleen Capital,Unknown,3.0
+Scandit,1,2022-02-09,"Supply Chain, Logistics, & Delivery",Zurich,Switzerland,Europe,13,2009,0.273,Atomico, NGP Capital, Google Ventures,Unknown,3.0
+Sentry,1,2021-02-18,Internet Software & Services,San Francisco,United States,North America,10,2011,0.127,New Enterprise Associates, Accel, Bond,Unknown,3.0
+Shield AI,1,2021-08-24,Artificial Intelligence,San Diego,United States,North America,6,2015,0.328,Andreessen Horowitz, Homebrew, Point72 Ventures,Unknown,3.0
+Shift Technology,1,2021-05-06,Artificial Intelligence,Paris,France,Europe,7,2014,0.545,Griffin Gaming Partners, Andreessen Horowitz, Battery Ventures,Unknown,3.0
+ShipBob,1,2021-06-29,"Supply Chain, Logistics, & Delivery",Chicago,United States,North America,7,2014,0.331,Hyde Park Venture Partners, FundersClub, Bain Capital Ventures,Unknown,3.0
+Shippo,1,2021-06-02,"Supply Chain, Logistics, & Delivery",San Francisco,United States,North America,8,2013,0.154,Version One Ventures, Uncork Capital, Bessemer Venture Partners,Unknown,3.0
+Sidecar Health,1,2021-01-26,Fintech,El Segundo,United States,North America,3,2018,0.163,GreatPoint Ventures, Tiger Global Management, Menlo Ventures,Unknown,3.0
+Sift,1,2021-04-22,Artificial Intelligence,San Francisco,United States,North America,10,2011,0.157,Union Square Ventures, Insight Partners, Spark Capital,Unknown,3.0
+Skydio,1,2021-02-25,"Supply Chain, Logistics, & Delivery",Redwood City,United States,North America,7,2014,0.34,Andreessen Horowitz, Andreessen Horowitz, Institutional Venture Partners, Accel,4.0
+Slice,1,2021-11-28,Fintech,Bengaluru,India,Asia,6,2015,0.249,Gunosy Capital, Blume Ventures, Das Capital,Unknown,3.0
+SmartAsset,1,2021-06-24,Fintech,New York,United States,North America,9,2012,0.161,Javelin Venture Partners, TTV Capital, Peterson Ventures,Unknown,3.0
+SMS Assist,1,2016-06-07,Internet Software & Services,Chicago,United States,North America,13,2003,0.255,Goldman Sachs, Insights Venture Partners, Pritzker Group Venture Capital,Unknown,3.0
+SnapLogic,1,2021-12-13,Internet Software & Services,San Mateo,United States,North America,15,2006,0.371,Andreessen Horowitz, Triangle Peak Partners, Ignition Partners,Unknown,3.0
+Snorkel AI,1,2021-08-09,Artificial Intelligence,Palo Alto,United States,North America,2,2019,0.135,Greylock Partners, Google Ventures, BlackRock,Unknown,3.0
+Solo.io,1,2021-10-07,Internet Software & Services,Cambridge,United States,North America,4,2017,0.172,True Ventures, Altimeter Capital, Redpoint Ventures,Unknown,3.0
+SoundHound,1,2018-05-03,Artificial Intelligence,Santa Clara,United States,North America,13,2005,0.215,Tencent Holdings, Walden Venture Capital, Global Catalyst Partnera,Unknown,3.0
+Splashtop,1,2021-01-27,Internet Software & Services,San Jose,United States,North America,15,2006,0.114,Storm Ventures, DFJ DragonFund, New Enterprise Associates,Unknown,3.0
+Standard,1,2021-02-17,Artificial Intelligence,San Francisco,United States,North America,4,2017,0.239,CRV, Y Combinator, Initialized Capital,Unknown,3.0
+Stytch,1,2021-11-18,Cybersecurity,San Francisco,United States,North America,1,2020,0.126,Index Ventures, Benchmark, Thrive Capital,Unknown,3.0
+Swile,1,2021-10-11,Fintech,Montpellier,France,Europe,5,2016,0.326,Index Ventures, IDInvest Partners, Daphni,Unknown,3.0
+Tarana Wireless,1,2022-03-23,Mobile & Telecommunications,Milpitas,United States,North America,13,2009,0.376,Prime Movers Lab, Khosla Ventures, I Squared Capital,Unknown,3.0
+TechStyle Fashion Group,1,2014-08-29,E-Commerce & Direct-To-Consumer,El Segundo,United States,North America,4,2010,0.336,Matrix Partners, Passport Capital, Rho Ventures,Unknown,3.0
+TensTorrent,1,2021-05-05,Artificial Intelligence,Toronto,Canada,North America,5,2016,0.235,Eclipse Ventures, Fidelity Investments, Moore Capital Management,Unknown,3.0
+TERMINUS Technology,1,2018-10-25,Hardware,Beijing,China,Asia,3,2015,0.623,China Everbright Limited, IDG Capital, iFLYTEK,Unknown,3.0
+Tezign,1,2021-11-02,Internet Software & Services,Shanghai,China,Asia,6,2015,0.151,Sequoia Capital China, Linear Venture, Hearst Ventures,Unknown,3.0
+The Zebra,1,2021-04-12,E-Commerce & Direct-To-Consumer,Austin,United States,North America,9,2012,0.257,Silverton Partners, Accel, Ballast Point Ventures,Unknown,3.0
+Thirty Madison,1,2021-06-02,Health,New York,United States,North America,4,2017,0.21,Northzone Ventures, Maveron, Johnson & Johnson Innovation,Unknown,3.0
+Thought Machine,1,2021-11-29,Fintech,London,United Kingdom,Europe,7,2014,0.403,British Patient Capital, SEB Venture Capital, IQ Capital,Unknown,3.0
+Timescale,1,2022-02-22,Internet Software & Services,New York,United States,North America,7,2015,0.181,New Enterprise Associates, Benchmark, Two Sigma Ventures,Unknown,3.0
+Tractable,1,2021-06-16,Artificial Intelligence,London,United Kingdom,Europe,7,2014,0.12,Insight Partners, Ignition Partners, Georgian Partners,Unknown,3.0
+Tresata,1,2018-10-10,Fintech,Charlotte,United States,North America,7,2011,0.051,GCP Capital Partners,Unknown,Unknown,Unknown,1.0
+TrialSpark,1,2021-09-30,Health,New York,United States,North America,7,2014,0.156,Sequoia Capital, Thrive Capital, Sound Ventures,Unknown,3.0
+TrueLayer,1,2021-09-21,Fintech,London,United Kingdom,Europe,5,2016,0.271,Anthemis, Connect Ventures, Northzone Ventures,Unknown,3.0
+Unico,1,2021-08-03,Artificial Intelligence,Sao Paulo,Brazil,South America,14,2007,0.237,Big Bets, General Atlantic, SOFTBANK Latin America Ventures,Unknown,3.0
+Vagaro,1,2021-11-03,Internet Software & Services,Dublin,United States,North America,12,2009,0.163,FTV Capital,Unknown,Unknown,Unknown,1.0
+Vedantu,1,2021-09-29,Edtech,Bengaluru,India,Asia,7,2014,0.292,Accel, Tiger Global Management, Omidyar Network,Unknown,3.0
+Veev,1,2022-02-24,Internet Software & Services,San Mateo,United States,North America,14,2008,0.585,Zeev Ventures, Bond, Fifth Wall Ventures,Unknown,3.0
+Vise,1,2021-05-18,Fintech,New York,United States,North America,5,2016,0.128,Sequoia Capital, Founders Fund, Bling Capital,Unknown,3.0
+Visier,1,2021-06-29,Internet Software & Services,Vancouver,Canada,North America,11,2010,0.217,Foundation Capital, Summit Partners, Adams Street Partners,Unknown,3.0
+VOI,1,2021-12-21,Travel,Stockholm,Sweden,Europe,3,2018,0.516,Vostok New Ventures, The Raine Group, Balderton Capital,Unknown,3.0
+Vox Media,1,2015-08-12,Internet Software & Services,Washington,United States,North America,4,2011,0.308,Accel Partners, Comcast Ventures, General Atlantic,Unknown,3.0
+VTS,1,2019-05-07,Internet Software & Services,New York,United States,North America,7,2012,0.187,Trinity Ventures, Fifth Wall Ventures, OpenView Venture Partners,Unknown,3.0
+Watershed,1,2022-02-08,Internet Software & Services,San Francisco,United States,North America,3,2019,0.07,Kleiner Perkins Caufield & Byers, Sequoia Capital,Unknown,Unknown,2.0
+Weights & Biases,1,2021-10-13,Internet Software & Services,San Francisco,United States,North America,4,2017,0.2,Coatue Management, Insight Partners, Trinity Ventures,Unknown,3.0
+WeLab,1,2017-11-08,Fintech,Hong Kong,Hong Kong,Asia,4,2013,0.871,Sequoia Capital China, ING, Alibaba Entrepreneurs Fund,Unknown,3.0
+Womai,1,2015-10-12,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,6,2009,0.33,SAIF Partners China, Baidu, IDG Capital,Unknown,3.0
+Wrapbook,1,2021-11-10,Fintech,New York,United States,North America,3,2018,0.131,Equal Ventures, Uncork Capital, Andreessen Horowitz,Unknown,3.0
+Xendit,1,2021-09-14,Fintech,Jakarta,Indonesia,Asia,7,2014,0.215,Accel, Y Combinator, Amasia,Unknown,3.0
+XForcePlus,1,2021-06-01,Internet Software & Services,Shanghai,China,Asia,6,2015,0.2,Eastern Bell Capital, Danhua Capital, MSA Capital,Unknown,3.0
+YH Global,1,2017-09-21,"Supply Chain, Logistics, & Delivery",Shenzhen,China,Asia,20,1997,0.182,Co-Energy Finance, Grandland,Unknown,Unknown,2.0
+YipitData,1,2021-12-06,Internet Software & Services,New York,United States,North America,13,2008,0.492,RRE Ventures+, Highland Capital Partners, The Carlyle Group,Unknown,3.0
+Yunxuetang,1,2021-03-29,Edtech,Suzhou,China,Asia,10,2011,0.389,Matrix Partners China, Sequoia Capital China, Hundreds Capital,Unknown,3.0
+Zhaogang,1,2017-06-29,E-Commerce & Direct-To-Consumer,Shanghai,China,Asia,5,2012,0.379,K2 Ventures, Matrix Partners China, IDG Capital,Unknown,3.0
+Zhuan Zhuan,1,2017-04-18,E-Commerce & Direct-To-Consumer,Beijing,China,Asia,2,2015,0.99,58.com, Tencent Holdings,Unknown,Unknown,2.0
+Zihaiguo,1,2021-05-06,Consumer & Retail,Chongqing,China,Asia,3,2018,0.08,Xingwang Investment Management, China Capital Investment Group, Matrix Partners China,Unknown,3.0
+Zopa,1,2021-10-19,Fintech,London,United Kingdom,Europe,16,2005,0.792,IAG Capital Partners, Augmentum Fintech, Northzone Ventures,Unknown,3.0
+Zwift,1,2020-09-16,E-Commerce & Direct-To-Consumer,Long Beach,United States,North America,6,2014,0.62,Novator Partners, True, Causeway Media Partners,Unknown,3.0
