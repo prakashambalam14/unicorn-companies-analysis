@@ -15,4 +15,11 @@ The follow-up workflow that imports `../data/processed/UNI_CLEANED.csv` and perf
 1. Run `01_data_cleaning.ipynb`.
 2. Run `02_numpy_stats_and_eda.ipynb`.
 
-Launch Jupyter from the repository root and open the notebooks from this folder. The relative paths above are designed for that working directory. See the root README for the complete setup instructions.
+For the current relative file paths, launch Jupyter with the working directory set to this `notebooks/` folder:
+
+```powershell
+cd notebooks
+jupyter notebook
+```
+
+The root README contains the complete environment setup instructions.
