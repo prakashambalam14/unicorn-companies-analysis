@@ -11,11 +11,9 @@ The original dataset publisher URL and redistribution terms were not identified 
 
 ## Research approach for missing or uncertain company details
 
-Google Search AI Mode was used as a research aid to investigate missing or uncertain company details. The prompt asked for the relevant company information and reliable supporting source material. AI Mode helped locate and assess source pages; it is not itself the evidence source.
+Claude Web Search and Google AI Mode were used as research tools when investigating missing or uncertain company details. The prompts asked the tools to look up the relevant company information and check it using reliable sources rather than provide an unsupported guess. The replacement values were based on the information found through that research.
 
-For reproducibility, record the actual page used to support each adopted value. Prefer primary sources such as company websites, official announcements, company filings or government/registry records where available. When a secondary source is used, identify its publisher.
-
-The supplied project documentation does not include the direct URLs returned or reviewed during the individual lookups, nor the exact prompt text. These details are therefore not invented here.
+The tools helped locate information; they are not the underlying sources. The individual source URLs and exact prompts were not included in the project files provided for this repository. Therefore, this repository records the research method but does not claim to contain a complete, independently auditable source link for every replacement.
 
 ## Source register
 
