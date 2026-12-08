@@ -1,6 +1,6 @@
 # Unicorn Companies — Data Cleaning, Statistical Analysis & EDA
 
-An end-to-end Python data analysis project covering data preparation, statistical analysis and exploratory analysis of **1,074 unicorn companies**.
+A Python project using Pandas and NumPy to clean and analyse a dataset of **1,074 unicorn companies**, with visualisations made using Matplotlib and Seaborn.
 
 The work is organised into two Jupyter notebooks: a Pandas cleaning workflow followed by NumPy-based statistical analysis and visual exploration with Matplotlib and Seaborn.
 
@@ -77,9 +77,9 @@ The supplied documentation records 48 founding-year reviews and 9 `Date Joined` 
 
 ### Research used for missing or uncertain values
 
-Google Search AI Mode was used as a research aid to investigate missing or uncertain company details. The prompt asked it to identify reliable source material rather than simply guess a value. AI Mode is not itself the evidence source: the underlying company, official or other reliable source page should be recorded for each adopted value.
+For missing or uncertain company details, I used **Claude Web Search** and **Google AI Mode** as research tools. My prompts asked them to look up the relevant company information and check it using reliable sources, rather than fill missing values by guesswork. The replacement values were based on the information found through that research.
 
-The original project documentation does not include the individual source URLs for those lookups. See [DATA_PROVENANCE.md](documentation/DATA_PROVENANCE.md) for the method and a source-record template. Add the direct URLs you used wherever they are available so another reader can trace the corrections.
+The individual source URLs were not added to this repository, so this section describes the research method and does not claim to provide a source link for every replacement. More detail is recorded in [DATA_PROVENANCE.md](documentation/DATA_PROVENANCE.md).
 
 ## 2. Statistical analysis with NumPy
 
